@@ -1,0 +1,85 @@
+{
+  "image": "003.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "howling over",
+      "corrected_text": "howling, over",
+      "line_number": 1,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "yonder to-day",
+      "corrected_text": "yonder, to-day",
+      "line_number": 1,
+      "page": "003.png"
+    },
+    {
+      "type": "capitalization",
+      "original_text": "sir",
+      "corrected_text": "Sir",
+      "line_number": 1,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "pockets and",
+      "corrected_text": "pockets, and",
+      "line_number": 17,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "Qwen4 Max",
+  "annotation_date": "2026-11-23T09:21:58.336322",
+  "verified": false,
+  "inference": {
+    "model_id": "or_qwen4_max",
+    "model": "qwen/qwen4-max",
+    "response_id": "gen-1795447304-5GW40vN5GakwIpOK8gx5",
+    "provider": "Alibaba",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 16.907,
+    "usage": {
+      "input_tokens": 18275,
+      "output_tokens": 1346,
+      "total_tokens": 19621,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 18176,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 1097,
+      "answer_tokens": 249,
+      "provider_cost_usd": 0.007190265,
+      "raw": {
+        "completion_tokens": 1346,
+        "prompt_tokens": 18275,
+        "total_tokens": 19621,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1097,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 18176,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.007190265,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.007190265,
+          "upstream_inference_prompt_cost": 0.001436115,
+          "upstream_inference_completions_cost": 0.00575415
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "image": "014.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "bedroom,",
+      "line_number": 1,
+      "notes": null,
+      "original_text": "bedroom",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "bed. For",
+      "line_number": 2,
+      "notes": null,
+      "original_text": "bed. For",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "direct,",
+      "line_number": 10,
+      "notes": null,
+      "original_text": "direct",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "an, hour",
+      "line_number": 12,
+      "notes": null,
+      "original_text": "an hour",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "Arthur, \u2014",
+      "line_number": 18,
+      "notes": null,
+      "original_text": "Arthur \u2014",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "is, worse",
+      "line_number": 21,
+      "notes": null,
+      "original_text": "is worse",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "an, apology",
+      "line_number": 25,
+      "notes": null,
+      "original_text": "an apology",
+      "page": "003.png",
+      "type": "punctuation"
+    }
+  ],
+  "annotator": "Particle-1",
+  "annotation_date": "2026-11-23T09:20:12.546808",
+  "verified": false,
+  "inference": {
+    "model_id": "or_particle_1",
+    "model": "particle-ai/particle-1",
+    "response_id": "gen-1795447161-Qu06GDpO5MJqY11Ph9Sd",
+    "provider": "Particle AI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 51.586,
+    "usage": {
+      "input_tokens": 4582,
+      "output_tokens": 6855,
+      "total_tokens": 11437,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 3584,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 6425,
+      "answer_tokens": 430,
+      "provider_cost_usd": 0.00360488,
+      "raw": {
+        "completion_tokens": 6855,
+        "prompt_tokens": 4582,
+        "total_tokens": 11437,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 6425,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 3584,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.00360488,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.00360488,
+          "upstream_inference_prompt_cost": 0.00017738,
+          "upstream_inference_completions_cost": 0.0034275
+        }
+      }
+    }
+  }
+}

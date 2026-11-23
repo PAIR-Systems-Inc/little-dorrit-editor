@@ -1,0 +1,78 @@
+{
+  "model_name": "or_nex_n2_6",
+  "date": "2026-11-23T09:01:19.245278",
+  "annotator": "Nex-N2.6",
+  "annotation_date": "2026-11-23T08:58:11.000867",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "hers and",
+      "corrected_text": "hers, and",
+      "observed_line_number": 13,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "Edit Type Accuracy: The predicted edit type is \"punctuation,\" which exactly matches the ground truth type.\n\nText Content Accuracy: Both ground truth and prediction apply the same core change: inserting a comma after \"hers\" in the phrase \"hers and,\" converting it from \"hers and\" to \"hers, and.\" The original_text and corrected_text match exactly, so the essential punctuation correction is fully captured."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "hers matters",
+      "corrected_text": "hers, matters",
+      "observed_line_number": 15,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "Edit type matches exactly: both are labeled \"punctuation.\" Text content matches the core change: both modify \"hers matters\" to \"hers, matters\" by inserting a comma after \"hers.\" Since both the type and the essential textual correction are identical, the predicted edit correctly captures the ground truth intention."
+    },
+    {
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "moment with",
+      "corrected_text": "moment, with",
+      "observed_line_number": 23,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "Edit Type Accuracy: Both ground truth and prediction label the change as \"punctuation,\" so the type matches exactly.\n\nText Content Accuracy: Both specify the same original_text (\"moment with\") and the same corrected_text (\"moment, with\"), capturing the identical core change\u2014adding a comma after \"moment\". No discrepancy in the essential edit."
+    },
+    {
+      "observed_edit_num": 3,
+      "expected_edit_num": 3,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "beautiful that",
+      "corrected_text": "beautiful, that",
+      "observed_line_number": 25,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "Edit Type Accuracy: Both ground truth and prediction label the change as \"punctuation,\" so the type matches exactly. Text Content Accuracy: Both specify the same original text (\"beautiful that\") and the same corrected text (\"beautiful, that\"), capturing the identical core change\u2014adding a comma after \"beautiful.\" Therefore, the predicted edit correctly matches the ground truth intention."
+    },
+    {
+      "observed_edit_num": 4,
+      "expected_edit_num": 4,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "capitalization",
+      "original_text": "they",
+      "corrected_text": "They",
+      "observed_line_number": 32,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: The ground truth type is \"capitalization\" and the predicted type is also \"capitalization\", so the edit type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is \"they\" \u2192 \"They\". The prediction specifies the same original and corrected text (\"they\" to \"They\"). The added note about a margin '(cap)' and red marks is extra context and does not alter the core change. Therefore, the prediction captures the essential intended edit."
+    }
+  ]
+}

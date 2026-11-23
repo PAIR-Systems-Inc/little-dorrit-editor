@@ -1,0 +1,92 @@
+{
+  "image": "003.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "FELLOW TRAVELLERS",
+      "corrected_text": "FELLOW TRAVELLERS.",
+      "line_number": 0,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "howling over",
+      "corrected_text": "howling, over",
+      "line_number": 1,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "yonder to-day",
+      "corrected_text": "yonder, to-day",
+      "line_number": 1,
+      "page": "003.png"
+    },
+    {
+      "type": "capitalization",
+      "original_text": "Sir",
+      "corrected_text": "sir",
+      "line_number": 1,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "pockets and",
+      "corrected_text": "pockets, and",
+      "line_number": 17,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "Gemini 4 Hydrogen",
+  "annotation_date": "2026-11-23T09:06:07.151098",
+  "verified": false,
+  "inference": {
+    "model_id": "or_gemini_4_hydrogen",
+    "model": "google/gemini-4-hydrogen",
+    "response_id": "gen-1795446354-aS8feo1uViW0om3HNFoc",
+    "provider": "Google AI Studio",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 14.509,
+    "usage": {
+      "input_tokens": 5156,
+      "output_tokens": 2426,
+      "total_tokens": 7582,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 3107,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 2099,
+      "answer_tokens": 327,
+      "provider_cost_usd": 0.021501525,
+      "raw": {
+        "completion_tokens": 2426,
+        "prompt_tokens": 5156,
+        "total_tokens": 7582,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 2099,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 3107,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.021501525,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.021501525,
+          "upstream_inference_prompt_cost": 0.003306525,
+          "upstream_inference_completions_cost": 0.018195
+        }
+      }
+    }
+  }
+}

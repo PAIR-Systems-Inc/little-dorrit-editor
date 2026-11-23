@@ -1,0 +1,92 @@
+{
+  "model_name": "or_qwen4_max",
+  "date": "2026-11-23T09:16:15.014469",
+  "annotator": "Qwen4 Max",
+  "annotation_date": "2026-11-23T09:13:23.960421",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "heart so much",
+      "corrected_text": "heart, so much",
+      "observed_line_number": 10,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is inserting a comma after \"heart\" (\"heart so\" \u2192 \"heart, so\"). The predicted edit also inserts a comma after \"heart\" (\"heart so much\" \u2192 \"heart, so much\"), simply including extra surrounding context (\"much\"). The essential punctuation change is the same and correctly captures the ground truth intention."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "insertion",
+      "original_text": "(as she did",
+      "corrected_text": "(as indeed she did",
+      "observed_line_number": 27,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as an \"insertion\", so the edit type matches exactly.\n\n2) Text Content Accuracy: The ground truth inserts the word \"indeed\" into the phrase \"as she did\" \u2192 \"as indeed she did\". The prediction shows \"(as she did\" \u2192 \"(as indeed she did\", which includes an extra leading parenthesis as additional context but preserves the same core change: inserting \"indeed\" in the correct place. Since extra surrounding context is allowed and the essential insertion is correctly captured, the text content matches the ground truth\u2019s intention."
+    },
+    {
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "at length said",
+      "corrected_text": "at length, said",
+      "observed_line_number": 31,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and predicted edit are labeled as \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth inserts a comma between \"length\" and \"said\" (\"length said\" \u2192 \"length, said\"). The prediction does the same core punctuation change, but includes extra preceding context (\"at length said\" \u2192 \"at length, said\"). This additional context does not alter the essential correction; it still captures the intended comma insertion at the same location.\n\nTherefore, the predicted edit correctly captures the ground truth's intention."
+    },
+    {
+      "observed_edit_num": 3,
+      "expected_edit_num": 3,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "replacement",
+      "original_text": "I hope so",
+      "corrected_text": "I hoped so",
+      "observed_line_number": 34,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as a \"replacement\", so the edit type matches exactly.\n2) Text Content Accuracy: Both specify the same original text (\"I hope so\") and the same corrected text (\"I hoped so\"), capturing the identical core change (present to past tense). Therefore, the predicted edit matches the ground truth intention."
+    },
+    {
+      "observed_edit_num": 4,
+      "expected_edit_num": null,
+      "tp": 0.0,
+      "fp": 1.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "generous Mr.",
+      "corrected_text": "generous, Mr.",
+      "observed_line_number": 22,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False positive: no matching ground truth edit found"
+    },
+    {
+      "observed_edit_num": null,
+      "expected_edit_num": 4,
+      "tp": 0.0,
+      "fp": 0.0,
+      "fn": 1.0,
+      "type": "punctuation",
+      "original_text": "generous, Mr.",
+      "corrected_text": "generous Mr.",
+      "observed_line_number": null,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False negative: ground truth edit not found in prediction"
+    }
+  ]
+}

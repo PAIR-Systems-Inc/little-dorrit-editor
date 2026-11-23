@@ -1,0 +1,93 @@
+{
+  "image": "003.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "howling, over",
+      "line_number": 1,
+      "notes": null,
+      "original_text": "howling over",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "yonder, to-day",
+      "line_number": 1,
+      "notes": null,
+      "original_text": "yonder to-day",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "to-day, Sir,",
+      "line_number": 1,
+      "notes": "Superscript 's' inserted before 'ir' to form 'Sir'",
+      "original_text": "to-day, ir,",
+      "page": "003.png",
+      "type": "insertion"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "pockets, and",
+      "line_number": 17,
+      "notes": null,
+      "original_text": "pockets and",
+      "page": "003.png",
+      "type": "punctuation"
+    }
+  ],
+  "annotator": "Nex-N2.6",
+  "annotation_date": "2026-11-23T08:53:13.109601",
+  "verified": false,
+  "inference": {
+    "model_id": "or_nex_n2_6",
+    "model": "nex-agi/nex-n2.6",
+    "response_id": "gen-1795445559-hzxDIucJOcU1PfA1MxJC",
+    "provider": "Nex AGI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 35.261,
+    "usage": {
+      "input_tokens": 23392,
+      "output_tokens": 1653,
+      "total_tokens": 25045,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 16384,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 1370,
+      "answer_tokens": 283,
+      "provider_cost_usd": 0.001895376,
+      "raw": {
+        "completion_tokens": 1653,
+        "prompt_tokens": 23392,
+        "total_tokens": 25045,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1370,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 16384,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.001895376,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.001895376,
+          "upstream_inference_prompt_cost": 0.001234176,
+          "upstream_inference_completions_cost": 0.0006612
+        }
+      }
+    }
+  }
+}

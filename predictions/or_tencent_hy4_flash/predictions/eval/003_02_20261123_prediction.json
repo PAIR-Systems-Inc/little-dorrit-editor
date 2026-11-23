@@ -1,0 +1,78 @@
+{
+  "image": "003.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "insertion",
+      "original_text": "howling over",
+      "corrected_text": "howling, over",
+      "line_number": 1,
+      "page": "003.png"
+    },
+    {
+      "type": "deletion",
+      "original_text": "yonder, to-day",
+      "corrected_text": "yonder to-day",
+      "line_number": 1,
+      "page": "003.png"
+    },
+    {
+      "type": "capitalization",
+      "original_text": "Sir",
+      "corrected_text": "sir",
+      "line_number": 1,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "Tencent Hy4 Flash",
+  "annotation_date": "2026-11-23T09:07:56.396498",
+  "verified": false,
+  "inference": {
+    "model_id": "or_tencent_hy4_flash",
+    "model": "tencent/hy4-flash",
+    "response_id": "gen-1795446367-xY1oYeiHCdRb11tOp93A",
+    "provider": "Tencent",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 111.325,
+    "usage": {
+      "input_tokens": 13971,
+      "output_tokens": 16300,
+      "total_tokens": 30271,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 13888,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 16136,
+      "answer_tokens": 164,
+      "provider_cost_usd": 0.002313887,
+      "raw": {
+        "completion_tokens": 16300,
+        "prompt_tokens": 13971,
+        "total_tokens": 30271,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 16136,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 13888,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.002313887,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.002313887,
+          "upstream_inference_prompt_cost": 2.3737e-05,
+          "upstream_inference_completions_cost": 0.00229015
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "image": "006.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "high-road",
+      "line_number": 1,
+      "notes": "Handwritten 'high-road' written above the printed phrase; appears to be a hyphenation instruction for 'high road'.",
+      "original_text": "high road",
+      "page": "352",
+      "type": "replacement"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "materials, costing",
+      "line_number": 3,
+      "notes": null,
+      "original_text": "materials costing",
+      "page": "352",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "tossed about, and",
+      "line_number": 13,
+      "notes": null,
+      "original_text": "tossed about and",
+      "page": "352",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "tion, did",
+      "line_number": 15,
+      "notes": "Red mark between 'tion' and 'did'; likely a comma insertion, though the mark is slightly ambiguous.",
+      "original_text": "tion did",
+      "page": "352",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "earnestly, telling",
+      "line_number": 18,
+      "notes": null,
+      "original_text": "earnestly telling",
+      "page": "352",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "always said, when",
+      "line_number": 23,
+      "notes": null,
+      "original_text": "always said when",
+      "page": "352",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "and said,",
+      "line_number": 25,
+      "notes": "Red mark after 'said' plus handwritten '(comma)' in the margin indicating a comma should be added after 'said'.",
+      "original_text": "and said",
+      "page": "352",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "cried Clennam, in",
+      "line_number": 29,
+      "notes": null,
+      "original_text": "cried Clennam in",
+      "page": "352",
+      "type": "punctuation"
+    }
+  ],
+  "annotator": "Nex-N2.6",
+  "annotation_date": "2026-11-23T09:13:22.689876",
+  "verified": false,
+  "inference": {
+    "model_id": "or_nex_n2_6",
+    "model": "nex-agi/nex-n2.6",
+    "response_id": "gen-1795446521-wmZIrpOs1Gy5Kn0v2jWa",
+    "provider": "Nex AGI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 282.391,
+    "usage": {
+      "input_tokens": 24244,
+      "output_tokens": 5291,
+      "total_tokens": 29535,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 24064,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 4714,
+      "answer_tokens": 577,
+      "provider_cost_usd": 0.002715536,
+      "raw": {
+        "completion_tokens": 5291,
+        "prompt_tokens": 24244,
+        "total_tokens": 29535,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 4714,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 24064,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.002715536,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.002715536,
+          "upstream_inference_prompt_cost": 0.000599136,
+          "upstream_inference_completions_cost": 0.0021164
+        }
+      }
+    }
+  }
+}

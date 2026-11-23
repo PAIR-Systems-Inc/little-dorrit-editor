@@ -1,0 +1,120 @@
+{
+  "image": "013.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "Clennam,",
+      "line_number": 1,
+      "notes": null,
+      "original_text": "Clennam;",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "driest",
+      "line_number": 6,
+      "notes": null,
+      "original_text": "dryest",
+      "page": "003.png",
+      "type": "replacement"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "driest of snorts",
+      "line_number": 6,
+      "notes": null,
+      "original_text": "driest snorts",
+      "page": "003.png",
+      "type": "insertion"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "at twenty; sticking",
+      "line_number": 15,
+      "notes": null,
+      "original_text": "at twenty, sticking",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "him",
+      "line_number": 30,
+      "notes": "Margin note 'Italicize' with arrow pointing to 'him'",
+      "original_text": "him",
+      "page": "003.png",
+      "type": "italicize"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "authorise",
+      "line_number": 37,
+      "notes": "Margin note 'authorise' with arrow pointing to the word",
+      "original_text": "authorize",
+      "page": "003.png",
+      "type": "replacement"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "you, now,",
+      "line_number": 37,
+      "notes": null,
+      "original_text": "you now",
+      "page": "003.png",
+      "type": "punctuation"
+    }
+  ],
+  "annotator": "GLM 5.3 FlashX Legal",
+  "annotation_date": "2026-11-23T09:17:29.786004",
+  "verified": false,
+  "inference": {
+    "model_id": "or_glm_5_3_flashx_legal",
+    "model": "z-ai/glm-5.3-flashx-legal",
+    "response_id": "gen-1795447022-pZrHNJ6stMWhhT3COMEl",
+    "provider": "Z.AI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 28.24,
+    "usage": {
+      "input_tokens": 24244,
+      "output_tokens": 2713,
+      "total_tokens": 26957,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 24192,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 2245,
+      "answer_tokens": 468,
+      "provider_cost_usd": 0.00522489,
+      "raw": {
+        "completion_tokens": 2713,
+        "prompt_tokens": 24244,
+        "total_tokens": 26957,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 2245,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 24192,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.00522489,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.00522489,
+          "upstream_inference_prompt_cost": 0.00183364,
+          "upstream_inference_completions_cost": 0.00339125
+        }
+      }
+    }
+  }
+}

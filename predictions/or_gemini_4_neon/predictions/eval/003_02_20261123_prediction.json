@@ -1,0 +1,102 @@
+{
+  "image": "003.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "FELLOW TRAVELLERS.",
+      "line_number": 0,
+      "notes": null,
+      "original_text": "FELLOW TRAVELLERS",
+      "page": "19",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "howling, over",
+      "line_number": 1,
+      "notes": null,
+      "original_text": "howling over",
+      "page": "19",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "yonder, to-day",
+      "line_number": 1,
+      "notes": null,
+      "original_text": "yonder to-day",
+      "page": "19",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "sir",
+      "line_number": 1,
+      "notes": null,
+      "original_text": "Sir",
+      "page": "19",
+      "type": "capitalization"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "pockets, and",
+      "line_number": 17,
+      "notes": null,
+      "original_text": "pockets and",
+      "page": "19",
+      "type": "punctuation"
+    }
+  ],
+  "annotator": "Gemini 4 Neon",
+  "annotation_date": "2026-11-23T09:06:39.892086",
+  "verified": false,
+  "inference": {
+    "model_id": "or_gemini_4_neon",
+    "model": "google/gemini-4-neon",
+    "response_id": "gen-1795446341-Sy3nWBDa1J9uYQQnJhn5",
+    "provider": "Google AI Studio",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 59.184,
+    "usage": {
+      "input_tokens": 5159,
+      "output_tokens": 6027,
+      "total_tokens": 11186,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 642,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 5648,
+      "answer_tokens": 379,
+      "provider_cost_usd": 0.1040523,
+      "raw": {
+        "completion_tokens": 6027,
+        "prompt_tokens": 5159,
+        "total_tokens": 11186,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 5648,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 642,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.1040523,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.1040523,
+          "upstream_inference_prompt_cost": 0.0136473,
+          "upstream_inference_completions_cost": 0.090405
+        }
+      }
+    }
+  }
+}

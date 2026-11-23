@@ -1,0 +1,36 @@
+{
+  "model_name": "or_nex_n2_6",
+  "date": "2026-11-23T08:57:05.524274",
+  "annotator": "Nex-N2.6",
+  "annotation_date": "2026-11-23T08:54:34.494703",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "capitalization",
+      "original_text": "if he",
+      "corrected_text": "If he",
+      "observed_line_number": 36,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as \"capitalization,\" so the type matches exactly.\n2) Text Content Accuracy: Both specify the same transformation from \"if he\" to \"If he,\" capturing the core intended change (capitalizing the initial 'i' in \"if\"). The added note in the prediction does not alter the edit content and is consistent with the ground truth intention."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "replacement",
+      "original_text": "said Clennam",
+      "corrected_text": "asked Clennam",
+      "observed_line_number": 39,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as a \"replacement,\" so the edit type matches exactly.\n\n2) Text Content Accuracy: Both specify the same core substitution: \"said Clennam\" is replaced with \"asked Clennam.\" The prediction\u2019s added note about the strike-through and handwritten insertion is consistent with the correction and does not alter the essential edit.\n\nTherefore, the predicted edit correctly captures the ground truth intention."
+    }
+  ]
+}

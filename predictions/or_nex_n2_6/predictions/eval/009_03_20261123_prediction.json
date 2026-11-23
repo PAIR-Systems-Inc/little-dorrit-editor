@@ -1,0 +1,102 @@
+{
+  "image": "009.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": 0.8,
+      "corrected_text": "heart, so much",
+      "line_number": 10,
+      "notes": "Comma inserted after 'heart' in 'flickered in nobody's heart so much to its pain and trouble'",
+      "original_text": "heart so much",
+      "page": "369",
+      "type": "punctuation"
+    },
+    {
+      "confidence": 0.85,
+      "corrected_text": "generous, Mr.",
+      "line_number": 22,
+      "notes": "Comma inserted after 'generous' (marked with an 'x' between the words)",
+      "original_text": "generous Mr.",
+      "page": "369",
+      "type": "punctuation"
+    },
+    {
+      "confidence": 0.75,
+      "corrected_text": "heart indeed (as",
+      "line_number": 27,
+      "notes": "Marginal note 'indeed' with arrow pointing into the line; word inserted after 'heart' in 'thanked him from her heart (as she did'",
+      "original_text": "heart (as",
+      "page": "369",
+      "type": "insertion"
+    },
+    {
+      "confidence": 0.8,
+      "corrected_text": "at length, said Clennam",
+      "line_number": 31,
+      "notes": "Comma inserted after 'length'",
+      "original_text": "at length said Clennam",
+      "page": "369",
+      "type": "punctuation"
+    },
+    {
+      "confidence": 0.7,
+      "corrected_text": "I hoped so",
+      "line_number": 34,
+      "notes": "Marginal note 'I hoped so' with arrow; letter 'd' inserted (printed text read 'I hope so')",
+      "original_text": "I hope so",
+      "page": "369",
+      "type": "insertion"
+    }
+  ],
+  "annotator": "Nex-N2.6",
+  "annotation_date": "2026-11-23T09:29:21.992309",
+  "verified": false,
+  "inference": {
+    "model_id": "or_nex_n2_6",
+    "model": "nex-agi/nex-n2.6",
+    "response_id": "gen-1795447636-kZNEQeYl2SW57BYglnyX",
+    "provider": "Nex AGI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 127.029,
+    "usage": {
+      "input_tokens": 24507,
+      "output_tokens": 5741,
+      "total_tokens": 30248,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 24320,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 5296,
+      "answer_tokens": 445,
+      "provider_cost_usd": 0.00290252,
+      "raw": {
+        "completion_tokens": 5741,
+        "prompt_tokens": 24507,
+        "total_tokens": 30248,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 5296,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 24320,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.00290252,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.00290252,
+          "upstream_inference_prompt_cost": 0.00060612,
+          "upstream_inference_completions_cost": 0.0022964
+        }
+      }
+    }
+  }
+}

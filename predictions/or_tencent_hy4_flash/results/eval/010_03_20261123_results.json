@@ -1,0 +1,78 @@
+{
+  "model_name": "or_tencent_hy4_flash",
+  "date": "2026-11-23T09:31:39.839933",
+  "annotator": "Tencent Hy4 Flash",
+  "annotation_date": "2026-11-23T09:29:46.666394",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "hers",
+      "corrected_text": "hers,",
+      "observed_line_number": 13,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is inserting a comma after \u201chers\u201d in the phrase \u201chers and\u201d \u2192 \u201chers, and\u201d. The predicted edit \u201chers\u201d \u2192 \u201chers,\u201d captures the same core punctuation insertion (comma after \u201chers\u201d), just with less surrounding context. Since the essential intended correction is the comma placement after \u201chers\u201d, the prediction matches the ground truth\u2019s intention."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "hers",
+      "corrected_text": "hers,",
+      "observed_line_number": 15,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth intends to insert a comma after the word \"hers\" in the phrase \"hers matters\" (i.e., \"hers, matters\"). The predicted edit changes \"hers\" to \"hers,\", which captures the same essential punctuation insertion (a comma immediately after \"hers\"). Although the prediction provides less surrounding context (it omits \"matters\"), it still reflects the core intended change."
+    },
+    {
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "moment",
+      "corrected_text": "moment,",
+      "observed_line_number": 23,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1. Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation,\" so the type matches exactly.\n\n2. Text Content Accuracy: The ground truth change is inserting a comma after the word \"moment\" in the phrase \"moment with\" \u2192 \"moment, with.\" The predicted edit \"moment\" \u2192 \"moment,\" captures the same core punctuation change (adding a comma immediately after \"moment\"). Although it omits the following word \"with,\" it still reflects the essential intended correction."
+    },
+    {
+      "observed_edit_num": 3,
+      "expected_edit_num": 3,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "capitalization",
+      "original_text": "they",
+      "corrected_text": "They",
+      "observed_line_number": 32,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "Edit Type Accuracy: The predicted edit type is \"capitalization,\" which exactly matches the ground truth type.\n\nText Content Accuracy: The ground truth change is \"they\" \u2192 \"They\" (capitalizing the first letter). The predicted edit specifies the same original text and the same corrected text, capturing the identical core change with no deviation.\n\nTherefore, the prediction correctly matches both the edit type and intended text change."
+    },
+    {
+      "observed_edit_num": null,
+      "expected_edit_num": 4,
+      "tp": 0.0,
+      "fp": 0.0,
+      "fn": 1.0,
+      "type": "punctuation",
+      "original_text": "beautiful that",
+      "corrected_text": "beautiful, that",
+      "observed_line_number": null,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False negative: ground truth edit not found in prediction"
+    }
+  ]
+}

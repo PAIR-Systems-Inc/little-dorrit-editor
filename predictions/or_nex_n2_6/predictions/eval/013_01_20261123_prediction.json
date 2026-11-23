@@ -1,0 +1,120 @@
+{
+  "image": "013.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "said Clennam,",
+      "line_number": 1,
+      "notes": null,
+      "original_text": "said Clennam;",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "of the driest of snorts",
+      "line_number": 6,
+      "notes": "Insertion of 'of' (marked above the line, with marginal note 'driest of snorts.')",
+      "original_text": "of the driest snorts",
+      "page": "003.png",
+      "type": "insertion"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "I said to boiling-over old Christian",
+      "line_number": 11,
+      "notes": "'that' struck through",
+      "original_text": "I said to that boiling-over old Christian",
+      "page": "003.png",
+      "type": "deletion"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "at twenty, sticking",
+      "line_number": 15,
+      "notes": null,
+      "original_text": "at twenty; sticking",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "out of him",
+      "line_number": 30,
+      "notes": "Marginal note 'Italicize' with arrow to this line; the word 'him' is circled",
+      "original_text": "out of him",
+      "page": "003.png",
+      "type": "italicize"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "on that score; now, I have paid it",
+      "line_number": 34,
+      "notes": null,
+      "original_text": "on that score; now I have paid it",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "I authorise you, now, to break",
+      "line_number": 37,
+      "notes": "Marginal note 'authorise'; commas added after 'you' and 'now'",
+      "original_text": "I authorize you now to break",
+      "page": "003.png",
+      "type": "replacement"
+    }
+  ],
+  "annotator": "Nex-N2.6",
+  "annotation_date": "2026-11-23T09:03:15.399039",
+  "verified": false,
+  "inference": {
+    "model_id": "or_nex_n2_6",
+    "model": "nex-agi/nex-n2.6",
+    "response_id": "gen-1795446120-mEHFx3zBYsbHT5xZXlx0",
+    "provider": "Nex AGI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 75.434,
+    "usage": {
+      "input_tokens": 24244,
+      "output_tokens": 7723,
+      "total_tokens": 31967,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 16384,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 7172,
+      "answer_tokens": 551,
+      "provider_cost_usd": 0.004425616,
+      "raw": {
+        "completion_tokens": 7723,
+        "prompt_tokens": 24244,
+        "total_tokens": 31967,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 7172,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 16384,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.004425616,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.004425616,
+          "upstream_inference_prompt_cost": 0.001336416,
+          "upstream_inference_completions_cost": 0.0030892
+        }
+      }
+    }
+  }
+}

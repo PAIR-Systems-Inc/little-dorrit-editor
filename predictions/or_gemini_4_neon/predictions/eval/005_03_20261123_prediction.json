@@ -1,0 +1,71 @@
+{
+  "image": "005.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "capitalization",
+      "original_text": "if",
+      "corrected_text": "If",
+      "line_number": 36,
+      "page": "209"
+    },
+    {
+      "type": "replacement",
+      "original_text": "said",
+      "corrected_text": "asked",
+      "line_number": 39,
+      "page": "209"
+    }
+  ],
+  "annotator": "Gemini 4 Neon",
+  "annotation_date": "2026-11-23T09:23:25.026000",
+  "verified": false,
+  "inference": {
+    "model_id": "or_gemini_4_neon",
+    "model": "google/gemini-4-neon",
+    "response_id": "gen-1795447366-XpaB4fGMIgN4qCtYYDP7",
+    "provider": "Google AI Studio",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 39.281,
+    "usage": {
+      "input_tokens": 5187,
+      "output_tokens": 4943,
+      "total_tokens": 10130,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 3110,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 4819,
+      "answer_tokens": 124,
+      "provider_cost_usd": 0.0808425,
+      "raw": {
+        "completion_tokens": 4943,
+        "prompt_tokens": 5187,
+        "total_tokens": 10130,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 4819,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 3110,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.0808425,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0808425,
+          "upstream_inference_prompt_cost": 0.0066975,
+          "upstream_inference_completions_cost": 0.074145
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "model_name": "or_particle_1",
+  "date": "2026-11-23T08:56:18.884904",
+  "annotator": "Particle-1",
+  "annotation_date": "2026-11-23T08:53:35.744790",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "capitalization",
+      "original_text": "if",
+      "corrected_text": "If",
+      "observed_line_number": 36,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"capitalization\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth capitalizes the initial word in the phrase \"if he\" \u2192 \"If he\". The prediction captures the same core change by capitalizing \"if\" \u2192 \"If\" (with less surrounding context). Since the essential intended modification\u2014capitalizing the word \"if\"\u2014is correctly represented, the text content matches the ground truth\u2019s intention."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "replacement",
+      "original_text": "said",
+      "corrected_text": "asked",
+      "observed_line_number": 39,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction specify a \"replacement\" edit type, so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth changes the verb phrase \"said Clennam\" to \"asked Clennam\". The predicted edit changes \"said\" to \"asked\" without including the following word \"Clennam\". This still captures the core intended change (replacing \"said\" with \"asked\") while leaving the surrounding context implicitly unchanged. Since additional surrounding context is optional and the essential substitution matches, the content is accurate."
+    }
+  ]
+}

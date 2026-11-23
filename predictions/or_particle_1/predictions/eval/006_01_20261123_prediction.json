@@ -1,0 +1,78 @@
+{
+  "image": "006.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "highroad",
+      "corrected_text": "high-road",
+      "line_number": 1,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "about and",
+      "corrected_text": "about, and",
+      "line_number": 13,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "said",
+      "corrected_text": "said,",
+      "line_number": 25,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "Particle-1",
+  "annotation_date": "2026-11-23T08:53:28.711587",
+  "verified": false,
+  "inference": {
+    "model_id": "or_particle_1",
+    "model": "particle-ai/particle-1",
+    "response_id": "gen-1795445573-Si5gaHi448kwjHJPLVyY",
+    "provider": "Particle AI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 36.438,
+    "usage": {
+      "input_tokens": 4608,
+      "output_tokens": 4335,
+      "total_tokens": 8943,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 3584,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 4183,
+      "answer_tokens": 152,
+      "provider_cost_usd": 0.0023467,
+      "raw": {
+        "completion_tokens": 4335,
+        "prompt_tokens": 4608,
+        "total_tokens": 8943,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 4183,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 3584,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.0023467,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0023467,
+          "upstream_inference_prompt_cost": 0.0001792,
+          "upstream_inference_completions_cost": 0.0021675
+        }
+      }
+    }
+  }
+}

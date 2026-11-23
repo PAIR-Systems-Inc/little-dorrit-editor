@@ -1,0 +1,36 @@
+{
+  "model_name": "or_openai_gpt_6_2_sol",
+  "date": "2026-11-23T09:25:59.797630",
+  "annotator": "GPT-6.2 Sol (OR)",
+  "annotation_date": "2026-11-23T09:24:07.243227",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "Sun and Shadow",
+      "corrected_text": "Sun and Shadow.",
+      "observed_line_number": 0,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as \"punctuation\", so the edit type matches exactly.\n\n2) Text Content Accuracy: Both specify the same core change: adding a period to \"Sun and Shadow\" to make it \"Sun and Shadow.\". The original and corrected texts are identical between ground truth and prediction, capturing the intended punctuation correction precisely."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": null,
+      "tp": 0.0,
+      "fp": 1.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "Chapter I",
+      "corrected_text": "Chapter I.",
+      "observed_line_number": 0,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False positive: no matching ground truth edit found"
+    }
+  ]
+}

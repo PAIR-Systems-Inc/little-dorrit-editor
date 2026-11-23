@@ -1,0 +1,78 @@
+{
+  "model_name": "or_openai_gpt_6_2_sol",
+  "date": "2026-11-23T09:09:12.254619",
+  "annotator": "GPT-6.2 Sol (OR)",
+  "annotation_date": "2026-11-23T09:06:10.857282",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "Travellers",
+      "corrected_text": "Travellers.",
+      "observed_line_number": 0,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is adding a period at the end of the phrase \"Fellow Travellers\" (i.e., after the word \"Travellers\"). The prediction also adds a period after \"Travellers\", but uses less surrounding context (it edits \"Travellers\" \u2192 \"Travellers.\"). This still captures the core intended correction\u2014adding the final period\u2014so the essential edit matches."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "howling over",
+      "corrected_text": "howling, over",
+      "observed_line_number": 1,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation,\" so the type matches exactly. 2) Text Content Accuracy: Both specify the same original phrase \"howling over\" and the same corrected phrase \"howling, over,\" inserting a comma after \"howling.\" This captures the identical core punctuation change intended by the ground truth."
+    },
+    {
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "yonder to-day",
+      "corrected_text": "yonder, to-day",
+      "observed_line_number": 1,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "Edit type matches exactly: both are labeled \"punctuation\". Text content also matches the ground truth\u2019s core change: inserting a comma after \"yonder\" so that \"yonder to-day\" becomes \"yonder, to-day\". There are no extra or missing changes, so the prediction captures the intended correction fully."
+    },
+    {
+      "observed_edit_num": 3,
+      "expected_edit_num": 3,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "capitalization",
+      "original_text": "Sir",
+      "corrected_text": "sir",
+      "observed_line_number": 1,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as \"capitalization\", so the type matches exactly. 2) Text Content Accuracy: Both specify the same transformation from \"Sir\" to \"sir\", capturing the identical core change (lowercasing the initial letter). Therefore, the predicted edit matches the ground truth intention."
+    },
+    {
+      "observed_edit_num": 4,
+      "expected_edit_num": 4,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "pockets and",
+      "corrected_text": "pockets, and",
+      "observed_line_number": 17,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation\", so the type matches exactly.\n2) Text Content Accuracy: Both specify the same core change\u2014adding a comma after \"pockets\"\u2014transforming \"pockets and\" into \"pockets, and\". The original and corrected text strings match exactly, so the intended punctuation correction is fully captured."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "model_name": "or_inkling_2_small",
+  "date": "2026-11-23T08:54:36.472437",
+  "annotator": "Inkling 2 Small",
+  "annotation_date": "2026-11-23T08:52:42.585809",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "Fellow Travellers",
+      "corrected_text": "Fellow Travellers.",
+      "observed_line_number": 0,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "Edit Type Accuracy: Both ground truth and prediction label the change as \"punctuation,\" so the type matches exactly.\nText Content Accuracy: Both edits change \"Fellow Travellers\" to \"Fellow Travellers.\" by adding a period at the end. The core intended punctuation change is captured identically."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "howling",
+      "corrected_text": "howling,",
+      "observed_line_number": 1,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation,\" so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is inserting a comma after the word \"howling\" in the phrase \"howling over\" \u2192 \"howling, over.\" The predicted edit \"howling\" \u2192 \"howling,\" captures the same essential punctuation change (adding a comma immediately after \"howling\"). Although it does not include the following word \"over\" in its span, it still reflects the core intended correction."
+    },
+    {
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "yonder",
+      "corrected_text": "yonder,",
+      "observed_line_number": 1,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction are labeled as \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth indicates inserting a comma after the word \"yonder\" in the phrase \"yonder to-day\" \u2192 \"yonder, to-day\". The prediction captures the same core change by editing \"yonder\" \u2192 \"yonder,\", even though it omits the following context (\"to-day\"). Since the essential intended punctuation change (adding the comma after \"yonder\") is correctly represented, the text content matches the ground truth\u2019s intention."
+    },
+    {
+      "observed_edit_num": 3,
+      "expected_edit_num": 3,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "capitalization",
+      "original_text": "Sir",
+      "corrected_text": "sir",
+      "observed_line_number": 1,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and predicted edit have type \"capitalization\", so the type matches exactly.\n2) Text Content Accuracy: Both specify the same core change: \"Sir\" is corrected to \"sir\" (lowercasing the initial letter). There is no discrepancy in original or corrected text. Therefore, the prediction captures the intended edit."
+    },
+    {
+      "observed_edit_num": 4,
+      "expected_edit_num": 4,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "pockets",
+      "corrected_text": "pockets,",
+      "observed_line_number": 17,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction are labeled as \"punctuation,\" so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is to insert a comma after the word \"pockets\" in the phrase \"pockets and\" (i.e., \"pockets, and\"). The predicted edit also inserts a comma immediately after \"pockets\" (\"pockets\" \u2192 \"pockets,\"). Although the prediction uses less surrounding context (it doesn\u2019t include the following \"and\"), it captures the essential intended punctuation change: adding a comma after \"pockets.\""
+    }
+  ]
+}

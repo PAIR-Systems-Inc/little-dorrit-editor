@@ -1,0 +1,71 @@
+{
+  "image": "007.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "Chapter I",
+      "corrected_text": "Chapter I.",
+      "line_number": 0,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "SUN AND SHADOW.",
+      "corrected_text": "SUN AND SHADOW",
+      "line_number": 0,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "Gemini 4 Hydrogen",
+  "annotation_date": "2026-11-23T09:24:28.454423",
+  "verified": false,
+  "inference": {
+    "model_id": "or_gemini_4_hydrogen",
+    "model": "google/gemini-4-hydrogen",
+    "response_id": "gen-1795447450-ZLu8iTS5lJqnOCa0sQBq",
+    "provider": "Google AI Studio",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 19.88,
+    "usage": {
+      "input_tokens": 5158,
+      "output_tokens": 2959,
+      "total_tokens": 8117,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 3109,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 2825,
+      "answer_tokens": 134,
+      "provider_cost_usd": 0.025499175,
+      "raw": {
+        "completion_tokens": 2959,
+        "prompt_tokens": 5158,
+        "total_tokens": 8117,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 2825,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 3109,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.025499175,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.025499175,
+          "upstream_inference_prompt_cost": 0.003306675,
+          "upstream_inference_completions_cost": 0.0221925
+        }
+      }
+    }
+  }
+}

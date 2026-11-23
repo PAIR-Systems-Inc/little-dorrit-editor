@@ -1,0 +1,93 @@
+{
+  "image": "004.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "No, sir,",
+      "line_number": 10,
+      "notes": null,
+      "original_text": "No sir,",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "that he might think,",
+      "line_number": 28,
+      "notes": "Clause struck through in red; sentence now reads 'Little Dorrit had a misgiving that he might think...'",
+      "original_text": "her father, if he saw them; that he might think,",
+      "page": "003.png",
+      "type": "deletion"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "Why",
+      "line_number": 28,
+      "notes": "Marginal note '\u2192 CAP' indicating capitalization",
+      "original_text": "why",
+      "page": "003.png",
+      "type": "capitalization"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "cold stones!\"",
+      "line_number": 29,
+      "notes": "Marginal note '\u2192 quotation mark' indicating closing quotation mark to be inserted",
+      "original_text": "cold stones!",
+      "page": "003.png",
+      "type": "punctuation"
+    }
+  ],
+  "annotator": "Nex-N2.6",
+  "annotation_date": "2026-11-23T08:54:01.623011",
+  "verified": false,
+  "inference": {
+    "model_id": "or_nex_n2_6",
+    "model": "nex-agi/nex-n2.6",
+    "response_id": "gen-1795445568-Qg7TtXSitc46UBKOyMya",
+    "provider": "Nex AGI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 74.564,
+    "usage": {
+      "input_tokens": 24244,
+      "output_tokens": 2419,
+      "total_tokens": 26663,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 16384,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 2104,
+      "answer_tokens": 315,
+      "provider_cost_usd": 0.002304016,
+      "raw": {
+        "completion_tokens": 2419,
+        "prompt_tokens": 24244,
+        "total_tokens": 26663,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 2104,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 16384,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.002304016,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.002304016,
+          "upstream_inference_prompt_cost": 0.001336416,
+          "upstream_inference_completions_cost": 0.0009676
+        }
+      }
+    }
+  }
+}

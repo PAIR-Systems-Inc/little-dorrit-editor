@@ -1,0 +1,156 @@
+{
+  "image": "012.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "Chapter XXIX",
+      "line_number": 0,
+      "notes": null,
+      "original_text": "Chapter xxix",
+      "page": "003.png",
+      "type": "capitalization"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "Dreaming.",
+      "line_number": 1,
+      "notes": null,
+      "original_text": "Dreaming",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "the City preserved",
+      "line_number": 2,
+      "notes": "Handwritten 'C (cap)' above 'city'",
+      "original_text": "the city preserved",
+      "page": "003.png",
+      "type": "capitalization"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "reluctant return to the same sequences",
+      "line_number": 6,
+      "notes": "Handwritten 'to' in margin with arrow pointing to 'of'",
+      "original_text": "reluctant return of the same sequences",
+      "page": "003.png",
+      "type": "replacement"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "familiar with them;",
+      "line_number": 11,
+      "notes": null,
+      "original_text": "familiar with them",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "busy existence, at the hour",
+      "line_number": 15,
+      "notes": null,
+      "original_text": "busy existence at the hour",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "from it; to suppose",
+      "line_number": 16,
+      "notes": null,
+      "original_text": "from it to suppose",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "stricken motionless, when",
+      "line_number": 16,
+      "notes": null,
+      "original_text": "stricken motionless when",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "a stand-still; to be unable",
+      "line_number": 17,
+      "notes": null,
+      "original_text": "a stand-still to be unable",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "beyond our view, by",
+      "line_number": 17,
+      "notes": null,
+      "original_text": "beyond our view by",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "contracted existence; is the infirmity",
+      "line_number": 19,
+      "notes": null,
+      "original_text": "contracted existence is the infirmity",
+      "page": "003.png",
+      "type": "punctuation"
+    }
+  ],
+  "annotator": "Nex-N2.6",
+  "annotation_date": "2026-11-23T09:00:34.657654",
+  "verified": false,
+  "inference": {
+    "model_id": "or_nex_n2_6",
+    "model": "nex-agi/nex-n2.6",
+    "response_id": "gen-1795445998-SfLosmKy6J7QeBoCpUqa",
+    "provider": "Nex AGI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 37.245,
+    "usage": {
+      "input_tokens": 24494,
+      "output_tokens": 3644,
+      "total_tokens": 28138,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 16384,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 2881,
+      "answer_tokens": 763,
+      "provider_cost_usd": 0.002824016,
+      "raw": {
+        "completion_tokens": 3644,
+        "prompt_tokens": 24494,
+        "total_tokens": 28138,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 2881,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 16384,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.002824016,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.002824016,
+          "upstream_inference_prompt_cost": 0.001366416,
+          "upstream_inference_completions_cost": 0.0014576
+        }
+      }
+    }
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-07",
+  "updated_at": "2026-11-23",
   "next_batch": [
     {
       "model_name": "Muse Wonder Full",
@@ -34,6 +34,17 @@
       "availability_note": "After image compression addressed HTTP 413, two public two-shot attempts each consumed the full 65,536-token output budget on reasoning and returned no answer. The Darkbloom route also returned a shared-pool rate limit before the first response. No private benchmark run or score was published.",
       "source": "https://openrouter.ai/prism-ml/ternary-bonsai-2-9b/providers",
       "next_action": "Recheck provider serving behavior or an alternative compatible route before retrying the same benchmark."
+    },
+    {
+      "model_name": "Ling 3.2 Flash",
+      "vendor": "inclusionAI / Ant Group",
+      "requested_at": "2026-11-23",
+      "status": "provider_rate_limited",
+      "api_model_id": "inclusionai/ling-3.2-flash:free",
+      "availability_checked_at": "2026-11-23",
+      "availability_note": "One public two-shot non-streaming check succeeded after retries. Full benchmark requests repeatedly failed with HTTP 429 rpm_limit_exceeded from Ant Digital upstream_provider_shared_pool, including a delayed isolated public recovery after cooldown. No complete evaluation or score was published.",
+      "source": "https://openrouter.ai/inclusionai/ling-3.2-flash:free",
+      "next_action": "Retry when the upstream shared free pool recovers or a compatible serving route becomes available, retaining the existing benchmark setup."
     }
   ]
 }

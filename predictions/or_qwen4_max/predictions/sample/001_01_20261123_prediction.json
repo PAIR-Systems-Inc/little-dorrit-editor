@@ -1,0 +1,127 @@
+{
+  "image": "001.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "church bells and",
+      "corrected_text": "church bells, and",
+      "line_number": 2,
+      "page": "5"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "wine bottles",
+      "corrected_text": "wine-bottles",
+      "line_number": 11,
+      "page": "5"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "got through",
+      "corrected_text": "got, through",
+      "line_number": 14,
+      "page": "5"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "iron bars fash-",
+      "corrected_text": "iron bars, fash-",
+      "line_number": 14,
+      "page": "5"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "grating where",
+      "corrected_text": "grating, where",
+      "line_number": 17,
+      "page": "5"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "outside and",
+      "corrected_text": "outside; and",
+      "line_number": 29,
+      "page": "5"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "intact in",
+      "corrected_text": "intact, in",
+      "line_number": 30,
+      "page": "5"
+    },
+    {
+      "type": "capitalization",
+      "original_text": "ocean",
+      "corrected_text": "Ocean",
+      "line_number": 31,
+      "page": "5"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "fed looking",
+      "corrected_text": "fed, looking",
+      "line_number": 36,
+      "page": "5"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "bars that",
+      "corrected_text": "bars, that",
+      "line_number": 36,
+      "page": "5"
+    }
+  ],
+  "annotator": "Qwen4 Max",
+  "annotation_date": "2026-11-23T08:53:02.718355",
+  "verified": false,
+  "inference": {
+    "model_id": "or_qwen4_max",
+    "model": "qwen/qwen4-max",
+    "response_id": "gen-1795445565-JsYHf6IAhhosr3UhVJkn",
+    "provider": "Alibaba",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 18.618,
+    "usage": {
+      "input_tokens": 18895,
+      "output_tokens": 1562,
+      "total_tokens": 20457,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 18688,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 989,
+      "answer_tokens": 573,
+      "provider_cost_usd": 0.008304045,
+      "raw": {
+        "completion_tokens": 1562,
+        "prompt_tokens": 18895,
+        "total_tokens": 20457,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 989,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 18688,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.008304045,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.008304045,
+          "upstream_inference_prompt_cost": 0.001626495,
+          "upstream_inference_completions_cost": 0.00667755
+        }
+      }
+    }
+  }
+}

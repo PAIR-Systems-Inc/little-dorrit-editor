@@ -1,0 +1,75 @@
+{
+  "image": "007.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "Chapter I.",
+      "line_number": 0,
+      "notes": null,
+      "original_text": "Chapter I",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "Sun and Shadow.",
+      "line_number": 0,
+      "notes": "Period here?",
+      "original_text": "Sun and Shadow",
+      "page": "003.png",
+      "type": "punctuation"
+    }
+  ],
+  "annotator": "Gemini 4 Neon",
+  "annotation_date": "2026-11-23T09:25:03.483353",
+  "verified": false,
+  "inference": {
+    "model_id": "or_gemini_4_neon",
+    "model": "google/gemini-4-neon",
+    "response_id": "gen-1795447441-xy1xufBZm5ahrYgSuPD0",
+    "provider": "Google AI Studio",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 65.619,
+    "usage": {
+      "input_tokens": 5161,
+      "output_tokens": 6540,
+      "total_tokens": 11701,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 642,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 6379,
+      "answer_tokens": 161,
+      "provider_cost_usd": 0.1117533,
+      "raw": {
+        "completion_tokens": 6540,
+        "prompt_tokens": 5161,
+        "total_tokens": 11701,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 6379,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 642,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.1117533,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.1117533,
+          "upstream_inference_prompt_cost": 0.0136533,
+          "upstream_inference_completions_cost": 0.0981
+        }
+      }
+    }
+  }
+}

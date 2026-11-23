@@ -1,0 +1,78 @@
+{
+  "model_name": "or_gemini_4_neon",
+  "date": "2026-11-23T09:01:43.650769",
+  "annotator": "Gemini 4 Neon",
+  "annotation_date": "2026-11-23T08:58:16.859332",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "heart so",
+      "corrected_text": "heart, so",
+      "observed_line_number": 10,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and predicted edits are labeled as \"punctuation,\" so the type matches exactly. 2) Text Content Accuracy: Both edits change \"heart so\" to \"heart, so,\" inserting a comma after \"heart.\" This captures the exact core correction intended by the ground truth with no discrepancy."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "generous, Mr.",
+      "corrected_text": "generous Mr.",
+      "observed_line_number": 22,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "Edit Type Accuracy: The predicted edit type is \"punctuation,\" which exactly matches the ground truth.\n\nText Content Accuracy: Both ground truth and prediction change \"generous, Mr.\" to \"generous Mr.\", removing the comma after \"generous\" while keeping the rest identical. This captures the core intended punctuation correction exactly."
+    },
+    {
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "insertion",
+      "original_text": "as she",
+      "corrected_text": "as indeed she",
+      "observed_line_number": 27,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as an \"insertion,\" so the edit type matches.\n\n2) Text Content Accuracy: The ground truth intends to insert the word \"indeed\" into the phrase, changing \"as she did\" to \"as indeed she did.\" The prediction changes \"as she\" to \"as indeed she,\" which captures the same core modification: inserting \"indeed\" immediately after \"as\" and before \"she.\" Although the prediction omits the trailing word \"did\" in both the original and corrected spans, this is acceptable as a shorter context window; applying the predicted insertion within the larger phrase would still yield the ground-truth result (\"as indeed she did\"). Therefore, the essential intended change is correctly captured."
+    },
+    {
+      "observed_edit_num": 3,
+      "expected_edit_num": 3,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "length said",
+      "corrected_text": "length, said",
+      "observed_line_number": 31,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "Edit Type Accuracy: The ground truth type is \"punctuation\" and the predicted type is also \"punctuation\", so the type matches exactly. Text Content Accuracy: Both specify the same original_text (\"length said\") and the same corrected_text (\"length, said\"), capturing the identical core change\u2014adding a comma after \"length\". Therefore the prediction matches the ground truth intention."
+    },
+    {
+      "observed_edit_num": 4,
+      "expected_edit_num": 4,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "replacement",
+      "original_text": "I hope so",
+      "corrected_text": "I hoped so",
+      "observed_line_number": 34,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "Edit Type Accuracy: The ground truth edit type is \"replacement\" and the predicted edit type is also \"replacement\", so the type matches exactly. Text Content Accuracy: Both edits replace the exact same original text (\"I hope so\") with the exact same corrected text (\"I hoped so\"), capturing the identical core change. Therefore, the prediction correctly matches the ground truth intention."
+    }
+  ]
+}

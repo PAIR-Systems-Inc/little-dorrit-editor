@@ -1,0 +1,36 @@
+{
+  "model_name": "or_glm_5_3_flashx_legal",
+  "date": "2026-11-23T09:11:26.020507",
+  "annotator": "GLM 5.3 FlashX Legal",
+  "annotation_date": "2026-11-23T09:08:38.798403",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 0.09999999999999998,
+      "fp": 0.45,
+      "fn": 0.45,
+      "type": "capitalization",
+      "original_text": "if he",
+      "corrected_text": "If he",
+      "observed_line_number": 39,
+      "line_diff": 3,
+      "line_number_penalty": 0.9,
+      "judgement": "Edit Type Accuracy: Both ground truth and prediction label the change as \"capitalization,\" so the type matches exactly.\n\nText Content Accuracy: Both specify the same transformation from \"if he\" to \"If he,\" capturing the identical core capitalization change. No discrepancy in the edited text content. Line numbers are ignored as instructed."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 0.6,
+      "fp": 0.2,
+      "fn": 0.2,
+      "type": "replacement",
+      "original_text": "said Clennam",
+      "corrected_text": "asked Clennam",
+      "observed_line_number": 41,
+      "line_diff": 2,
+      "line_number_penalty": 0.4,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as a \"replacement\", so the edit type matches exactly.\n2) Text Content Accuracy: Both specify replacing \"said Clennam\" with \"asked Clennam\". The core textual change is identical, with no divergence in original or corrected text. Line numbers are ignored as instructed, so the mismatch there does not affect correctness."
+    }
+  ]
+}

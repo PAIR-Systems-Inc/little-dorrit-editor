@@ -1,0 +1,111 @@
+{
+  "image": "003.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "Fellow Travellers.",
+      "line_number": 0,
+      "notes": null,
+      "original_text": "Fellow Travellers",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "howling, over",
+      "line_number": 1,
+      "notes": null,
+      "original_text": "howling over",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "yonder, to-day",
+      "line_number": 1,
+      "notes": null,
+      "original_text": "yonder to-day",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "to-day, Sir",
+      "line_number": 1,
+      "notes": null,
+      "original_text": "to-day sir",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "Sir",
+      "line_number": 1,
+      "notes": null,
+      "original_text": "sir",
+      "page": "003.png",
+      "type": "capitalization"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "pockets, and",
+      "line_number": 22,
+      "notes": null,
+      "original_text": "pockets and",
+      "page": "003.png",
+      "type": "punctuation"
+    }
+  ],
+  "annotator": "GLM 5.3 FlashX Legal",
+  "annotation_date": "2026-11-23T09:06:52.125792",
+  "verified": false,
+  "inference": {
+    "model_id": "or_glm_5_3_flashx_legal",
+    "model": "z-ai/glm-5.3-flashx-legal",
+    "response_id": "gen-1795446397-5wGXeyZ6zBLBTdtU1dks",
+    "provider": "Z.AI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 15.721,
+    "usage": {
+      "input_tokens": 23392,
+      "output_tokens": 861,
+      "total_tokens": 24253,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 16512,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 472,
+      "answer_tokens": 389,
+      "provider_cost_usd": 0.00486025,
+      "raw": {
+        "completion_tokens": 861,
+        "prompt_tokens": 23392,
+        "total_tokens": 24253,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 472,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 16512,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.00486025,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.00486025,
+          "upstream_inference_prompt_cost": 0.003784,
+          "upstream_inference_completions_cost": 0.00107625
+        }
+      }
+    }
+  }
+}

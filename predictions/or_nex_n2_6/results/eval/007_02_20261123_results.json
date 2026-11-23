@@ -1,0 +1,22 @@
+{
+  "model_name": "or_nex_n2_6",
+  "date": "2026-11-23T09:12:35.022127",
+  "annotator": "Nex-N2.6",
+  "annotation_date": "2026-11-23T09:09:57.557356",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "Sun and Shadow",
+      "corrected_text": "Sun and Shadow.",
+      "observed_line_number": 0,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: The ground truth edit type is \"punctuation\" and the predicted edit type is also \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is adding a period to make \"Sun and Shadow\" \u2192 \"Sun and Shadow.\". The predicted edit specifies the same original and corrected text, capturing the identical core change. The additional note about a handwritten query does not alter the edit content.\n\nTherefore, the prediction correctly captures the ground truth edit."
+    }
+  ]
+}

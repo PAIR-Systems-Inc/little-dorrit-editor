@@ -1,0 +1,141 @@
+{
+  "image": "012.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "Chapter XXIX",
+      "corrected_text": "Chapter XXIX.",
+      "line_number": 0,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "DREAMING",
+      "corrected_text": "DREAMING.",
+      "line_number": 0,
+      "page": "373"
+    },
+    {
+      "type": "capitalization",
+      "original_text": "city",
+      "corrected_text": "City",
+      "line_number": 1,
+      "page": "373"
+    },
+    {
+      "type": "replacement",
+      "original_text": "return of",
+      "corrected_text": "return to",
+      "line_number": 5,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "them,",
+      "corrected_text": "them;",
+      "line_number": 10,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "existence at",
+      "corrected_text": "existence, at",
+      "line_number": 14,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "it to",
+      "corrected_text": "it; to",
+      "line_number": 15,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "motionless when",
+      "corrected_text": "motionless, when",
+      "line_number": 15,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "stand-still to",
+      "corrected_text": "stand-still; to",
+      "line_number": 16,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "view by",
+      "corrected_text": "view, by",
+      "line_number": 16,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "existence is",
+      "corrected_text": "existence; is",
+      "line_number": 18,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "liege lord",
+      "corrected_text": "liege-lord",
+      "line_number": 25,
+      "page": "373"
+    }
+  ],
+  "annotator": "Gemini 4 Hydrogen",
+  "annotation_date": "2026-11-23T09:29:14.773968",
+  "verified": false,
+  "inference": {
+    "model_id": "or_gemini_4_hydrogen",
+    "model": "google/gemini-4-hydrogen",
+    "response_id": "gen-1795447732-Mq6QgFiN3oWp3BEvgSJM",
+    "provider": "Google AI Studio",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 23.506,
+    "usage": {
+      "input_tokens": 5172,
+      "output_tokens": 5334,
+      "total_tokens": 10506,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 3123,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 4624,
+      "answer_tokens": 710,
+      "provider_cost_usd": 0.043312725,
+      "raw": {
+        "completion_tokens": 5334,
+        "prompt_tokens": 5172,
+        "total_tokens": 10506,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 4624,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 3123,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.043312725,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.043312725,
+          "upstream_inference_prompt_cost": 0.003307725,
+          "upstream_inference_completions_cost": 0.040005
+        }
+      }
+    }
+  }
+}

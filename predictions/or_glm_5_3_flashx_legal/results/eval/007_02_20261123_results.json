@@ -1,0 +1,36 @@
+{
+  "model_name": "or_glm_5_3_flashx_legal",
+  "date": "2026-11-23T09:12:29.783608",
+  "annotator": "GLM 5.3 FlashX Legal",
+  "annotation_date": "2026-11-23T09:09:36.189425",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 0.9,
+      "fp": 0.04999999999999999,
+      "fn": 0.04999999999999999,
+      "type": "punctuation",
+      "original_text": "Sun and Shadow",
+      "corrected_text": "Sun and Shadow.",
+      "observed_line_number": 1,
+      "line_diff": 1,
+      "line_number_penalty": 0.1,
+      "judgement": "1) Edit Type Accuracy: The ground truth type is \"punctuation\" and the predicted type is also \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is adding a period to \"Sun and Shadow\" \u2192 \"Sun and Shadow.\" The prediction identifies the same original text and the same corrected text with the added period. The added note about a handwritten query does not alter the core edit. Therefore, the predicted edit captures the same essential punctuation change."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": null,
+      "tp": 0.0,
+      "fp": 1.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "Chapter I",
+      "corrected_text": "Chapter I.",
+      "observed_line_number": 0,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False positive: no matching ground truth edit found"
+    }
+  ]
+}

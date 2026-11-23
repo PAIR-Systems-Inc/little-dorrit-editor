@@ -1,0 +1,111 @@
+{
+  "image": "011.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "that, in",
+      "line_number": 10,
+      "notes": null,
+      "original_text": "that in",
+      "page": "372.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "fancy, whatever",
+      "line_number": 10,
+      "notes": null,
+      "original_text": "fancy whatever",
+      "page": "372.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "is now.\" \"Thank you,\"",
+      "line_number": 16,
+      "notes": "Handwritten 'Thank you,' inserted at end of paragraph",
+      "original_text": "is now.\"",
+      "page": "372.png",
+      "type": "insertion"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "shore, and",
+      "line_number": 25,
+      "notes": null,
+      "original_text": "shore and",
+      "page": "372.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "within-doors",
+      "line_number": 28,
+      "notes": null,
+      "original_text": "within doors",
+      "page": "372.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "than once",
+      "line_number": 33,
+      "notes": null,
+      "original_text": "that once",
+      "page": "372.png",
+      "type": "replacement"
+    }
+  ],
+  "annotator": "Particle-1",
+  "annotation_date": "2026-11-23T08:59:45.636650",
+  "verified": false,
+  "inference": {
+    "model_id": "or_particle_1",
+    "model": "particle-ai/particle-1",
+    "response_id": "gen-1795445962-HLgHp9V4w31spAwdx4pS",
+    "provider": "Particle AI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 23.926,
+    "usage": {
+      "input_tokens": 4634,
+      "output_tokens": 3657,
+      "total_tokens": 8291,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 3584,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 3266,
+      "answer_tokens": 391,
+      "provider_cost_usd": 0.00200952,
+      "raw": {
+        "completion_tokens": 3657,
+        "prompt_tokens": 4634,
+        "total_tokens": 8291,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 3266,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 3584,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.00200952,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.00200952,
+          "upstream_inference_prompt_cost": 0.00018102,
+          "upstream_inference_completions_cost": 0.0018285
+        }
+      }
+    }
+  }
+}

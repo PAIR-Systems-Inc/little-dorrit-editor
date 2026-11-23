@@ -1,0 +1,64 @@
+{
+  "image": "007.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "Shadow",
+      "corrected_text": "Shadow.",
+      "line_number": 0,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "DaisyRose 27B",
+  "annotation_date": "2026-11-23T09:27:59.506964",
+  "verified": false,
+  "inference": {
+    "model_id": "or_daisyrose_27b",
+    "model": "radixark/daisyrose-27b",
+    "response_id": "gen-1795447552-IGxqxJI5tyaJ6juiZisW",
+    "provider": "DeepInfra",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 127.785,
+    "usage": {
+      "input_tokens": 18830,
+      "output_tokens": 11518,
+      "total_tokens": 30348,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 13056,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 11450,
+      "answer_tokens": 68,
+      "provider_cost_usd": 0.02295195,
+      "raw": {
+        "completion_tokens": 11518,
+        "prompt_tokens": 18830,
+        "total_tokens": 30348,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 11450,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 13056,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.02295195,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.02295195,
+          "upstream_inference_prompt_cost": 0.0013557,
+          "upstream_inference_completions_cost": 0.02159625
+        }
+      }
+    }
+  }
+}

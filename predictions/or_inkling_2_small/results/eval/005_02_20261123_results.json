@@ -1,0 +1,36 @@
+{
+  "model_name": "or_inkling_2_small",
+  "date": "2026-11-23T09:11:13.961665",
+  "annotator": "Inkling 2 Small",
+  "annotation_date": "2026-11-23T09:08:13.306672",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "capitalization",
+      "original_text": "if",
+      "corrected_text": "If",
+      "observed_line_number": 36,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: The predicted edit type is \"capitalization,\" which matches the ground truth exactly.\n\n2) Text Content Accuracy: The ground truth capitalizes the initial word in the phrase \"if he\" \u2192 \"If he.\" The prediction captures the same core change by capitalizing \"if\" \u2192 \"If.\" Although it omits the following word \"he\" from the original/corrected text span, the essential intended correction (capitalizing \u201cif\u201d) is accurately represented, and extra surrounding context is not required."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "replacement",
+      "original_text": "said",
+      "corrected_text": "asked",
+      "observed_line_number": 39,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as a \"replacement\", so the edit type matches.\n\n2) Text Content Accuracy: The ground truth changes \"said\" to \"asked\" in the phrase \"said Clennam\" \u2192 \"asked Clennam\". The prediction captures the core intended substitution by replacing \"said\" with \"asked\". Although it omits the surrounding context (\"Clennam\"), this is acceptable because the essential change is correctly identified."
+    }
+  ]
+}

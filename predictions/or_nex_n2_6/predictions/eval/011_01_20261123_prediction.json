@@ -1,0 +1,111 @@
+{
+  "image": "011.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "and that, in",
+      "line_number": 10,
+      "notes": null,
+      "original_text": "and that in",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "fancy, whatever",
+      "line_number": 10,
+      "notes": null,
+      "original_text": "fancy whatever",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "\"Thank you,\"",
+      "line_number": 16,
+      "notes": "Handwritten 'Thank you,' replaces the printed exclamatory 'Thank you!'",
+      "original_text": "\"Thank you!\"",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "shore, and",
+      "line_number": 24,
+      "notes": null,
+      "original_text": "shore and",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "within-doors",
+      "line_number": 27,
+      "notes": null,
+      "original_text": "within doors",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "than",
+      "line_number": 32,
+      "notes": null,
+      "original_text": "that",
+      "page": "003.png",
+      "type": "replacement"
+    }
+  ],
+  "annotator": "Nex-N2.6",
+  "annotation_date": "2026-11-23T08:59:35.122867",
+  "verified": false,
+  "inference": {
+    "model_id": "or_nex_n2_6",
+    "model": "nex-agi/nex-n2.6",
+    "response_id": "gen-1795445948-tQnRUjUsv5ah89Xik2wX",
+    "provider": "Nex AGI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 28.554,
+    "usage": {
+      "input_tokens": 24136,
+      "output_tokens": 2069,
+      "total_tokens": 26205,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 16384,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 1675,
+      "answer_tokens": 394,
+      "provider_cost_usd": 0.002151056,
+      "raw": {
+        "completion_tokens": 2069,
+        "prompt_tokens": 24136,
+        "total_tokens": 26205,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1675,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 16384,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.002151056,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.002151056,
+          "upstream_inference_prompt_cost": 0.001323456,
+          "upstream_inference_completions_cost": 0.0008276
+        }
+      }
+    }
+  }
+}

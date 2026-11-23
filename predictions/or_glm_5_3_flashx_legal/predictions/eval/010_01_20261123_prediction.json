@@ -1,0 +1,111 @@
+{
+  "image": "010.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "from hers, and",
+      "line_number": 14,
+      "notes": null,
+      "original_text": "from hers, and",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "on hers, matters",
+      "line_number": 16,
+      "notes": null,
+      "original_text": "on hers, matters",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "for a moment, with",
+      "line_number": 22,
+      "notes": null,
+      "original_text": "for a moment, with",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "so beautiful, that",
+      "line_number": 25,
+      "notes": null,
+      "original_text": "so beautiful, that",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "that Papa had abandoned",
+      "line_number": 33,
+      "notes": null,
+      "original_text": "that papa had abandoned",
+      "page": "003.png",
+      "type": "capitalization"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "he thought directly \"They",
+      "line_number": 34,
+      "notes": null,
+      "original_text": "he thought directly, \"They",
+      "page": "003.png",
+      "type": "punctuation"
+    }
+  ],
+  "annotator": "GLM 5.3 FlashX Legal",
+  "annotation_date": "2026-11-23T08:58:15.537482",
+  "verified": false,
+  "inference": {
+    "model_id": "or_glm_5_3_flashx_legal",
+    "model": "z-ai/glm-5.3-flashx-legal",
+    "response_id": "gen-1795445878-8mbGNQD9dZFp10felflO",
+    "provider": "Z.AI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 17.524,
+    "usage": {
+      "input_tokens": 23380,
+      "output_tokens": 786,
+      "total_tokens": 24166,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 16512,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 384,
+      "answer_tokens": 402,
+      "provider_cost_usd": 0.00476206,
+      "raw": {
+        "completion_tokens": 786,
+        "prompt_tokens": 23380,
+        "total_tokens": 24166,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 384,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 16512,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.00476206,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.00476206,
+          "upstream_inference_prompt_cost": 0.00377956,
+          "upstream_inference_completions_cost": 0.0009825
+        }
+      }
+    }
+  }
+}

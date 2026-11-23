@@ -1,0 +1,113 @@
+{
+  "image": "008.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "Chapter XI",
+      "corrected_text": "Chapter XI.",
+      "line_number": 0,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "Let Loose",
+      "corrected_text": "Let Loose.",
+      "line_number": 0,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "dull autumn",
+      "corrected_text": "dull, autumn",
+      "line_number": 1,
+      "page": "003.png"
+    },
+    {
+      "type": "insertion",
+      "original_text": "Saone",
+      "corrected_text": "Sa\u00f4ne",
+      "line_number": 1,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "poplar trees",
+      "corrected_text": "poplar-trees",
+      "line_number": 6,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "One man slowly",
+      "corrected_text": "One man, slowly",
+      "line_number": 9,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "Chalons was",
+      "corrected_text": "Chalons, was",
+      "line_number": 9,
+      "page": "003.png"
+    },
+    {
+      "type": "insertion",
+      "original_text": "sodden",
+      "corrected_text": "soddened",
+      "line_number": 14,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "Qwen4 Max",
+  "annotation_date": "2026-11-23T09:10:35.404668",
+  "verified": false,
+  "inference": {
+    "model_id": "or_qwen4_max",
+    "model": "qwen/qwen4-max",
+    "response_id": "gen-1795446614-ll0eM3KBpYSOD7xgH0xP",
+    "provider": "Alibaba",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 21.984,
+    "usage": {
+      "input_tokens": 18989,
+      "output_tokens": 2127,
+      "total_tokens": 21116,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 18944,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 1646,
+      "answer_tokens": 481,
+      "provider_cost_usd": 0.01050681,
+      "raw": {
+        "completion_tokens": 2127,
+        "prompt_tokens": 18989,
+        "total_tokens": 21116,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1646,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 18944,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.01050681,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.01050681,
+          "upstream_inference_prompt_cost": 0.001413885,
+          "upstream_inference_completions_cost": 0.009092925
+        }
+      }
+    }
+  }
+}

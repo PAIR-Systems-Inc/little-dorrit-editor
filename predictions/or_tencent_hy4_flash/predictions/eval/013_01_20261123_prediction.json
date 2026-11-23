@@ -1,0 +1,127 @@
+{
+  "image": "013.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "Clennam:",
+      "corrected_text": "Clennam;",
+      "line_number": 1,
+      "page": "003.png"
+    },
+    {
+      "type": "replacement",
+      "original_text": "dryest",
+      "corrected_text": "driest",
+      "line_number": 6,
+      "page": "003.png"
+    },
+    {
+      "type": "insertion",
+      "original_text": "been little",
+      "corrected_text": "been a little",
+      "line_number": 10,
+      "page": "003.png"
+    },
+    {
+      "type": "insertion",
+      "original_text": "said to boiling-over old Christian",
+      "corrected_text": "said to that boiling-over old Christian",
+      "line_number": 11,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "twenty,",
+      "corrected_text": "twenty;",
+      "line_number": 15,
+      "page": "003.png"
+    },
+    {
+      "type": "italicize",
+      "original_text": "him",
+      "corrected_text": "him",
+      "line_number": 30,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "one\u201d",
+      "corrected_text": "one.\u201d",
+      "line_number": 32,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "now,",
+      "corrected_text": "now",
+      "line_number": 34,
+      "page": "003.png"
+    },
+    {
+      "type": "replacement",
+      "original_text": "authorize",
+      "corrected_text": "authorise",
+      "line_number": 37,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "now,",
+      "corrected_text": "now",
+      "line_number": 37,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "Tencent Hy4 Flash",
+  "annotation_date": "2026-11-23T09:02:42.922811",
+  "verified": false,
+  "inference": {
+    "model_id": "or_tencent_hy4_flash",
+    "model": "tencent/hy4-flash",
+    "response_id": "gen-1795446021-W15piewyh8LpOPsiMYK1",
+    "provider": "Tencent",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 143.006,
+    "usage": {
+      "input_tokens": 13935,
+      "output_tokens": 21467,
+      "total_tokens": 35402,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 9216,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 20950,
+      "answer_tokens": 517,
+      "provider_cost_usd": 0.0031951025,
+      "raw": {
+        "completion_tokens": 21467,
+        "prompt_tokens": 13935,
+        "total_tokens": 35402,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 20950,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 9216,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.0031951025,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0031951025,
+          "upstream_inference_prompt_cost": 0.000178989,
+          "upstream_inference_completions_cost": 0.0030161135
+        }
+      }
+    }
+  }
+}

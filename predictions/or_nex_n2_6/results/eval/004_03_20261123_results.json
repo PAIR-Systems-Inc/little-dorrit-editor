@@ -1,0 +1,64 @@
+{
+  "model_name": "or_nex_n2_6",
+  "date": "2026-11-23T09:25:08.453169",
+  "annotator": "Nex-N2.6",
+  "annotation_date": "2026-11-23T09:22:43.781247",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "\"No sir,",
+      "corrected_text": "\"No, sir,",
+      "observed_line_number": 10,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as \"punctuation,\" so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth intends to insert a comma after \"No\" (\"No sir\" \u2192 \"No, sir\"). The predicted edit, although it includes extra surrounding context (an opening quote and an existing comma after \"sir\"), performs the same core punctuation change: it changes \"No sir\" to \"No, sir\" within the quoted segment (\"\\\"No sir,\" \u2192 \"\\\"No, sir,\"). This captures the essential intended correction."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "cold stones!\"",
+      "corrected_text": "cold stones?\"",
+      "observed_line_number": 29,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: The predicted edit type is \"punctuation,\" which exactly matches the ground truth type.\n\n2) Text Content Accuracy: The ground truth change is replacing the exclamation point with a question mark in the phrase \"cold stones!\" \u2192 \"cold stones?\". The prediction captures the same core change (\"cold stones!\\\"\" \u2192 \"cold stones?\\\"\") and merely includes an adjacent closing quotation mark as additional context. The essential punctuation substitution is identical to the ground truth intention."
+    },
+    {
+      "observed_edit_num": 2,
+      "expected_edit_num": null,
+      "tp": 0.0,
+      "fp": 1.0,
+      "fn": 0.0,
+      "type": "capitalization",
+      "original_text": "might think, why did",
+      "corrected_text": "might think, \"Why did",
+      "observed_line_number": 28,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False positive: no matching ground truth edit found"
+    },
+    {
+      "observed_edit_num": null,
+      "expected_edit_num": 2,
+      "tp": 0.0,
+      "fp": 0.0,
+      "fn": 1.0,
+      "type": "capitalization",
+      "original_text": "why did he dine",
+      "corrected_text": "Why did he dine",
+      "observed_line_number": null,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False negative: ground truth edit not found in prediction"
+    }
+  ]
+}

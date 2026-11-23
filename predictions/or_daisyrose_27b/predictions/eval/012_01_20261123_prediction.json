@@ -1,0 +1,127 @@
+{
+  "image": "012.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "capitalization",
+      "original_text": "city",
+      "corrected_text": "City",
+      "line_number": 1,
+      "page": "003.png"
+    },
+    {
+      "type": "replacement",
+      "original_text": "return of",
+      "corrected_text": "return to",
+      "line_number": 5,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "them images",
+      "corrected_text": "them; images",
+      "line_number": 10,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "existence at",
+      "corrected_text": "existence, at",
+      "line_number": 14,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "it to",
+      "corrected_text": "it; to",
+      "line_number": 15,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "motionless when",
+      "corrected_text": "motionless, when",
+      "line_number": 15,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "stand-still to",
+      "corrected_text": "stand-still; to",
+      "line_number": 16,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "view by",
+      "corrected_text": "view; by",
+      "line_number": 16,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "existence is",
+      "corrected_text": "existence; is",
+      "line_number": 18,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "liege lord",
+      "corrected_text": "liege, lord",
+      "line_number": 25,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "DaisyRose 27B",
+  "annotation_date": "2026-11-23T09:02:14.042321",
+  "verified": false,
+  "inference": {
+    "model_id": "or_daisyrose_27b",
+    "model": "radixark/daisyrose-27b",
+    "response_id": "gen-1795445964-xZIvaZ3O2pHLDA6U8rRS",
+    "provider": "DeepInfra",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 170.728,
+    "usage": {
+      "input_tokens": 19300,
+      "output_tokens": 12320,
+      "total_tokens": 31620,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 13056,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 11725,
+      "answer_tokens": 595,
+      "provider_cost_usd": 0.0245262,
+      "raw": {
+        "completion_tokens": 12320,
+        "prompt_tokens": 19300,
+        "total_tokens": 31620,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 11725,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 13056,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.0245262,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0245262,
+          "upstream_inference_prompt_cost": 0.0014262,
+          "upstream_inference_completions_cost": 0.0231
+        }
+      }
+    }
+  }
+}

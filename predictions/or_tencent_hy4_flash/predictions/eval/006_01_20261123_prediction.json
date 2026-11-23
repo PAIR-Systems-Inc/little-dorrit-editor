@@ -1,0 +1,106 @@
+{
+  "image": "006.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "highroad",
+      "corrected_text": "high-road",
+      "line_number": 1,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "seas",
+      "corrected_text": "seas,",
+      "line_number": 13,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "association",
+      "corrected_text": "association,",
+      "line_number": 15,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "earnestly",
+      "corrected_text": "earnestly,",
+      "line_number": 18,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "said",
+      "corrected_text": "said,",
+      "line_number": 23,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "said",
+      "corrected_text": "said,",
+      "line_number": 25,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "Clennam",
+      "corrected_text": "Clennam,",
+      "line_number": 29,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "Tencent Hy4 Flash",
+  "annotation_date": "2026-11-23T08:54:48.528047",
+  "verified": false,
+  "inference": {
+    "model_id": "or_tencent_hy4_flash",
+    "model": "tencent/hy4-flash",
+    "response_id": "gen-1795445570-Hqupr2Xv2FXQc4bkbApy",
+    "provider": "Tencent",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 119.597,
+    "usage": {
+      "input_tokens": 13935,
+      "output_tokens": 17461,
+      "total_tokens": 31396,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 9216,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 17091,
+      "answer_tokens": 370,
+      "provider_cost_usd": 0.0026322595,
+      "raw": {
+        "completion_tokens": 17461,
+        "prompt_tokens": 13935,
+        "total_tokens": 31396,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 17091,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 9216,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.0026322595,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0026322595,
+          "upstream_inference_prompt_cost": 0.000178989,
+          "upstream_inference_completions_cost": 0.0024532705
+        }
+      }
+    }
+  }
+}

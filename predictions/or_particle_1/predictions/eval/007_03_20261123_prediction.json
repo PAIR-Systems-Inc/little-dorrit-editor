@@ -1,0 +1,64 @@
+{
+  "image": "007.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "Sun and Shadow.",
+      "corrected_text": "Sun and Shadow",
+      "line_number": 0,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "Particle-1",
+  "annotation_date": "2026-11-23T09:24:55.222265",
+  "verified": false,
+  "inference": {
+    "model_id": "or_particle_1",
+    "model": "particle-ai/particle-1",
+    "response_id": "gen-1795447481-y7MruJ0nTvQCKCmbsbSs",
+    "provider": "Particle AI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 14.574,
+    "usage": {
+      "input_tokens": 4634,
+      "output_tokens": 1522,
+      "total_tokens": 6156,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 3584,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 1462,
+      "answer_tokens": 60,
+      "provider_cost_usd": 0.00094202,
+      "raw": {
+        "completion_tokens": 1522,
+        "prompt_tokens": 4634,
+        "total_tokens": 6156,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1462,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 3584,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.00094202,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.00094202,
+          "upstream_inference_prompt_cost": 0.00018102,
+          "upstream_inference_completions_cost": 0.000761
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "image": "004.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "capitalization",
+      "original_text": "why",
+      "corrected_text": "Why",
+      "line_number": 28,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "cold stones",
+      "corrected_text": "cold stones?",
+      "line_number": 29,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "Inkling 2 Mini",
+  "annotation_date": "2026-11-23T09:22:54.674566",
+  "verified": false,
+  "inference": {
+    "model_id": "or_inkling_2_mini",
+    "model": "thinkingmachines/inkling-2-mini",
+    "response_id": "gen-1795447350-WKjWBZqe8UVA75Wj0Kqi",
+    "provider": "PrimeIntellect",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 24.518,
+    "usage": {
+      "input_tokens": 13317,
+      "output_tokens": 3802,
+      "total_tokens": 17119,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 3643,
+      "answer_tokens": 159,
+      "provider_cost_usd": 0.002139375,
+      "raw": {
+        "completion_tokens": 3802,
+        "prompt_tokens": 13317,
+        "total_tokens": 17119,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 3643,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.002139375,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.002139375,
+          "upstream_inference_prompt_cost": 0.000998775,
+          "upstream_inference_completions_cost": 0.0011406
+        }
+      }
+    }
+  }
+}

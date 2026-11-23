@@ -1,0 +1,64 @@
+{
+  "model_name": "or_glm_5_3_flashx_legal",
+  "date": "2026-11-23T09:10:37.848745",
+  "annotator": "GLM 5.3 FlashX Legal",
+  "annotation_date": "2026-11-23T09:07:27.272942",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "capitalization",
+      "original_text": "why did he dine",
+      "corrected_text": "Why did he dine",
+      "observed_line_number": 28,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and predicted edit are labeled as \"capitalization\", so the type matches exactly.\n2) Text Content Accuracy: Both specify the same change from \"why did he dine\" to \"Why did he dine\", capitalizing the initial 'w'. The predicted notes add extra context about a marginal instruction but do not alter the core edit. Therefore, the prediction captures the ground truth intention."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "cold stones!\" She",
+      "corrected_text": "cold stones?\" She",
+      "observed_line_number": 29,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as \"punctuation,\" so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is specifically converting the exclamation point to a question mark in \"cold stones!\" \u2192 \"cold stones?\". The predicted edit performs the same core substitution (\"cold stones!\\\" She\" \u2192 \"cold stones?\\\" She\"). The added surrounding context (the closing quote and the following word \"She\") does not alter the essential correction, and the intended punctuation change is correctly captured."
+    },
+    {
+      "observed_edit_num": 2,
+      "expected_edit_num": null,
+      "tp": 0.0,
+      "fp": 1.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "No,sir",
+      "corrected_text": "No, sir",
+      "observed_line_number": 10,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False positive: no matching ground truth edit found"
+    },
+    {
+      "observed_edit_num": null,
+      "expected_edit_num": 2,
+      "tp": 0.0,
+      "fp": 0.0,
+      "fn": 1.0,
+      "type": "punctuation",
+      "original_text": "No sir",
+      "corrected_text": "No, sir",
+      "observed_line_number": null,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False negative: ground truth edit not found in prediction"
+    }
+  ]
+}

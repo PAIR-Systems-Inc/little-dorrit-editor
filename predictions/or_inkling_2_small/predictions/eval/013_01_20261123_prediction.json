@@ -1,0 +1,147 @@
+{
+  "image": "013.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "Clennam;",
+      "line_number": 1,
+      "notes": null,
+      "original_text": "Clennam",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "driest",
+      "line_number": 6,
+      "notes": null,
+      "original_text": "dryest",
+      "page": "003.png",
+      "type": "replacement"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "of snorts",
+      "line_number": 6,
+      "notes": null,
+      "original_text": "snorts",
+      "page": "003.png",
+      "type": "insertion"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "little",
+      "line_number": 10,
+      "notes": null,
+      "original_text": "little",
+      "page": "003.png",
+      "type": "italicize"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "",
+      "line_number": 11,
+      "notes": null,
+      "original_text": "that",
+      "page": "003.png",
+      "type": "deletion"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "benevolence bubbling out of him",
+      "line_number": 30,
+      "notes": null,
+      "original_text": "benevolence bubbling out of him",
+      "page": "003.png",
+      "type": "italicize"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "now,",
+      "line_number": 34,
+      "notes": null,
+      "original_text": "now",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "authorise",
+      "line_number": 37,
+      "notes": null,
+      "original_text": "authorize",
+      "page": "003.png",
+      "type": "replacement"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "you,",
+      "line_number": 37,
+      "notes": null,
+      "original_text": "you",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "now,",
+      "line_number": 37,
+      "notes": null,
+      "original_text": "now",
+      "page": "003.png",
+      "type": "punctuation"
+    }
+  ],
+  "annotator": "Inkling 2 Small",
+  "annotation_date": "2026-11-23T09:01:11.478049",
+  "verified": false,
+  "inference": {
+    "model_id": "or_inkling_2_small",
+    "model": "thinkingmachines/inkling-2-small",
+    "response_id": "gen-1795446039-rM4saZvkJzMIEGocBFLp",
+    "provider": "PrimeIntellect",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 33.339,
+    "usage": {
+      "input_tokens": 13317,
+      "output_tokens": 9868,
+      "total_tokens": 23185,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 8944,
+      "answer_tokens": 924,
+      "provider_cost_usd": 0.00693155,
+      "raw": {
+        "completion_tokens": 9868,
+        "prompt_tokens": 13317,
+        "total_tokens": 23185,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 8944,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.00693155,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.00693155,
+          "upstream_inference_prompt_cost": 0.00199755,
+          "upstream_inference_completions_cost": 0.004934
+        }
+      }
+    }
+  }
+}

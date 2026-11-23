@@ -1,0 +1,36 @@
+{
+  "model_name": "or_openai_gpt_6_2_sol",
+  "date": "2026-11-23T09:11:05.570460",
+  "annotator": "GPT-6.2 Sol (OR)",
+  "annotation_date": "2026-11-23T09:08:09.293370",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "capitalization",
+      "original_text": "if",
+      "corrected_text": "If",
+      "observed_line_number": 36,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"capitalization,\" so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth capitalizes the initial word in the phrase \"if he\" \u2192 \"If he.\" The predicted edit capitalizes \"if\" \u2192 \"If,\" which captures the same core change (capitalizing the word \"if\" at the start of that phrase/sentence). The omission of the following word \"he\" is acceptable since it is just additional context and does not change the essential correction.\n\nTherefore, the predicted edit correctly reflects the ground truth\u2019s intention."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "replacement",
+      "original_text": "said",
+      "corrected_text": "asked",
+      "observed_line_number": 39,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: The ground truth edit is a \"replacement,\" and the predicted edit is also a \"replacement,\" so the edit type matches exactly.\n\n2) Text Content Accuracy: The ground truth changes \"said Clennam\" to \"asked Clennam,\" meaning the essential correction is substituting the word \"said\" with \"asked\" while leaving \"Clennam\" unchanged. The prediction captures this core change by replacing \"said\" with \"asked\"; it simply omits the unchanged surrounding context (\"Clennam\"). Omitting unchanged context is acceptable under the criteria, so the intended correction is accurately represented."
+    }
+  ]
+}

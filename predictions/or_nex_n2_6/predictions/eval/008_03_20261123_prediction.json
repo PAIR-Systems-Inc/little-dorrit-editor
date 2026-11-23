@@ -1,0 +1,111 @@
+{
+  "image": "008.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "A late, dull",
+      "line_number": 1,
+      "notes": "Comma inserted after 'late' (caret mark below the line).",
+      "original_text": "A late dull",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "The",
+      "line_number": 1,
+      "notes": "Caret mark above 'The' at the end of the line indicates an insertion; the text to be inserted is not written on the page.",
+      "original_text": "The",
+      "page": "003.png",
+      "type": "insertion"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "poplar-trees",
+      "line_number": 6,
+      "notes": "Margin note 'hyphen' with a stroke through the 'r' of 'poplar' indicates the compound should carry a hyphen.",
+      "original_text": "poplar trees",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "One man, slowly",
+      "line_number": 9,
+      "notes": "Comma inserted after 'man'.",
+      "original_text": "One man slowly",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "towards Chalons, was",
+      "line_number": 9,
+      "notes": "Comma inserted after 'Chalons'.",
+      "original_text": "towards Chalons was",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "soddened with wet",
+      "line_number": 14,
+      "notes": "Handwritten 'ed' with insertion caret between 'sodden' and 'with'.",
+      "original_text": "sodden with wet",
+      "page": "003.png",
+      "type": "insertion"
+    }
+  ],
+  "annotator": "Nex-N2.6",
+  "annotation_date": "2026-11-23T09:28:07.933029",
+  "verified": false,
+  "inference": {
+    "model_id": "or_nex_n2_6",
+    "model": "nex-agi/nex-n2.6",
+    "response_id": "gen-1795447590-sU2qp7PisHEYfAP89alZ",
+    "provider": "Nex AGI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 98.103,
+    "usage": {
+      "input_tokens": 24352,
+      "output_tokens": 4045,
+      "total_tokens": 28397,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 24320,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 3548,
+      "answer_tokens": 497,
+      "provider_cost_usd": 0.00220552,
+      "raw": {
+        "completion_tokens": 4045,
+        "prompt_tokens": 24352,
+        "total_tokens": 28397,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 3548,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 24320,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.00220552,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.00220552,
+          "upstream_inference_prompt_cost": 0.00058752,
+          "upstream_inference_completions_cost": 0.001618
+        }
+      }
+    }
+  }
+}

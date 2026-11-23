@@ -1,0 +1,22 @@
+{
+  "model_name": "or_daisyrose_27b",
+  "date": "2026-11-23T09:30:30.635562",
+  "annotator": "DaisyRose 27B",
+  "annotation_date": "2026-11-23T09:27:59.506964",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "Shadow",
+      "corrected_text": "Shadow.",
+      "observed_line_number": 0,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is adding a period to the end of the phrase \"Sun and Shadow\" (i.e., making the title end with a period). The prediction applies the same core change\u2014adding a period at the end\u2014though it uses a shorter span (\"Shadow\" \u2192 \"Shadow.\"). Since \"Shadow\" is the final word of \"Sun and Shadow\", the prediction still captures the essential intent: append a period to the end of the title/line."
+    }
+  ]
+}

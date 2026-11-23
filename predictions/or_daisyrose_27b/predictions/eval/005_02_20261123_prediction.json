@@ -1,0 +1,71 @@
+{
+  "image": "005.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "capitalization",
+      "original_text": "if",
+      "corrected_text": "If",
+      "line_number": 36,
+      "page": "003.png"
+    },
+    {
+      "type": "replacement",
+      "original_text": "said",
+      "corrected_text": "asked",
+      "line_number": 39,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "DaisyRose 27B",
+  "annotation_date": "2026-11-23T09:10:18.197311",
+  "verified": false,
+  "inference": {
+    "model_id": "or_daisyrose_27b",
+    "model": "radixark/daisyrose-27b",
+    "response_id": "gen-1795446590-OqeIXDM6BxgWMv9dr2zM",
+    "provider": "DeepInfra",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 28.675,
+    "usage": {
+      "input_tokens": 18881,
+      "output_tokens": 3176,
+      "total_tokens": 22057,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 13056,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 3052,
+      "answer_tokens": 124,
+      "provider_cost_usd": 0.00731835,
+      "raw": {
+        "completion_tokens": 3176,
+        "prompt_tokens": 18881,
+        "total_tokens": 22057,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 3052,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 13056,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.00731835,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.00731835,
+          "upstream_inference_prompt_cost": 0.00136335,
+          "upstream_inference_completions_cost": 0.005955
+        }
+      }
+    }
+  }
+}

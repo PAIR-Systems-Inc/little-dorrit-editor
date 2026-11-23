@@ -1,0 +1,78 @@
+{
+  "model_name": "or_openai_gpt_6_2_sol",
+  "date": "2026-11-23T09:16:09.809875",
+  "annotator": "GPT-6.2 Sol (OR)",
+  "annotation_date": "2026-11-23T09:12:56.852202",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "heart so",
+      "corrected_text": "heart, so",
+      "observed_line_number": 10,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "Edit Type Accuracy: The predicted edit type is \"punctuation,\" which exactly matches the ground truth type.\n\nText Content Accuracy: Both ground truth and prediction change the exact same span from \"heart so\" to \"heart, so,\" inserting a comma after \"heart.\" This captures the core intended correction with no deviation."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "generous, Mr.",
+      "corrected_text": "generous Mr.",
+      "observed_line_number": 22,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "Edit Type Accuracy: The predicted edit type is \"punctuation,\" which exactly matches the ground truth type.\nText Content Accuracy: Both ground truth and prediction change \"generous, Mr.\" to \"generous Mr.\", i.e., removing the comma after \"generous\" while leaving the rest unchanged. This captures the core intended correction exactly."
+    },
+    {
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "insertion",
+      "original_text": "as she",
+      "corrected_text": "as indeed she",
+      "observed_line_number": 27,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as an \"insertion,\" so the edit type matches.\n\n2) Text Content Accuracy: The ground truth changes \"as she did\" to \"as indeed she did,\" whose core effect is inserting the word \"indeed\" after \"as\" (before \"she\"). The predicted edit changes \"as she\" to \"as indeed she,\" which captures the same essential insertion of \"indeed\" in the correct location. Although the prediction uses a shorter text span and omits the trailing \"did,\" it still reflects the same intended correction (adding \"indeed\")."
+    },
+    {
+      "observed_edit_num": 3,
+      "expected_edit_num": 3,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "length said",
+      "corrected_text": "length, said",
+      "observed_line_number": 31,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: Both specify the same original text (\"length said\") and the same corrected text (\"length, said\"), capturing the identical core change of inserting a comma after \"length\". No discrepancy in the intended punctuation change."
+    },
+    {
+      "observed_edit_num": 4,
+      "expected_edit_num": 4,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "replacement",
+      "original_text": "hope",
+      "corrected_text": "hoped",
+      "observed_line_number": 34,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction are labeled as a \"replacement\", so the edit type matches exactly.\n\n2) Text Content Accuracy: The ground truth changes the phrase \"I hope so\" to \"I hoped so\", which fundamentally consists of changing the verb form \"hope\" \u2192 \"hoped\" while leaving the surrounding words unchanged. The prediction captures this core change directly by replacing \"hope\" with \"hoped\". Although it provides less surrounding context than the ground truth (word-only instead of full phrase), it still represents the same essential correction."
+    }
+  ]
+}

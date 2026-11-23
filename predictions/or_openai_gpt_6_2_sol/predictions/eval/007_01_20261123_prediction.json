@@ -1,0 +1,71 @@
+{
+  "image": "007.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "Chapter I",
+      "corrected_text": "Chapter I.",
+      "line_number": 0,
+      "page": "3"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "Sun and Shadow",
+      "corrected_text": "Sun and Shadow.",
+      "line_number": 0,
+      "page": "3"
+    }
+  ],
+  "annotator": "GPT-6.2 Sol (OR)",
+  "annotation_date": "2026-11-23T08:54:34.572180",
+  "verified": false,
+  "inference": {
+    "model_id": "or_openai_gpt_6_2_sol",
+    "model": "openai/gpt-6.2-sol",
+    "response_id": "gen-1795445659-t5ji3aLNYiiIJtZ8yefb",
+    "provider": "OpenAI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 16.191,
+    "usage": {
+      "input_tokens": 22410,
+      "output_tokens": 524,
+      "total_tokens": 22934,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 22407,
+      "reasoning_tokens": 409,
+      "answer_tokens": 115,
+      "provider_cost_usd": 0.0612635,
+      "raw": {
+        "completion_tokens": 524,
+        "prompt_tokens": 22410,
+        "total_tokens": 22934,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 409,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 22407,
+          "video_tokens": 0
+        },
+        "cost": 0.0612635,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0612635,
+          "upstream_inference_prompt_cost": 0.0560235,
+          "upstream_inference_completions_cost": 0.00524
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "image": "002.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "eyes by",
+      "corrected_text": "eyes, by",
+      "line_number": 5,
+      "page": "6"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "white but",
+      "corrected_text": "white, but",
+      "line_number": 11,
+      "page": "6"
+    },
+    {
+      "type": "capitalization",
+      "original_text": "Marseilles harbour",
+      "corrected_text": "Marseilles Harbour",
+      "line_number": 30,
+      "page": "6"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "terrace gardens",
+      "corrected_text": "terrace-gardens",
+      "line_number": 34,
+      "page": "6"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "Civita Vecchia,",
+      "corrected_text": "Civita Vecchia.",
+      "line_number": 36,
+      "page": "6"
+    },
+    {
+      "type": "capitalization",
+      "original_text": "so",
+      "corrected_text": "So",
+      "line_number": 36,
+      "page": "6"
+    }
+  ],
+  "annotator": "Gemini 4 Neon",
+  "annotation_date": "2026-11-23T09:21:19.555571",
+  "verified": false,
+  "inference": {
+    "model_id": "or_gemini_4_neon",
+    "model": "google/gemini-4-neon",
+    "response_id": "gen-1795447197-UP5BNwbj4CSIRfq0N4FZ",
+    "provider": "Google AI Studio",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 83.725,
+    "usage": {
+      "input_tokens": 5197,
+      "output_tokens": 9418,
+      "total_tokens": 14615,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 642,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 9062,
+      "answer_tokens": 356,
+      "provider_cost_usd": 0.1550313,
+      "raw": {
+        "completion_tokens": 9418,
+        "prompt_tokens": 5197,
+        "total_tokens": 14615,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 9062,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 642,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.1550313,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.1550313,
+          "upstream_inference_prompt_cost": 0.0137613,
+          "upstream_inference_completions_cost": 0.14127
+        }
+      }
+    }
+  }
+}

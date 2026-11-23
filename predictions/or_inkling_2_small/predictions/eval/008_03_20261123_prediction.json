@@ -1,0 +1,129 @@
+{
+  "image": "008.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "Chapter XI.",
+      "line_number": 0,
+      "notes": null,
+      "original_text": "Chapter XI",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "LET LOOSE.",
+      "line_number": 0,
+      "notes": null,
+      "original_text": "LET LOOSE",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "river Sa\u00f4ne",
+      "line_number": 1,
+      "notes": null,
+      "original_text": "river Saone",
+      "page": "003.png",
+      "type": "replacement"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "dull, autumn",
+      "line_number": 1,
+      "notes": null,
+      "original_text": "dull autumn",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "poplar-trees",
+      "line_number": 6,
+      "notes": null,
+      "original_text": "poplar trees",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "man, slowly",
+      "line_number": 9,
+      "notes": null,
+      "original_text": "man slowly",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "Chalons, was",
+      "line_number": 9,
+      "notes": null,
+      "original_text": "Chalons was",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "soddened with",
+      "line_number": 14,
+      "notes": null,
+      "original_text": "sodden with",
+      "page": "003.png",
+      "type": "insertion"
+    }
+  ],
+  "annotator": "Inkling 2 Small",
+  "annotation_date": "2026-11-23T09:26:14.388151",
+  "verified": false,
+  "inference": {
+    "model_id": "or_inkling_2_small",
+    "model": "thinkingmachines/inkling-2-small",
+    "response_id": "gen-1795447521-aGOzSy2p6ZuJn95Lw19f",
+    "provider": "PrimeIntellect",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 56.36,
+    "usage": {
+      "input_tokens": 13393,
+      "output_tokens": 9847,
+      "total_tokens": 23240,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 9095,
+      "answer_tokens": 752,
+      "provider_cost_usd": 0.00579581,
+      "raw": {
+        "completion_tokens": 9847,
+        "prompt_tokens": 13393,
+        "total_tokens": 23240,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 9095,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 9472,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.00579581,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.00579581,
+          "upstream_inference_prompt_cost": 0.00087231,
+          "upstream_inference_completions_cost": 0.0049235
+        }
+      }
+    }
+  }
+}

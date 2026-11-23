@@ -1,0 +1,120 @@
+{
+  "image": "012.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "capitalization",
+      "original_text": "city",
+      "corrected_text": "City",
+      "line_number": 1,
+      "page": "003.png"
+    },
+    {
+      "type": "insertion",
+      "original_text": "re-/luctant return",
+      "corrected_text": "to reluctant return",
+      "line_number": 5,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "familiar with them",
+      "corrected_text": "familiar with them;",
+      "line_number": 10,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "busy existence",
+      "corrected_text": "busy existence;",
+      "line_number": 14,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "sequestrated from it",
+      "corrected_text": "sequestrated from it;",
+      "line_number": 15,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "motionless",
+      "corrected_text": "motionless;",
+      "line_number": 15,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "a stand-still",
+      "corrected_text": "a stand-still;",
+      "line_number": 16,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "beyond our view",
+      "corrected_text": "beyond our view;",
+      "line_number": 16,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "contracted existence",
+      "corrected_text": "contracted existence;",
+      "line_number": 18,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "Inkling 2 Mini",
+  "annotation_date": "2026-11-23T09:29:55.025550",
+  "verified": false,
+  "inference": {
+    "model_id": "or_inkling_2_mini",
+    "model": "thinkingmachines/inkling-2-mini",
+    "response_id": "gen-1795447769-KdepvfM44FY2lW1BRktD",
+    "provider": "PrimeIntellect",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 26.2,
+    "usage": {
+      "input_tokens": 13545,
+      "output_tokens": 5299,
+      "total_tokens": 18844,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 4610,
+      "answer_tokens": 689,
+      "provider_cost_usd": 0.002605575,
+      "raw": {
+        "completion_tokens": 5299,
+        "prompt_tokens": 13545,
+        "total_tokens": 18844,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 4610,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.002605575,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.002605575,
+          "upstream_inference_prompt_cost": 0.001015875,
+          "upstream_inference_completions_cost": 0.0015897
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "image": "012.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "Chapter XXIX",
+      "corrected_text": "Chapter XXIX.",
+      "line_number": 0,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "Mrs. Flintwinch goes on Dreaming",
+      "corrected_text": "Mrs. Flintwinch goes on Dreaming.",
+      "line_number": 0,
+      "page": "373"
+    },
+    {
+      "type": "capitalization",
+      "original_text": "city",
+      "corrected_text": "City",
+      "line_number": 1,
+      "page": "373"
+    },
+    {
+      "type": "replacement",
+      "original_text": "return of",
+      "corrected_text": "return to",
+      "line_number": 5,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "with them",
+      "corrected_text": "with them;",
+      "line_number": 10,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "busy existence at",
+      "corrected_text": "busy existence, at",
+      "line_number": 14,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "it to suppose",
+      "corrected_text": "it; to suppose",
+      "line_number": 15,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "motionless when",
+      "corrected_text": "motionless, when",
+      "line_number": 15,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "a stand-still to be",
+      "corrected_text": "a stand-still; to be",
+      "line_number": 16,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "our view by",
+      "corrected_text": "our view, by",
+      "line_number": 16,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "contracted existence is",
+      "corrected_text": "contracted existence; is",
+      "line_number": 18,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "liege lord",
+      "corrected_text": "liege-lord",
+      "line_number": 25,
+      "page": "373"
+    }
+  ],
+  "annotator": "Qwen4 Max",
+  "annotation_date": "2026-11-23T09:29:14.071854",
+  "verified": false,
+  "inference": {
+    "model_id": "or_qwen4_max",
+    "model": "qwen/qwen4-max",
+    "response_id": "gen-1795447734-u9AL9HGBDtk8HQvDIXHU",
+    "provider": "Alibaba",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 21.026,
+    "usage": {
+      "input_tokens": 19271,
+      "output_tokens": 2446,
+      "total_tokens": 21717,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 19200,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 1721,
+      "answer_tokens": 725,
+      "provider_cost_usd": 0.011925825,
+      "raw": {
+        "completion_tokens": 2446,
+        "prompt_tokens": 19271,
+        "total_tokens": 21717,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1721,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 19200,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.011925825,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.011925825,
+          "upstream_inference_prompt_cost": 0.001469175,
+          "upstream_inference_completions_cost": 0.01045665
+        }
+      }
+    }
+  }
+}

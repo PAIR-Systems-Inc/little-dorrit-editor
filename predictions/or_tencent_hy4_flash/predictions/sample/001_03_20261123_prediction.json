@@ -1,0 +1,127 @@
+{
+  "image": "001.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "bells",
+      "corrected_text": "bells,",
+      "line_number": 2,
+      "page": "5"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "winebottles",
+      "corrected_text": "wine-bottles",
+      "line_number": 11,
+      "page": "5"
+    },
+    {
+      "type": "insertion",
+      "original_text": "go",
+      "corrected_text": "got",
+      "line_number": 14,
+      "page": "5"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "bars",
+      "corrected_text": "bars,",
+      "line_number": 14,
+      "page": "5"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "grating",
+      "corrected_text": "grating,",
+      "line_number": 17,
+      "page": "5"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "outside",
+      "corrected_text": "outside;",
+      "line_number": 29,
+      "page": "5"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "intact",
+      "corrected_text": "intact,",
+      "line_number": 30,
+      "page": "5"
+    },
+    {
+      "type": "capitalization",
+      "original_text": "ocean",
+      "corrected_text": "Ocean",
+      "line_number": 31,
+      "page": "5"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "fed",
+      "corrected_text": "fed,",
+      "line_number": 36,
+      "page": "5"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "bars",
+      "corrected_text": "bars,",
+      "line_number": 36,
+      "page": "5"
+    }
+  ],
+  "annotator": "Tencent Hy4 Flash",
+  "annotation_date": "2026-11-23T09:20:51.904554",
+  "verified": false,
+  "inference": {
+    "model_id": "or_tencent_hy4_flash",
+    "model": "tencent/hy4-flash",
+    "response_id": "gen-1795447169-rqsxOGyTCT16CIJ2gNUW",
+    "provider": "Tencent",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 83.436,
+    "usage": {
+      "input_tokens": 13961,
+      "output_tokens": 12846,
+      "total_tokens": 26807,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 13888,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 12336,
+      "answer_tokens": 510,
+      "provider_cost_usd": 0.00182825,
+      "raw": {
+        "completion_tokens": 12846,
+        "prompt_tokens": 13961,
+        "total_tokens": 26807,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 12336,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 13888,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.00182825,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.00182825,
+          "upstream_inference_prompt_cost": 2.3387e-05,
+          "upstream_inference_completions_cost": 0.001804863
+        }
+      }
+    }
+  }
+}

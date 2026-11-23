@@ -1,0 +1,102 @@
+{
+  "image": "008.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "Let Loose.",
+      "line_number": 0,
+      "notes": null,
+      "original_text": "Let Loose",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "poplar-trees",
+      "line_number": 6,
+      "notes": "Margin note 'hyphen' with caret indicating hyphen insertion",
+      "original_text": "poplar trees",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "One man, slowly",
+      "line_number": 9,
+      "notes": null,
+      "original_text": "One man slowly",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "towards Chalons, was",
+      "line_number": 9,
+      "notes": null,
+      "original_text": "towards Chalons was",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "soddened with wet",
+      "line_number": 14,
+      "notes": "Handwritten 'ed' inserted above 'sodden'",
+      "original_text": "sodden with wet",
+      "page": "003.png",
+      "type": "insertion"
+    }
+  ],
+  "annotator": "GLM 5.3 FlashX Legal",
+  "annotation_date": "2026-11-23T09:12:29.929941",
+  "verified": false,
+  "inference": {
+    "model_id": "or_glm_5_3_flashx_legal",
+    "model": "z-ai/glm-5.3-flashx-legal",
+    "response_id": "gen-1795446729-AWrfN1D5R9vQ1YQqu4cZ",
+    "provider": "Z.AI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 20.974,
+    "usage": {
+      "input_tokens": 24352,
+      "output_tokens": 1369,
+      "total_tokens": 25721,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 24320,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 1012,
+      "answer_tokens": 357,
+      "provider_cost_usd": 0.00354709,
+      "raw": {
+        "completion_tokens": 1369,
+        "prompt_tokens": 24352,
+        "total_tokens": 25721,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1012,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 24320,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.00354709,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.00354709,
+          "upstream_inference_prompt_cost": 0.00183584,
+          "upstream_inference_completions_cost": 0.00171125
+        }
+      }
+    }
+  }
+}

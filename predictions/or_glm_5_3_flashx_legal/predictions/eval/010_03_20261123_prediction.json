@@ -1,0 +1,102 @@
+{
+  "image": "010.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "from hers, and",
+      "line_number": 13,
+      "notes": null,
+      "original_text": "from hers and",
+      "page": "368.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "on hers, matters",
+      "line_number": 15,
+      "notes": null,
+      "original_text": "on hers matters",
+      "page": "368.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "a moment, with",
+      "line_number": 23,
+      "notes": null,
+      "original_text": "a moment with",
+      "page": "368.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "so beautiful, that",
+      "line_number": 25,
+      "notes": null,
+      "original_text": "so beautiful that",
+      "page": "368.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "that Papa had abandoned",
+      "line_number": 31,
+      "notes": "Marked with '(Cap)' in the margin and an underline beneath the phrase; 'papa' should be capitalized as it refers to Pet's father.",
+      "original_text": "that papa had abandoned",
+      "page": "368.png",
+      "type": "capitalization"
+    }
+  ],
+  "annotator": "GLM 5.3 FlashX Legal",
+  "annotation_date": "2026-11-23T09:28:09.789878",
+  "verified": false,
+  "inference": {
+    "model_id": "or_glm_5_3_flashx_legal",
+    "model": "z-ai/glm-5.3-flashx-legal",
+    "response_id": "gen-1795447668-yfzXm6bKUBGwV0D13AKD",
+    "provider": "Z.AI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 22.185,
+    "usage": {
+      "input_tokens": 23380,
+      "output_tokens": 1695,
+      "total_tokens": 25075,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 23360,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 1336,
+      "answer_tokens": 359,
+      "provider_cost_usd": 0.00387815,
+      "raw": {
+        "completion_tokens": 1695,
+        "prompt_tokens": 23380,
+        "total_tokens": 25075,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1336,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 23360,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.00387815,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.00387815,
+          "upstream_inference_prompt_cost": 0.0017594,
+          "upstream_inference_completions_cost": 0.00211875
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "image": "011.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "and that, in our fancy",
+      "line_number": 10,
+      "notes": null,
+      "original_text": "and that in our fancy",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "in our fancy, whatever",
+      "line_number": 10,
+      "notes": null,
+      "original_text": "in our fancy whatever",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "\"Thank you,\" murmured",
+      "line_number": 17,
+      "notes": "Handwritten \"Thank you,\" inserted above the printed \"Thank you!\"",
+      "original_text": "\"Thank you!\" murmured",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "on the shore, and gently",
+      "line_number": 25,
+      "notes": null,
+      "original_text": "on the shore and gently",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "within-doors",
+      "line_number": 28,
+      "notes": null,
+      "original_text": "within doors",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "greater things than once were",
+      "line_number": 33,
+      "notes": "Handwritten \"than\" written above printed \"that\"",
+      "original_text": "greater things that once were",
+      "page": "003.png",
+      "type": "replacement"
+    }
+  ],
+  "annotator": "Nex-N2.6",
+  "annotation_date": "2026-11-23T09:28:53.591148",
+  "verified": false,
+  "inference": {
+    "model_id": "or_nex_n2_6",
+    "model": "nex-agi/nex-n2.6",
+    "response_id": "gen-1795447702-LtLYKum0R0xtVtx9Xtf0",
+    "provider": "Nex AGI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 31.52,
+    "usage": {
+      "input_tokens": 24136,
+      "output_tokens": 2617,
+      "total_tokens": 26753,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 24064,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 2190,
+      "answer_tokens": 427,
+      "provider_cost_usd": 0.001632976,
+      "raw": {
+        "completion_tokens": 2617,
+        "prompt_tokens": 24136,
+        "total_tokens": 26753,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 2190,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 24064,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.001632976,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.001632976,
+          "upstream_inference_prompt_cost": 0.000586176,
+          "upstream_inference_completions_cost": 0.0010468
+        }
+      }
+    }
+  }
+}

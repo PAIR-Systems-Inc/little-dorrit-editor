@@ -1,0 +1,36 @@
+{
+  "model_name": "or_daisyrose_27b",
+  "date": "2026-11-23T09:13:15.168685",
+  "annotator": "DaisyRose 27B",
+  "annotation_date": "2026-11-23T09:10:18.197311",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "capitalization",
+      "original_text": "if",
+      "corrected_text": "If",
+      "observed_line_number": 36,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: The predicted edit type is \"capitalization,\" which matches the ground truth exactly.\n\n2) Text Content Accuracy: The ground truth capitalizes the initial \"if\" in the phrase \"if he\" to \"If he.\" The prediction capitalizes \"if\" to \"If\" without including the following word \"he.\" This still captures the core intended change\u2014capitalizing the word \"if\" at the start of the phrase/sentence. The missing context does not alter the essential correction."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "replacement",
+      "original_text": "said",
+      "corrected_text": "asked",
+      "observed_line_number": 39,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction specify a \"replacement\" edit type, so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth replaces the word \"said\" with \"asked\" in the phrase \"said Clennam\" \u2192 \"asked Clennam.\" The prediction captures the same core substitution \"said\" \u2192 \"asked,\" even though it omits the surrounding context (\"Clennam\"). Since the essential intended change is the replacement of \"said\" with \"asked,\" the prediction accurately reflects the ground truth\u2019s intention."
+    }
+  ]
+}

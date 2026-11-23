@@ -1102,3 +1102,167 @@ image_max_bytes = 3930112
 # Keep reasoning deltas on the wire to avoid idle timeouts; only answers are scored.
 openrouter_reasoning = { exclude = false }
 openrouter_provider = { only = ["Google AI Studio"], allow_fallbacks = false }
+
+["or_openai_gpt_6_2_sol"]
+endpoint = "https://openrouter.ai/api/v1"
+model_name = "openai/gpt-6.2-sol"
+api_key = "${OPEN_ROUTER_API_KEY}"
+logical_name = "GPT-6.2 Sol (OR)"
+request_timeout_seconds = 900
+max_tokens = 65536
+image_max_bytes = 3930112
+stream_response = true
+supports_temperature = false
+reasoning_effort = "high"
+openrouter_reasoning = { exclude = false }
+openrouter_provider = { only = ["OpenAI"], allow_fallbacks = false }
+
+["or_gemini_4_neon"]
+endpoint = "https://openrouter.ai/api/v1"
+model_name = "google/gemini-4-neon"
+api_key = "${OPEN_ROUTER_API_KEY}"
+logical_name = "Gemini 4 Neon"
+request_timeout_seconds = 900
+max_tokens = 65536
+image_max_bytes = 3930112
+stream_response = true
+supports_temperature = false
+reasoning_effort = "high"
+openrouter_reasoning = { exclude = false }
+openrouter_provider = { only = ["Google AI Studio"], allow_fallbacks = false }
+
+["or_gemini_4_hydrogen"]
+endpoint = "https://openrouter.ai/api/v1"
+model_name = "google/gemini-4-hydrogen"
+api_key = "${OPEN_ROUTER_API_KEY}"
+logical_name = "Gemini 4 Hydrogen"
+request_timeout_seconds = 900
+max_tokens = 65536
+image_max_bytes = 3930112
+stream_response = true
+supports_temperature = false
+reasoning_effort = "high"
+openrouter_reasoning = { exclude = false }
+openrouter_provider = { only = ["Google AI Studio"], allow_fallbacks = false }
+
+["or_qwen4_max"]
+endpoint = "https://openrouter.ai/api/v1"
+model_name = "qwen/qwen4-max"
+api_key = "${OPEN_ROUTER_API_KEY}"
+logical_name = "Qwen4 Max"
+request_timeout_seconds = 900
+max_tokens = 65536
+image_max_bytes = 3930112
+stream_response = true
+supports_temperature = false
+reasoning_effort = "high"
+openrouter_reasoning = { exclude = false }
+openrouter_provider = { only = ["Alibaba"], allow_fallbacks = false }
+
+["or_tencent_hy4_flash"]
+endpoint = "https://openrouter.ai/api/v1"
+model_name = "tencent/hy4-flash"
+api_key = "${OPEN_ROUTER_API_KEY}"
+logical_name = "Tencent Hy4 Flash"
+request_timeout_seconds = 900
+max_tokens = 65536
+image_max_bytes = 3930112
+stream_response = true
+supports_temperature = false
+openrouter_reasoning = { enabled = true, exclude = false }
+openrouter_provider = { only = ["Tencent"], allow_fallbacks = false }
+
+["or_inkling_2_small"]
+endpoint = "https://openrouter.ai/api/v1"
+model_name = "thinkingmachines/inkling-2-small"
+api_key = "${OPEN_ROUTER_API_KEY}"
+logical_name = "Inkling 2 Small"
+request_timeout_seconds = 900
+max_tokens = 65536
+image_max_bytes = 3930112
+stream_response = true
+supports_temperature = false
+reasoning_effort = "high"
+openrouter_reasoning = { exclude = false }
+
+["or_inkling_2_mini"]
+endpoint = "https://openrouter.ai/api/v1"
+model_name = "thinkingmachines/inkling-2-mini"
+api_key = "${OPEN_ROUTER_API_KEY}"
+logical_name = "Inkling 2 Mini"
+request_timeout_seconds = 900
+max_tokens = 65536
+image_max_bytes = 3930112
+stream_response = true
+supports_temperature = false
+reasoning_effort = "high"
+openrouter_reasoning = { exclude = false }
+
+["or_daisyrose_27b"]
+endpoint = "https://openrouter.ai/api/v1"
+model_name = "radixark/daisyrose-27b"
+api_key = "${OPEN_ROUTER_API_KEY}"
+logical_name = "DaisyRose 27B"
+request_timeout_seconds = 900
+max_tokens = 65536
+image_max_bytes = 3930112
+stream_response = true
+supports_temperature = false
+reasoning_effort = "xhigh"
+openrouter_reasoning = { exclude = false }
+openrouter_provider = { only = ["DeepInfra"], allow_fallbacks = false }
+
+["or_ling_3_2_flash"]
+endpoint = "https://openrouter.ai/api/v1"
+model_name = "inclusionai/ling-3.2-flash:free"
+api_key = "${OPEN_ROUTER_API_KEY}"
+logical_name = "Ling 3.2 Flash"
+request_timeout_seconds = 900
+max_tokens = 65536
+image_max_bytes = 3930112
+stream_response = false
+supports_temperature = false
+openrouter_reasoning = { enabled = true, exclude = false }
+openrouter_provider = { only = ["Ant Digital"], allow_fallbacks = false }
+
+["or_nex_n2_6"]
+endpoint = "https://openrouter.ai/api/v1"
+model_name = "nex-agi/nex-n2.6"
+api_key = "${OPEN_ROUTER_API_KEY}"
+logical_name = "Nex-N2.6"
+request_timeout_seconds = 900
+max_tokens = 65536
+image_max_bytes = 3930112
+stream_response = true
+supports_temperature = false
+reasoning_effort = "high"
+openrouter_reasoning = { exclude = false }
+openrouter_provider = { only = ["Nex AGI"], allow_fallbacks = false }
+
+["or_glm_5_3_flashx_legal"]
+endpoint = "https://openrouter.ai/api/v1"
+model_name = "z-ai/glm-5.3-flashx-legal"
+api_key = "${OPEN_ROUTER_API_KEY}"
+logical_name = "GLM 5.3 FlashX Legal"
+request_timeout_seconds = 900
+max_tokens = 65536
+image_max_bytes = 3930112
+stream_response = true
+supports_temperature = false
+reasoning_effort = "high"
+openrouter_reasoning = { exclude = false }
+openrouter_provider = { only = ["Z.AI"], allow_fallbacks = false }
+
+["or_particle_1"]
+endpoint = "https://openrouter.ai/api/v1"
+model_name = "particle-ai/particle-1"
+api_key = "${OPEN_ROUTER_API_KEY}"
+logical_name = "Particle-1"
+request_timeout_seconds = 900
+max_tokens = 65536
+image_max_bytes = 3930112
+stream_response = true
+supports_temperature = false
+reasoning_effort = "high"
+openrouter_reasoning = { exclude = false }
+openrouter_provider = { only = ["Particle AI"], allow_fallbacks = false }

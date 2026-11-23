@@ -758,5 +758,101 @@
     "release_notes": "OpenRouter availability date. Benchmark uses high reasoning effort, a 65,536-token output cap, and the Anthropic provider via OpenRouter.",
     "display_suffix": "*",
     "display_note": "Images are resized/recompressed when needed to stay below the provider request payload limit."
+  },
+  "or_openai_gpt_6_2_sol": {
+    "vendor": "OpenAI",
+    "release_date": "2026-11-17",
+    "release_source": "https://openrouter.ai/openai/gpt-6.2-sol",
+    "release_notes": "high reasoning effort. Two-shot benchmark with three repeats and a 65,536-token output cap.",
+    "display_suffix": "*",
+    "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. high reasoning effort."
+  },
+  "or_gemini_4_neon": {
+    "vendor": "Google",
+    "release_date": "2026-11-18",
+    "release_source": "https://openrouter.ai/google/gemini-4-neon",
+    "release_notes": "high reasoning effort. Two-shot benchmark with three repeats and a 65,536-token output cap.",
+    "display_suffix": "*",
+    "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. high reasoning effort."
+  },
+  "or_gemini_4_hydrogen": {
+    "vendor": "Google",
+    "release_date": "2026-11-12",
+    "release_source": "https://openrouter.ai/google/gemini-4-hydrogen",
+    "release_notes": "high reasoning effort. Two-shot benchmark with three repeats and a 65,536-token output cap.",
+    "display_suffix": "*",
+    "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. high reasoning effort."
+  },
+  "or_qwen4_max": {
+    "vendor": "Qwen",
+    "release_date": "2026-11-16",
+    "release_source": "https://openrouter.ai/qwen/qwen4-max",
+    "release_notes": "high reasoning effort. Two-shot benchmark with three repeats and a 65,536-token output cap.",
+    "display_suffix": "*",
+    "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. high reasoning effort."
+  },
+  "or_tencent_hy4_flash": {
+    "vendor": "Tencent",
+    "release_date": "2026-11-16",
+    "release_source": "https://openrouter.ai/tencent/hy4-flash",
+    "release_notes": "Native reasoning enabled; provider does not expose an effort selector. Two-shot benchmark with three repeats and a 65,536-token output cap.",
+    "display_suffix": "*",
+    "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. Native reasoning enabled; provider does not expose an effort selector."
+  },
+  "or_inkling_2_small": {
+    "vendor": "Thinking Machines Lab",
+    "release_date": "2026-11-05",
+    "release_source": "https://thinkingmachines.ai/news/inkling-2-small/",
+    "release_notes": "high reasoning effort. Two-shot benchmark with three repeats and a 65,536-token output cap.",
+    "display_suffix": "*",
+    "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. high reasoning effort."
+  },
+  "or_inkling_2_mini": {
+    "vendor": "Thinking Machines Lab",
+    "release_date": "2026-11-20",
+    "release_source": "https://thinkingmachines.ai/news/inkling-2-mini/",
+    "release_notes": "high reasoning effort. Two-shot benchmark with three repeats and a 65,536-token output cap.",
+    "display_suffix": "*",
+    "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. high reasoning effort."
+  },
+  "or_daisyrose_27b": {
+    "vendor": "RadixArk",
+    "release_date": "2026-11-21",
+    "release_source": "https://openrouter.ai/radixark/daisyrose-27b",
+    "release_notes": "xhigh reasoning effort. Uses xhigh because the provider does not offer high. Two-shot benchmark with three repeats and a 65,536-token output cap.",
+    "display_suffix": "*",
+    "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. xhigh reasoning effort. Uses xhigh because the provider does not offer high."
+  },
+  "or_ling_3_2_flash": {
+    "vendor": "inclusionAI",
+    "release_date": "2026-11-13",
+    "release_source": "https://openrouter.ai/inclusionai/ling-3.2-flash:free",
+    "release_notes": "Native reasoning enabled; provider does not expose an effort selector. Two-shot benchmark with three repeats and a 65,536-token output cap.",
+    "display_suffix": "*",
+    "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. Native reasoning enabled; provider does not expose an effort selector."
+  },
+  "or_nex_n2_6": {
+    "vendor": "Nex AGI",
+    "release_date": "2026-11-10",
+    "release_source": "https://openrouter.ai/nex-agi/nex-n2.6",
+    "release_notes": "high reasoning effort. Two-shot benchmark with three repeats and a 65,536-token output cap.",
+    "display_suffix": "*",
+    "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. high reasoning effort."
+  },
+  "or_glm_5_3_flashx_legal": {
+    "vendor": "Z.ai",
+    "release_date": "2026-11-02",
+    "release_source": "https://openrouter.ai/z-ai/glm-5.3-flashx-legal",
+    "release_notes": "high reasoning effort. Two-shot benchmark with three repeats and a 65,536-token output cap.",
+    "display_suffix": "*",
+    "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. high reasoning effort."
+  },
+  "or_particle_1": {
+    "vendor": "Particle AI",
+    "release_date": "2026-10-28",
+    "release_source": "https://openrouter.ai/particle-ai/particle-1",
+    "release_notes": "high reasoning effort. Two-shot benchmark with three repeats and a 65,536-token output cap.",
+    "display_suffix": "*",
+    "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. high reasoning effort."
   }
 }

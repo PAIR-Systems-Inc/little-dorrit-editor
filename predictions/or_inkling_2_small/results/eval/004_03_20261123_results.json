@@ -1,0 +1,50 @@
+{
+  "model_name": "or_inkling_2_small",
+  "date": "2026-11-23T09:24:58.282529",
+  "annotator": "Inkling 2 Small",
+  "annotation_date": "2026-11-23T09:22:36.611834",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "capitalization",
+      "original_text": "why",
+      "corrected_text": "Why",
+      "observed_line_number": 28,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"capitalization\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth capitalizes the initial word of the phrase, changing \"why did he dine\" to \"Why did he dine\". The predicted edit targets just the word \"why\" \u2192 \"Why\", which captures the core intended change (capitalizing the initial 'why'). Although it includes less surrounding context than the ground truth, it correctly represents the essential correction."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "stones!",
+      "corrected_text": "stones?",
+      "observed_line_number": 29,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation,\" so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth changes an exclamation mark to a question mark at the end of the phrase \"cold stones!\" \u2192 \"cold stones?\". The prediction applies the same core change (\"!\" \u2192 \"?\") at the end of \"stones!\" \u2192 \"stones?\". Although the prediction includes less surrounding context (omits \"cold\"), it still captures the essential intended punctuation change on the same terminal punctuation. Therefore, the core edit is correctly represented."
+    },
+    {
+      "observed_edit_num": null,
+      "expected_edit_num": 2,
+      "tp": 0.0,
+      "fp": 0.0,
+      "fn": 1.0,
+      "type": "punctuation",
+      "original_text": "No sir",
+      "corrected_text": "No, sir",
+      "observed_line_number": null,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False negative: ground truth edit not found in prediction"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "model_name": "or_gemini_4_neon",
+  "date": "2026-11-23T08:57:40.676692",
+  "annotator": "Gemini 4 Neon",
+  "annotation_date": "2026-11-23T08:55:08.909520",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "Sun and Shadow",
+      "corrected_text": "Sun and Shadow.",
+      "observed_line_number": 0,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit type as \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The core change in the ground truth is adding a period to change \"Sun and Shadow\" to \"Sun and Shadow.\" The predicted edit makes the same change with identical original and corrected text. The additional note (\"Period here?\") does not alter the edit itself. Therefore, the predicted edit captures the intended correction."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": null,
+      "tp": 0.0,
+      "fp": 1.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "Chapter I",
+      "corrected_text": "Chapter I.",
+      "observed_line_number": 0,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False positive: no matching ground truth edit found"
+    }
+  ]
+}

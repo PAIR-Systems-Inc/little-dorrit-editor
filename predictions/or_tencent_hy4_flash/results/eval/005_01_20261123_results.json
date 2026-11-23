@@ -1,0 +1,36 @@
+{
+  "model_name": "or_tencent_hy4_flash",
+  "date": "2026-11-23T08:56:28.646822",
+  "annotator": "Tencent Hy4 Flash",
+  "annotation_date": "2026-11-23T08:53:42.618615",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "capitalization",
+      "original_text": "if",
+      "corrected_text": "If",
+      "observed_line_number": 36,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as \"capitalization\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth capitalizes the initial word in the phrase \"if he\" \u2192 \"If he\". The prediction captures the same essential change by capitalizing \"if\" \u2192 \"If\" (with less surrounding context). Since the core intended correction is to capitalize \"if\" at the start of the phrase/sentence, the prediction matches the ground truth\u2019s intention."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "replacement",
+      "original_text": "said",
+      "corrected_text": "asked",
+      "observed_line_number": 39,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction are \"replacement\", so the edit type matches.\n\n2) Text Content Accuracy: The ground truth changes the verb in the phrase \"said Clennam\" to \"asked Clennam\". The predicted edit replaces \"said\" with \"asked\" without including the following context (\"Clennam\"), but it captures the essential intended change (said \u2192 asked). Additional context is optional, so this still matches the core correction."
+    }
+  ]
+}
