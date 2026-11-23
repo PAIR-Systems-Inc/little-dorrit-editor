@@ -1266,3 +1266,17 @@ supports_temperature = false
 reasoning_effort = "high"
 openrouter_reasoning = { exclude = false }
 openrouter_provider = { only = ["Particle AI"], allow_fallbacks = false }
+
+["or_openai_gpt_6_2_astra"]
+endpoint = "https://openrouter.ai/api/v1"
+model_name = "openai/gpt-6.2-astra"
+api_key = "${OPEN_ROUTER_API_KEY}"
+logical_name = "GPT-6.2 Astra (OR)"
+request_timeout_seconds = 900
+max_tokens = 65536
+image_max_bytes = 3930112
+stream_response = true
+supports_temperature = false
+reasoning_effort = "high"
+openrouter_reasoning = { exclude = false }
+openrouter_provider = { only = ["OpenAI"], allow_fallbacks = false }

@@ -1,0 +1,78 @@
+{
+  "model_name": "or_openai_gpt_6_2_astra",
+  "date": "2026-11-23T09:54:40.359210",
+  "annotator": "GPT-6.2 Astra (OR)",
+  "annotation_date": "2026-11-23T09:53:11.621555",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "heart",
+      "corrected_text": "heart,",
+      "observed_line_number": 10,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction are labeled as \"punctuation,\" so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is inserting a comma after \"heart\" in the phrase \"heart so\" \u2192 \"heart, so.\" The prediction specifies \"heart\" \u2192 \"heart,\", which captures the same essential punctuation insertion (comma immediately after \"heart\"). Although it provides less surrounding context (omits the following \"so\"), it still represents the core intended edit accurately."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "generous,",
+      "corrected_text": "generous",
+      "observed_line_number": 22,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation,\" so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is the removal of the comma after \"generous\" in the phrase \"generous, Mr.\" \u2192 \"generous Mr.\" The prediction captures this same core change by editing \"generous,\" \u2192 \"generous\" (removing the comma). Although it omits the following context (\"Mr.\"), it still correctly represents the essential punctuation correction intended by the ground truth."
+    },
+    {
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "insertion",
+      "original_text": "as she",
+      "corrected_text": "as indeed she",
+      "observed_line_number": 27,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as an \"insertion,\" so the edit type matches exactly.\n\n2) Text Content Accuracy: The ground truth inserts the word \"indeed\" into the phrase \"as she did\" to make it \"as indeed she did.\" The prediction inserts \"indeed\" into the shorter substring \"as she\" to make it \"as indeed she.\" Although the prediction omits the trailing word \"did\" in both its original and corrected spans, it still captures the core intended change: inserting \"indeed\" after \"as\" before \"she.\" This shorter-span edit would still correctly transform the relevant portion of the ground-truth text (\"as she did\" contains \"as she\"), yielding the intended result when applied in context."
+    },
+    {
+      "observed_edit_num": 3,
+      "expected_edit_num": 3,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "length",
+      "corrected_text": "length,",
+      "observed_line_number": 31,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is inserting a comma after the word \"length\" in the phrase \"length said\" \u2192 \"length, said\". The prediction captures this same core change by editing \"length\" \u2192 \"length,\". Although it omits the following word \"said\" from the span, it still correctly represents the essential intended punctuation insertion at the correct location (after \"length\")."
+    },
+    {
+      "observed_edit_num": 4,
+      "expected_edit_num": 4,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "replacement",
+      "original_text": "hope",
+      "corrected_text": "hoped",
+      "observed_line_number": 34,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction specify a \"replacement\" edit type, so the type matches.\n\n2) Text Content Accuracy: The ground truth changes the phrase \"I hope so\" to \"I hoped so\", which fundamentally consists of changing the verb form \"hope\" to \"hoped\" while keeping surrounding words the same. The predicted edit captures this core change by replacing \"hope\" with \"hoped\". Although it provides less surrounding context (does not include \"I\" and \"so\"), it still correctly represents the essential intended correction."
+    }
+  ]
+}

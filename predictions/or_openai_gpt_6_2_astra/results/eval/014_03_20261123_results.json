@@ -1,0 +1,78 @@
+{
+  "model_name": "or_openai_gpt_6_2_astra",
+  "date": "2026-11-23T09:54:33.026345",
+  "annotator": "GPT-6.2 Astra (OR)",
+  "annotation_date": "2026-11-23T09:53:16.088395",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "For",
+      "corrected_text": "For,",
+      "observed_line_number": 2,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is inserting a comma after the word \"For\" in the phrase \"For Mr. Pancks\" (i.e., \"For\" \u2192 \"For,\"). The prediction also applies the same essential punctuation change, showing \"For\" \u2192 \"For,\". Although it omits the surrounding context (\"Mr. Pancks\"), it still captures the core intended edit precisely: adding a comma immediately after \"For\"."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "quickly",
+      "corrected_text": "quickly,",
+      "observed_line_number": 11,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1. Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation\", so the type matches exactly.\n\n2. Text Content Accuracy: The ground truth inserts a comma after the word \"quickly\" in the phrase \"quickly that\" \u2192 \"quickly, that\". The predicted edit \"quickly\" \u2192 \"quickly,\" captures the same essential change (adding a comma immediately after \"quickly\"), just with less surrounding context. This matches the ground truth\u2019s intention."
+    },
+    {
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "insertion",
+      "original_text": "me,",
+      "corrected_text": "me a,",
+      "observed_line_number": 21,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: The ground truth edit type is \"insertion\" and the predicted edit type is also \"insertion\", so the type matches exactly.\n\n2) Text Content Accuracy: Both ground truth and prediction change the same original text \"me,\" to the same corrected text \"me a,\", inserting the letter \"a\" after \"me\". This captures the core intended change with identical before/after text.\n\nTherefore, the predicted edit correctly matches the ground truth in both type and content."
+    },
+    {
+      "observed_edit_num": 3,
+      "expected_edit_num": null,
+      "tp": 0.0,
+      "fp": 1.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "bed-room",
+      "corrected_text": "bedroom",
+      "observed_line_number": 1,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False positive: no matching ground truth edit found"
+    },
+    {
+      "observed_edit_num": null,
+      "expected_edit_num": 3,
+      "tp": 0.0,
+      "fp": 0.0,
+      "fn": 1.0,
+      "type": "replacement",
+      "original_text": "bed-room",
+      "corrected_text": "bed room",
+      "observed_line_number": null,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False negative: ground truth edit not found in prediction"
+    }
+  ]
+}

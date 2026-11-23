@@ -1,0 +1,113 @@
+{
+  "image": "006.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "high road",
+      "corrected_text": "high-road",
+      "line_number": 1,
+      "page": "352"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "materials",
+      "corrected_text": "materials,",
+      "line_number": 3,
+      "page": "352"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "about",
+      "corrected_text": "about,",
+      "line_number": 13,
+      "page": "352"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "association,",
+      "corrected_text": "association",
+      "line_number": 15,
+      "page": "352"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "earnestly",
+      "corrected_text": "earnestly,",
+      "line_number": 18,
+      "page": "352"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "said",
+      "corrected_text": "said,",
+      "line_number": 23,
+      "page": "352"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "said:",
+      "corrected_text": "said,",
+      "line_number": 25,
+      "page": "352"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "Clennam",
+      "corrected_text": "Clennam,",
+      "line_number": 29,
+      "page": "352"
+    }
+  ],
+  "annotator": "GPT-6.2 Astra (OR)",
+  "annotation_date": "2026-11-23T09:53:23.251093",
+  "verified": false,
+  "inference": {
+    "model_id": "or_openai_gpt_6_2_astra",
+    "model": "openai/gpt-6.2-astra",
+    "response_id": "gen-1795449176-vHKXW2cwqpLnepMEv8lT",
+    "provider": "OpenAI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 28.649,
+    "usage": {
+      "input_tokens": 22524,
+      "output_tokens": 1249,
+      "total_tokens": 23773,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 22521,
+      "reasoning_tokens": 855,
+      "answer_tokens": 394,
+      "provider_cost_usd": 0.275194,
+      "raw": {
+        "completion_tokens": 1249,
+        "prompt_tokens": 22524,
+        "total_tokens": 23773,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 855,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens": 22521,
+          "video_tokens": 0
+        },
+        "cost": 0.275194,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.275194,
+          "upstream_inference_prompt_cost": 0.225234,
+          "upstream_inference_completions_cost": 0.04996
+        }
+      }
+    }
+  }
+}

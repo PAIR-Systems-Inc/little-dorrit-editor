@@ -854,5 +854,13 @@
     "release_notes": "high reasoning effort. Two-shot benchmark with three repeats and a 65,536-token output cap.",
     "display_suffix": "*",
     "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. high reasoning effort."
+  },
+  "or_openai_gpt_6_2_astra": {
+    "vendor": "OpenAI",
+    "release_date": "2026-11-17",
+    "release_source": "https://openrouter.ai/openai/gpt-6.2-astra",
+    "release_notes": "high reasoning effort. Two-shot benchmark with three repeats and a 65,536-token output cap.",
+    "display_suffix": "*",
+    "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. high reasoning effort."
   }
 }
