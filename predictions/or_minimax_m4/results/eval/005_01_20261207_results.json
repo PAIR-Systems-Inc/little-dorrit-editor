@@ -1,0 +1,36 @@
+{
+  "model_name": "or_minimax_m4",
+  "date": "2026-12-07T16:10:17.551604",
+  "annotator": "MiniMax M4",
+  "annotation_date": "2026-12-07T16:09:29.733077",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "capitalization",
+      "original_text": "if",
+      "corrected_text": "If",
+      "observed_line_number": 36,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: The predicted edit type is \"capitalization,\" which matches the ground truth exactly.\n\n2) Text Content Accuracy: The ground truth capitalizes the word \"if\" at the start of the phrase \"if he\" (\"if he\" \u2192 \"If he\"). The prediction capitalizes the same word (\"if\" \u2192 \"If\"). Although the prediction includes less surrounding context (it omits \"he\"), it captures the essential intended change: capitalizing \"if.\" Therefore, the core correction is accurately represented."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "replacement",
+      "original_text": "said",
+      "corrected_text": "asked",
+      "observed_line_number": 39,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1. Edit Type Accuracy: Both ground truth and prediction specify a \"replacement\" edit type, so the type matches exactly.\n\n2. Text Content Accuracy: The ground truth changes the verb from \"said\" to \"asked\" in the phrase \"said Clennam\" \u2192 \"asked Clennam\". The prediction captures this core intended change by replacing \"said\" with \"asked\". Although it omits the surrounding context (\"Clennam\"), the essential correction (said \u2192 asked) is correctly represented, and additional context is optional per the criteria."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "model_name": "or_minimax_m4",
+  "date": "2026-12-07T16:18:29.486864",
+  "annotator": "MiniMax M4",
+  "annotation_date": "2026-12-07T16:17:13.563422",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "Fellow Travellers",
+      "corrected_text": "Fellow Travellers.",
+      "observed_line_number": 0,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as \"punctuation\", so the edit type matches exactly.\n2) Text Content Accuracy: Both specify the same core correction\u2014adding a period to change \"Fellow Travellers\" to \"Fellow Travellers.\". The original and corrected strings are identical between ground truth and prediction, so the intended edit is fully captured."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "howling",
+      "corrected_text": "howling,",
+      "observed_line_number": 1,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1. Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation\", so the type matches exactly.\n\n2. Text Content Accuracy: The ground truth change is inserting a comma after \"howling\" in the phrase \"howling over\" \u2192 \"howling, over\". The prediction captures the same core change by editing \"howling\" \u2192 \"howling,\", i.e., adding the comma immediately after \"howling\". Although the prediction does not include the following word \"over\" in its span, it still reflects the essential punctuation insertion intended by the ground truth."
+    },
+    {
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "capitalization",
+      "original_text": "S",
+      "corrected_text": "s",
+      "observed_line_number": 1,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1. Edit Type Accuracy: The predicted edit type is \"capitalization,\" which exactly matches the ground truth.\n\n2. Text Content Accuracy: The ground truth changes \"Sir\" \u2192 \"sir,\" which fundamentally consists of lowercasing the initial \"S\" to \"s\" while leaving the remaining letters unchanged. The prediction specifies \"S\" \u2192 \"s,\" capturing the core intended change (lowercasing the initial letter). Although it provides less surrounding context than the ground truth (only the first letter rather than the full word), it still accurately represents the essential correction."
+    },
+    {
+      "observed_edit_num": 3,
+      "expected_edit_num": 3,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "pockets",
+      "corrected_text": "pockets,",
+      "observed_line_number": 17,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is inserting a comma after the word \"pockets\" in the phrase \"pockets and\" \u2192 \"pockets, and\". The predicted edit \"pockets\" \u2192 \"pockets,\" captures the same essential modification (adding a comma immediately after \"pockets\"). Although it omits the following word \"and\" from the span, it still reflects the core intended punctuation correction."
+    },
+    {
+      "observed_edit_num": null,
+      "expected_edit_num": 4,
+      "tp": 0.0,
+      "fp": 0.0,
+      "fn": 1.0,
+      "type": "punctuation",
+      "original_text": "yonder to-day",
+      "corrected_text": "yonder, to-day",
+      "observed_line_number": null,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False negative: ground truth edit not found in prediction"
+    }
+  ]
+}

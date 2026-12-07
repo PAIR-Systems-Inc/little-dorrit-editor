@@ -1,0 +1,64 @@
+{
+  "image": "004.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "capitalization",
+      "original_text": "why",
+      "corrected_text": "Why",
+      "line_number": 35,
+      "page": "184"
+    }
+  ],
+  "annotator": "Step 5",
+  "annotation_date": "2026-12-07T16:09:15.744855",
+  "verified": false,
+  "inference": {
+    "model_id": "or_step_5",
+    "model": "stepfun/step-5",
+    "response_id": "gen-1796681342-TmPaUokVSDfp4wyec587",
+    "provider": "Together",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 15.364,
+    "usage": {
+      "input_tokens": 8077,
+      "output_tokens": 1302,
+      "total_tokens": 9379,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 4096,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 1246,
+      "answer_tokens": 56,
+      "provider_cost_usd": 0.007906,
+      "raw": {
+        "completion_tokens": 1302,
+        "prompt_tokens": 8077,
+        "total_tokens": 9379,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1246,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 4096,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.007906,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.007906,
+          "upstream_inference_prompt_cost": 0.0043906,
+          "upstream_inference_completions_cost": 0.0035154
+        }
+      }
+    }
+  }
+}

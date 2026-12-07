@@ -1,0 +1,99 @@
+{
+  "image": "009.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "heart so much",
+      "corrected_text": "heart, so much",
+      "line_number": 10,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "Good, generous, Mr. Clennam",
+      "corrected_text": "Good, generous Mr. Clennam",
+      "line_number": 22,
+      "page": "003.png"
+    },
+    {
+      "type": "insertion",
+      "original_text": "thanked him from her heart",
+      "corrected_text": "indeed thanked him from her heart",
+      "line_number": 27,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "at length said Clennam",
+      "corrected_text": "at length, said Clennam",
+      "line_number": 31,
+      "page": "003.png"
+    },
+    {
+      "type": "italicize",
+      "original_text": "very much",
+      "corrected_text": "very much",
+      "line_number": 33,
+      "page": "003.png"
+    },
+    {
+      "type": "replacement",
+      "original_text": "I hope so",
+      "corrected_text": "I hoped so",
+      "line_number": 34,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "Qwen4 35B A3B",
+  "annotation_date": "2026-12-07T16:06:50.674100",
+  "verified": false,
+  "inference": {
+    "model_id": "or_qwen4_35b_a3b",
+    "model": "qwen/qwen4-35b-a3b",
+    "response_id": "gen-1796681146-nB1xAUf5KC4jUuutIY1f",
+    "provider": "Alibaba",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 63.408,
+    "usage": {
+      "input_tokens": 19741,
+      "output_tokens": 13190,
+      "total_tokens": 32931,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 19712,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 12798,
+      "answer_tokens": 392,
+      "provider_cost_usd": 0.004809276,
+      "raw": {
+        "completion_tokens": 13190,
+        "prompt_tokens": 19741,
+        "total_tokens": 32931,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 12798,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 19712,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.004809276,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.004809276,
+          "upstream_inference_prompt_cost": 6.0876e-05,
+          "upstream_inference_completions_cost": 0.0047484
+        }
+      }
+    }
+  }
+}

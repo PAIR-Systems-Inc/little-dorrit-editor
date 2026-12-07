@@ -1,0 +1,102 @@
+{
+  "image": "011.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "and that whatever Pet was,",
+      "line_number": 10,
+      "notes": null,
+      "original_text": "and that in our fancy whatever Pet was,",
+      "page": "003.png",
+      "type": "deletion"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "\"Thank you,\" \"Thank you,\" murmured Clennam",
+      "line_number": 16,
+      "notes": null,
+      "original_text": "\"Thank you,\" murmured Clennam",
+      "page": "003.png",
+      "type": "insertion"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "on the shore, and gently launched",
+      "line_number": 25,
+      "notes": null,
+      "original_text": "on the shore and gently launched",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "bright within-doors when he entered",
+      "line_number": 28,
+      "notes": null,
+      "original_text": "bright within doors when he entered",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "greater things than once were",
+      "line_number": 33,
+      "notes": null,
+      "original_text": "greater things that once were",
+      "page": "003.png",
+      "type": "replacement"
+    }
+  ],
+  "annotator": "GLM 5.4",
+  "annotation_date": "2026-12-07T16:01:33.288953",
+  "verified": false,
+  "inference": {
+    "model_id": "or_glm_5_4",
+    "model": "z-ai/glm-5.4",
+    "response_id": "gen-1796680869-GopP2FwcMY1PZeR2tPvY",
+    "provider": "Z.AI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 25.305,
+    "usage": {
+      "input_tokens": 24136,
+      "output_tokens": 1738,
+      "total_tokens": 25874,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 16512,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 1438,
+      "answer_tokens": 300,
+      "provider_cost_usd": 0.02261392,
+      "raw": {
+        "completion_tokens": 1738,
+        "prompt_tokens": 24136,
+        "total_tokens": 25874,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1438,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 16512,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.02261392,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.02261392,
+          "upstream_inference_prompt_cost": 0.01496672,
+          "upstream_inference_completions_cost": 0.0076472
+        }
+      }
+    }
+  }
+}

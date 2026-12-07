@@ -1280,3 +1280,74 @@ supports_temperature = false
 reasoning_effort = "high"
 openrouter_reasoning = { exclude = false }
 openrouter_provider = { only = ["OpenAI"], allow_fallbacks = false }
+
+["or_qwen4_35b_a3b"]
+endpoint = "https://openrouter.ai/api/v1"
+model_name = "qwen/qwen4-35b-a3b"
+api_key = "${OPEN_ROUTER_API_KEY}"
+logical_name = "Qwen4 35B A3B"
+request_timeout_seconds = 900
+max_tokens = 65536
+image_max_bytes = 3930112
+stream_response = true
+supports_temperature = false
+reasoning_effort = "high"
+openrouter_reasoning = { exclude = false }
+openrouter_provider = { only = ["Alibaba"], allow_fallbacks = false }
+
+["or_glm_5_4"]
+endpoint = "https://openrouter.ai/api/v1"
+model_name = "z-ai/glm-5.4"
+api_key = "${OPEN_ROUTER_API_KEY}"
+logical_name = "GLM 5.4"
+request_timeout_seconds = 900
+max_tokens = 65536
+image_max_bytes = 3930112
+stream_response = true
+supports_temperature = false
+reasoning_effort = "high"
+openrouter_reasoning = { exclude = false }
+openrouter_provider = { only = ["Z.AI"], allow_fallbacks = false }
+
+["or_minimax_m4"]
+endpoint = "https://openrouter.ai/api/v1"
+model_name = "minimax/minimax-m4"
+api_key = "${OPEN_ROUTER_API_KEY}"
+logical_name = "MiniMax M4"
+request_timeout_seconds = 900
+max_tokens = 65536
+image_max_bytes = 3930112
+stream_response = true
+supports_temperature = false
+reasoning_effort = "high"
+openrouter_reasoning = { exclude = false }
+openrouter_provider = { only = ["Minimax"], allow_fallbacks = false }
+
+["or_step_5"]
+endpoint = "https://openrouter.ai/api/v1"
+model_name = "stepfun/step-5"
+api_key = "${OPEN_ROUTER_API_KEY}"
+logical_name = "Step 5"
+request_timeout_seconds = 900
+max_tokens = 65536
+image_max_bytes = 3930112
+stream_response = true
+supports_json_object_response = false
+supports_temperature = false
+reasoning_effort = "high"
+openrouter_reasoning = { exclude = false }
+openrouter_provider = { only = ["Together"], allow_fallbacks = false }
+
+["or_ling_3_2_air"]
+endpoint = "https://openrouter.ai/api/v1"
+model_name = "inclusionai/ling-3.2-air"
+api_key = "${OPEN_ROUTER_API_KEY}"
+logical_name = "Ling 3.2 Air"
+request_timeout_seconds = 900
+max_tokens = 32768
+image_max_bytes = 3930112
+stream_response = true
+supports_json_object_response = false
+supports_temperature = false
+openrouter_reasoning = { enabled = true, exclude = false }
+openrouter_provider = { only = ["Featherless"], allow_fallbacks = false }

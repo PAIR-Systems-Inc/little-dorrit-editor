@@ -862,5 +862,45 @@
     "release_notes": "high reasoning effort. Two-shot benchmark with three repeats and a 65,536-token output cap.",
     "display_suffix": "*",
     "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. high reasoning effort."
+  },
+  "or_qwen4_35b_a3b": {
+    "vendor": "Qwen",
+    "release_date": "2026-12-04",
+    "release_source": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+    "release_notes": "high reasoning effort. Two-shot benchmark with three repeats and a 65,536-token output cap.",
+    "display_suffix": "*",
+    "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. high reasoning effort."
+  },
+  "or_glm_5_4": {
+    "vendor": "Z.ai",
+    "release_date": "2026-11-23",
+    "release_source": "https://z.ai/blog/glm-5.4",
+    "release_notes": "high reasoning effort. Two-shot benchmark with three repeats and a 65,536-token output cap. Announced November 23; OpenRouter API available December 2.",
+    "display_suffix": "*",
+    "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. high reasoning effort."
+  },
+  "or_minimax_m4": {
+    "vendor": "MiniMax",
+    "release_date": "2026-12-03",
+    "release_source": "https://openrouter.ai/minimax/minimax-m4",
+    "release_notes": "high reasoning effort. Two-shot benchmark with three repeats and a 65,536-token output cap.",
+    "display_suffix": "*",
+    "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. high reasoning effort."
+  },
+  "or_step_5": {
+    "vendor": "StepFun",
+    "release_date": "2026-11-30",
+    "release_source": "https://openrouter.ai/stepfun/step-5",
+    "release_notes": "high reasoning effort. Two-shot benchmark with three repeats and a 65,536-token output cap. JSON response mode disabled after the public-sample serving check returned only a two-token empty object; JSON is requested by the unchanged benchmark prompt.",
+    "display_suffix": "*",
+    "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. high reasoning effort."
+  },
+  "or_ling_3_2_air": {
+    "vendor": "inclusionAI",
+    "release_date": "2026-11-25",
+    "release_source": "https://openrouter.ai/inclusionai/ling-3.2-air",
+    "release_notes": "Native reasoning enabled; provider does not expose an effort selector. Two-shot benchmark with three repeats and a 32,768-token output cap. Initial valid predictions retained; unresolved pages retried with JSON response mode disabled because Featherless does not advertise that parameter. Benchmark prompt, images, native reasoning and 32,768-token cap unchanged; recovery limited to six workers.",
+    "display_suffix": "*",
+    "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. Native reasoning enabled; provider does not expose an effort selector."
   }
 }

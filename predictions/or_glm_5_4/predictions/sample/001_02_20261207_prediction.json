@@ -1,0 +1,147 @@
+{
+  "image": "001.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "bells, and",
+      "line_number": 2,
+      "notes": null,
+      "original_text": "bells and",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "wine-bottles",
+      "line_number": 11,
+      "notes": null,
+      "original_text": "wine bottles",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "got, through",
+      "line_number": 14,
+      "notes": null,
+      "original_text": "got through",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "bars, fash-",
+      "line_number": 14,
+      "notes": null,
+      "original_text": "bars fash-",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "grating, where",
+      "line_number": 17,
+      "notes": null,
+      "original_text": "grating where",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "outside; and",
+      "line_number": 29,
+      "notes": null,
+      "original_text": "outside and",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "intact, in",
+      "line_number": 30,
+      "notes": null,
+      "original_text": "intact in",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "Indian Ocean",
+      "line_number": 31,
+      "notes": null,
+      "original_text": "indian ocean",
+      "page": "003.png",
+      "type": "capitalization"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "fed, looking",
+      "line_number": 36,
+      "notes": null,
+      "original_text": "fed looking",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "bars, that",
+      "line_number": 36,
+      "notes": null,
+      "original_text": "bars that",
+      "page": "003.png",
+      "type": "punctuation"
+    }
+  ],
+  "annotator": "GLM 5.4",
+  "annotation_date": "2026-12-07T16:01:28.822643",
+  "verified": false,
+  "inference": {
+    "model_id": "or_glm_5_4",
+    "model": "z-ai/glm-5.4",
+    "response_id": "gen-1796680868-exxXfgI1UxZPUH9z2Uez",
+    "provider": "Z.AI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 22.392,
+    "usage": {
+      "input_tokens": 24352,
+      "output_tokens": 1563,
+      "total_tokens": 25915,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 24320,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 1048,
+      "answer_tokens": 515,
+      "provider_cost_usd": 0.0132452,
+      "raw": {
+        "completion_tokens": 1563,
+        "prompt_tokens": 24352,
+        "total_tokens": 25915,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1048,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 24320,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.0132452,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0132452,
+          "upstream_inference_prompt_cost": 0.006368,
+          "upstream_inference_completions_cost": 0.0068772
+        }
+      }
+    }
+  }
+}

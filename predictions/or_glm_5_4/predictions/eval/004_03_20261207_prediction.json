@@ -1,0 +1,93 @@
+{
+  "image": "004.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": 0.7,
+      "corrected_text": "No, sir",
+      "line_number": 10,
+      "notes": "Handwritten caret/punctuation mark at \"No,sir\" indicating proper spacing/punctuation after the comma",
+      "original_text": "No,sir",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": 0.85,
+      "corrected_text": "why",
+      "line_number": 28,
+      "notes": "Underlined phrase with arrow to handwritten note \"cap\" \u2014 capitalize note likely indicating lowercase \"Why\" since it becomes part of the sentence (not direct speech); the mark at \"Why\" indicates case change",
+      "original_text": "Why",
+      "page": "003.png",
+      "type": "capitalization"
+    },
+    {
+      "confidence": 0.8,
+      "corrected_text": "Why",
+      "line_number": 28,
+      "notes": "Handwritten note \"quotation mark\" in margin indicates removal of the opening quotation mark at start of underlined phrase",
+      "original_text": "\"Why",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": 0.8,
+      "corrected_text": "stones!",
+      "line_number": 29,
+      "notes": "Handwritten note \"quotation mark\" in margin indicates removal of the closing quotation mark at end of underlined phrase",
+      "original_text": "stones!\"",
+      "page": "003.png",
+      "type": "punctuation"
+    }
+  ],
+  "annotator": "GLM 5.4",
+  "annotation_date": "2026-12-07T16:05:37.096731",
+  "verified": false,
+  "inference": {
+    "model_id": "or_glm_5_4",
+    "model": "z-ai/glm-5.4",
+    "response_id": "gen-1796681117-ddWW8IDPE536z0L64JYb",
+    "provider": "Z.AI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 19.67,
+    "usage": {
+      "input_tokens": 24244,
+      "output_tokens": 1071,
+      "total_tokens": 25315,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 24192,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 752,
+      "answer_tokens": 319,
+      "provider_cost_usd": 0.01107512,
+      "raw": {
+        "completion_tokens": 1071,
+        "prompt_tokens": 24244,
+        "total_tokens": 25315,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 752,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 24192,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.01107512,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.01107512,
+          "upstream_inference_prompt_cost": 0.00636272,
+          "upstream_inference_completions_cost": 0.0047124
+        }
+      }
+    }
+  }
+}

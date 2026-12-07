@@ -1,0 +1,141 @@
+{
+  "image": "012.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "xxix",
+      "corrected_text": "xxix.",
+      "line_number": 0,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "Dreaming",
+      "corrected_text": "Dreaming.",
+      "line_number": 0,
+      "page": "373"
+    },
+    {
+      "type": "capitalization",
+      "original_text": "city",
+      "corrected_text": "City",
+      "line_number": 1,
+      "page": "373"
+    },
+    {
+      "type": "replacement",
+      "original_text": "of",
+      "corrected_text": "to",
+      "line_number": 5,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "them,",
+      "corrected_text": "them;",
+      "line_number": 10,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "existence",
+      "corrected_text": "existence,",
+      "line_number": 14,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "it;",
+      "corrected_text": "it,",
+      "line_number": 15,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "motionless",
+      "corrected_text": "motionless,",
+      "line_number": 15,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "stand-still;",
+      "corrected_text": "stand-still,",
+      "line_number": 16,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "view,",
+      "corrected_text": "view",
+      "line_number": 16,
+      "page": "373"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "existence;",
+      "corrected_text": "existence,",
+      "line_number": 18,
+      "page": "373"
+    },
+    {
+      "type": "insertion",
+      "original_text": "liege ord",
+      "corrected_text": "liege lord",
+      "line_number": 25,
+      "page": "373"
+    }
+  ],
+  "annotator": "MiniMax M4",
+  "annotation_date": "2026-12-07T16:16:43.607046",
+  "verified": false,
+  "inference": {
+    "model_id": "or_minimax_m4",
+    "model": "minimax/minimax-m4",
+    "response_id": "gen-1796681656-lhOpaHdlngrHnkPKldSW",
+    "provider": "Minimax",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 139.66,
+    "usage": {
+      "input_tokens": 12745,
+      "output_tokens": 13503,
+      "total_tokens": 26248,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 9136,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 12937,
+      "answer_tokens": 566,
+      "provider_cost_usd": 0.0452033,
+      "raw": {
+        "completion_tokens": 13503,
+        "prompt_tokens": 12745,
+        "total_tokens": 26248,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 12937,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 9136,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.0452033,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0452033,
+          "upstream_inference_prompt_cost": 0.003344,
+          "upstream_inference_completions_cost": 0.0418593
+        }
+      }
+    }
+  }
+}

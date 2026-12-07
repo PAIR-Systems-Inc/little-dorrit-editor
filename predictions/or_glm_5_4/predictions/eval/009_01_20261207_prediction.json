@@ -1,0 +1,120 @@
+{
+  "image": "009.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "heart, so much to its pain and trouble",
+      "line_number": 10,
+      "notes": "Small tick mark after 'heart' indicating comma insertion",
+      "original_text": "heart so much to its pain and trouble",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "he became, in his own eyes, as to any similar hope",
+      "line_number": 10,
+      "notes": "Curved mark at end of 'in his' suggests commas bracketing the phrase 'in his own eyes'",
+      "original_text": "he became in his own eyes as to any similar hope",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "Good, generous Clennam",
+      "line_number": 20,
+      "notes": "Small x mark between 'generous' and 'Mr.' indicating deletion of the repeated 'Mr.'",
+      "original_text": "Good, generous Mr. Clennam",
+      "page": "003.png",
+      "type": "deletion"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "thanked him from her heart, indeed,",
+      "line_number": 23,
+      "notes": "Handwritten 'indeed' in margin with arrow pointing to 'thanked him from her heart'",
+      "original_text": "thanked him from her heart",
+      "page": "003.png",
+      "type": "insertion"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "",
+      "line_number": 23,
+      "notes": "Parenthetical phrase '(as she did, if it be the source of earnestness)' is bracketed/underlined with a mark after 'ness),' indicating it should be deleted and replaced by the inserted 'indeed'",
+      "original_text": "(as she did, if it be the source of earnestness),",
+      "page": "003.png",
+      "type": "deletion"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "at length, said Clennam",
+      "line_number": 32,
+      "notes": "Mark after 'length' indicating comma insertion",
+      "original_text": "at length said Clennam",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "I hoped so",
+      "line_number": 35,
+      "notes": "Handwritten 'I hoped so' in margin with arrow pointing to underlined 'That's well! I hope so', and a handwritten correction on 'hope' indicating past tense",
+      "original_text": "I hope so",
+      "page": "003.png",
+      "type": "replacement"
+    }
+  ],
+  "annotator": "GLM 5.4",
+  "annotation_date": "2026-12-07T16:01:40.108633",
+  "verified": false,
+  "inference": {
+    "model_id": "or_glm_5_4",
+    "model": "z-ai/glm-5.4",
+    "response_id": "gen-1796680864-ZDDQhfzeDXDnVbZTvvh0",
+    "provider": "Z.AI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 36.637,
+    "usage": {
+      "input_tokens": 24507,
+      "output_tokens": 3006,
+      "total_tokens": 27513,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 16512,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 2428,
+      "answer_tokens": 578,
+      "provider_cost_usd": 0.02871252,
+      "raw": {
+        "completion_tokens": 3006,
+        "prompt_tokens": 24507,
+        "total_tokens": 27513,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 2428,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 16512,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.02871252,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.02871252,
+          "upstream_inference_prompt_cost": 0.01548612,
+          "upstream_inference_completions_cost": 0.0132264
+        }
+      }
+    }
+  }
+}

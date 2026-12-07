@@ -1,0 +1,102 @@
+{
+  "image": "008.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": 0.9,
+      "corrected_text": "dull, autumn",
+      "line_number": 1,
+      "notes": "comma inserted after 'dull'",
+      "original_text": "dull autumn",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": 0.95,
+      "corrected_text": "poplar-trees",
+      "line_number": 6,
+      "notes": "handwritten note 'hyphen' indicates hyphenation",
+      "original_text": "poplar trees",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": 0.85,
+      "corrected_text": "man, slowly",
+      "line_number": 9,
+      "notes": "comma inserted after 'man'",
+      "original_text": "man slowly",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": 0.85,
+      "corrected_text": "Chalons, was",
+      "line_number": 9,
+      "notes": "comma inserted after 'Chalons'",
+      "original_text": "Chalons was",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": 0.9,
+      "corrected_text": "soddened",
+      "line_number": 15,
+      "notes": "'ed' written above the word to form 'soddened'",
+      "original_text": "sodden",
+      "page": "003.png",
+      "type": "replacement"
+    }
+  ],
+  "annotator": "GLM 5.4",
+  "annotation_date": "2026-12-07T16:03:03.665263",
+  "verified": false,
+  "inference": {
+    "model_id": "or_glm_5_4",
+    "model": "z-ai/glm-5.4",
+    "response_id": "gen-1796680969-NG7xiODG4i2GyiQfGKak",
+    "provider": "Z.AI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 16.113,
+    "usage": {
+      "input_tokens": 24352,
+      "output_tokens": 474,
+      "total_tokens": 24826,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 24320,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 119,
+      "answer_tokens": 355,
+      "provider_cost_usd": 0.0084536,
+      "raw": {
+        "completion_tokens": 474,
+        "prompt_tokens": 24352,
+        "total_tokens": 24826,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 119,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 24320,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.0084536,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0084536,
+          "upstream_inference_prompt_cost": 0.006368,
+          "upstream_inference_completions_cost": 0.0020856
+        }
+      }
+    }
+  }
+}

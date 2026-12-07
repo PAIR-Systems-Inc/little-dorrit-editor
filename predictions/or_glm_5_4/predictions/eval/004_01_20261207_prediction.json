@@ -1,0 +1,75 @@
+{
+  "image": "004.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": 0.9,
+      "corrected_text": "\"No, sir, I have got Maggy with me.\"",
+      "line_number": 10,
+      "notes": "Handwritten correction changes lowercase 'sir' to capitalized 'Sir' (the 's' appears struck and corrected).",
+      "original_text": "\"No,sir, I have got Maggy with me.\"",
+      "page": "003.png",
+      "type": "capitalization"
+    },
+    {
+      "confidence": 0.85,
+      "corrected_text": "",
+      "line_number": 28,
+      "notes": "Strikethrough deletion spanning lines 28-29; margin annotations read 'cap' (at start of struck passage) and 'quotation mark' (at end).",
+      "original_text": "that he might think, \"Why did he dine to-day, and leave this little creature to the mercy of the cold stones!\"",
+      "page": "003.png",
+      "type": "deletion"
+    }
+  ],
+  "annotator": "GLM 5.4",
+  "annotation_date": "2026-12-07T16:01:22.049170",
+  "verified": false,
+  "inference": {
+    "model_id": "or_glm_5_4",
+    "model": "z-ai/glm-5.4",
+    "response_id": "gen-1796680861-soXxQV1lQ7pNOZEc9R23",
+    "provider": "Z.AI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 22.927,
+    "usage": {
+      "input_tokens": 24244,
+      "output_tokens": 938,
+      "total_tokens": 25182,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 16512,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 727,
+      "answer_tokens": 211,
+      "provider_cost_usd": 0.01924512,
+      "raw": {
+        "completion_tokens": 938,
+        "prompt_tokens": 24244,
+        "total_tokens": 25182,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 727,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 16512,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.01924512,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.01924512,
+          "upstream_inference_prompt_cost": 0.01511792,
+          "upstream_inference_completions_cost": 0.0041272
+        }
+      }
+    }
+  }
+}

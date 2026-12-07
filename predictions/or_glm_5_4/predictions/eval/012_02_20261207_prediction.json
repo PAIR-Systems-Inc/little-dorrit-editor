@@ -1,0 +1,138 @@
+{
+  "image": "012.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "City",
+      "line_number": 1,
+      "notes": "'C (cap)' written above 'city'",
+      "original_text": "city",
+      "page": "003.png",
+      "type": "capitalization"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "to",
+      "line_number": 5,
+      "notes": "'to' written in margin with arrow pointing at underlined 'luctant return of', replacing 'of'",
+      "original_text": "of",
+      "page": "003.png",
+      "type": "replacement"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "them;",
+      "line_number": 10,
+      "notes": null,
+      "original_text": "them",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "existence;",
+      "line_number": 14,
+      "notes": null,
+      "original_text": "existence",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "it;",
+      "line_number": 15,
+      "notes": null,
+      "original_text": "it",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "motionless,",
+      "line_number": 15,
+      "notes": null,
+      "original_text": "motionless",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "stand-still;",
+      "line_number": 16,
+      "notes": null,
+      "original_text": "stand-still",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "view,",
+      "line_number": 16,
+      "notes": null,
+      "original_text": "view",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "existence;",
+      "line_number": 18,
+      "notes": null,
+      "original_text": "existence",
+      "page": "003.png",
+      "type": "punctuation"
+    }
+  ],
+  "annotator": "GLM 5.4",
+  "annotation_date": "2026-12-07T16:04:40.062250",
+  "verified": false,
+  "inference": {
+    "model_id": "or_glm_5_4",
+    "model": "z-ai/glm-5.4",
+    "response_id": "gen-1796681054-1BY1KOtE6X71jFmB0YD0",
+    "provider": "Z.AI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 27.899,
+    "usage": {
+      "input_tokens": 24494,
+      "output_tokens": 2015,
+      "total_tokens": 26509,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 24448,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 1552,
+      "answer_tokens": 463,
+      "provider_cost_usd": 0.01528688,
+      "raw": {
+        "completion_tokens": 2015,
+        "prompt_tokens": 24494,
+        "total_tokens": 26509,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1552,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 24448,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.01528688,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.01528688,
+          "upstream_inference_prompt_cost": 0.00642088,
+          "upstream_inference_completions_cost": 0.008866
+        }
+      }
+    }
+  }
+}

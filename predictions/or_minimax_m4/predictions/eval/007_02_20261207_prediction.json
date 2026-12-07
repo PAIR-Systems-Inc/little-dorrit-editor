@@ -1,0 +1,71 @@
+{
+  "image": "007.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "I",
+      "corrected_text": "I.",
+      "line_number": 0,
+      "page": "3"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "SHADOW",
+      "corrected_text": "SHADOW.",
+      "line_number": 0,
+      "page": "3"
+    }
+  ],
+  "annotator": "MiniMax M4",
+  "annotation_date": "2026-12-07T16:12:51.245634",
+  "verified": false,
+  "inference": {
+    "model_id": "or_minimax_m4",
+    "model": "minimax/minimax-m4",
+    "response_id": "gen-1796681551-63KSnVBZaWYq0Te7Krhg",
+    "provider": "Minimax",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 21.211,
+    "usage": {
+      "input_tokens": 12529,
+      "output_tokens": 1591,
+      "total_tokens": 14120,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 12528,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 1489,
+      "answer_tokens": 102,
+      "provider_cost_usd": 0.0055593,
+      "raw": {
+        "completion_tokens": 1591,
+        "prompt_tokens": 12529,
+        "total_tokens": 14120,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1489,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 12528,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.0055593,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0055593,
+          "upstream_inference_prompt_cost": 0.0006272,
+          "upstream_inference_completions_cost": 0.0049321
+        }
+      }
+    }
+  }
+}

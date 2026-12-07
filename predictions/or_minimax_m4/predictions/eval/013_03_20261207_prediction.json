@@ -1,0 +1,113 @@
+{
+  "image": "013.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "Clennam;",
+      "corrected_text": "Clennam,",
+      "line_number": 1,
+      "page": "003.png"
+    },
+    {
+      "type": "replacement",
+      "original_text": "dryest",
+      "corrected_text": "driest",
+      "line_number": 6,
+      "page": "003.png"
+    },
+    {
+      "type": "insertion",
+      "original_text": "snorts",
+      "corrected_text": "of snorts",
+      "line_number": 6,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "that a",
+      "corrected_text": "that, a",
+      "line_number": 11,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "twenty;",
+      "corrected_text": "twenty,",
+      "line_number": 15,
+      "page": "003.png"
+    },
+    {
+      "type": "italicize",
+      "original_text": "him",
+      "corrected_text": "him",
+      "line_number": 30,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "now I",
+      "corrected_text": "now, I",
+      "line_number": 34,
+      "page": "003.png"
+    },
+    {
+      "type": "replacement",
+      "original_text": "authorise",
+      "corrected_text": "authorize",
+      "line_number": 37,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "MiniMax M4",
+  "annotation_date": "2026-12-07T16:21:49.257564",
+  "verified": false,
+  "inference": {
+    "model_id": "or_minimax_m4",
+    "model": "minimax/minimax-m4",
+    "response_id": "gen-1796681973-1yriyzFhCmAZcMiMyCEa",
+    "provider": "Minimax",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 128.607,
+    "usage": {
+      "input_tokens": 12601,
+      "output_tokens": 11795,
+      "total_tokens": 24396,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 9136,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 11404,
+      "answer_tokens": 391,
+      "provider_cost_usd": 0.0397933,
+      "raw": {
+        "completion_tokens": 11795,
+        "prompt_tokens": 12601,
+        "total_tokens": 24396,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 11404,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 9136,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.0397933,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0397933,
+          "upstream_inference_prompt_cost": 0.0032288,
+          "upstream_inference_completions_cost": 0.0365645
+        }
+      }
+    }
+  }
+}

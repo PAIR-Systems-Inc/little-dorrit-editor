@@ -1,0 +1,102 @@
+{
+  "image": "010.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "hers, and",
+      "line_number": 13,
+      "notes": "comma inserted after 'hers'",
+      "original_text": "hers and",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "on hers, matters",
+      "line_number": 15,
+      "notes": "comma inserted after 'hers'",
+      "original_text": "on hers matters",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "moment, with",
+      "line_number": 23,
+      "notes": "comma inserted after 'moment'",
+      "original_text": "moment with",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "beautiful, that",
+      "line_number": 25,
+      "notes": "comma inserted after 'beautiful'",
+      "original_text": "beautiful that",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "They",
+      "line_number": 32,
+      "notes": "(cap) marked in margin; 'they' capitalized at start of quoted sentence",
+      "original_text": "they",
+      "page": "003.png",
+      "type": "capitalization"
+    }
+  ],
+  "annotator": "GLM 5.4",
+  "annotation_date": "2026-12-07T16:06:25.171866",
+  "verified": false,
+  "inference": {
+    "model_id": "or_glm_5_4",
+    "model": "z-ai/glm-5.4",
+    "response_id": "gen-1796681161-D0Wb7jPu0jkSEcDlPTlv",
+    "provider": "Z.AI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 25.512,
+    "usage": {
+      "input_tokens": 23380,
+      "output_tokens": 1873,
+      "total_tokens": 25253,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 23360,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 1578,
+      "answer_tokens": 295,
+      "provider_cost_usd": 0.0143428,
+      "raw": {
+        "completion_tokens": 1873,
+        "prompt_tokens": 23380,
+        "total_tokens": 25253,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1578,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 23360,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.0143428,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0143428,
+          "upstream_inference_prompt_cost": 0.0061016,
+          "upstream_inference_completions_cost": 0.0082412
+        }
+      }
+    }
+  }
+}

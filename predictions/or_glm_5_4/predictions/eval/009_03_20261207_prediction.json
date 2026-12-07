@@ -1,0 +1,102 @@
+{
+  "image": "009.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "heart, so",
+      "line_number": 10,
+      "notes": null,
+      "original_text": "heart so",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "generous, Mr.",
+      "line_number": 22,
+      "notes": "red x mark inserted between 'generous' and 'Mr.'",
+      "original_text": "generous Mr.",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "her heart, indeed,",
+      "line_number": 27,
+      "notes": "handwritten 'indeed' in margin with arrow to underlined phrase 'thanked him from her heart'",
+      "original_text": "her heart",
+      "page": "003.png",
+      "type": "insertion"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "at length, said",
+      "line_number": 31,
+      "notes": null,
+      "original_text": "at length said",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "I hoped so",
+      "line_number": 34,
+      "notes": "handwritten 'I hoped so' in margin with arrow to 'I hope so' in text",
+      "original_text": "I hope so",
+      "page": "003.png",
+      "type": "replacement"
+    }
+  ],
+  "annotator": "GLM 5.4",
+  "annotation_date": "2026-12-07T16:06:27.211149",
+  "verified": false,
+  "inference": {
+    "model_id": "or_glm_5_4",
+    "model": "z-ai/glm-5.4",
+    "response_id": "gen-1796681149-eZxdD8cXFKHqvPWC6hK1",
+    "provider": "Z.AI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 37.485,
+    "usage": {
+      "input_tokens": 24507,
+      "output_tokens": 3427,
+      "total_tokens": 27934,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 24448,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 3091,
+      "answer_tokens": 336,
+      "provider_cost_usd": 0.02151788,
+      "raw": {
+        "completion_tokens": 3427,
+        "prompt_tokens": 24507,
+        "total_tokens": 27934,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 3091,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 24448,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.02151788,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.02151788,
+          "upstream_inference_prompt_cost": 0.00643908,
+          "upstream_inference_completions_cost": 0.0150788
+        }
+      }
+    }
+  }
+}

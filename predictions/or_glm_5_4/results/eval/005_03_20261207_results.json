@@ -1,0 +1,36 @@
+{
+  "model_name": "or_glm_5_4",
+  "date": "2026-12-07T16:06:23.801299",
+  "annotator": "GLM 5.4",
+  "annotation_date": "2026-12-07T16:05:16.867529",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "capitalization",
+      "original_text": "if he",
+      "corrected_text": "If he",
+      "observed_line_number": 36,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: The ground truth type is \"capitalization\" and the predicted type is also \"capitalization\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth changes \"if he\" to \"If he\" (capitalizing the initial 'i'). The prediction specifies the same original_text and corrected_text (\"if he\" \u2192 \"If he\"), capturing the core intended change precisely. The added note does not alter the edit content.\n\nTherefore, the predicted edit correctly matches the ground truth intention."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "replacement",
+      "original_text": "said",
+      "corrected_text": "asked",
+      "observed_line_number": 39,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as a \"replacement,\" so the edit type matches exactly.\n\n2) Text Content Accuracy: The ground truth replaces \"said Clennam\" with \"asked Clennam,\" whose core change is the word substitution \"said\" \u2192 \"asked.\" The prediction captures this essential substitution, even though it omits the following word \"Clennam\" as context. Since additional surrounding context is optional and the central intended change is correctly represented, the text content matches the ground truth's intention."
+    }
+  ]
+}

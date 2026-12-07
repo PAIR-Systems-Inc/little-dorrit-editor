@@ -1,0 +1,111 @@
+{
+  "image": "011.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": 0.85,
+      "corrected_text": "and that in",
+      "line_number": 10,
+      "notes": "X mark indicates deletion of comma after 'that'",
+      "original_text": "and that, in",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": 0.85,
+      "corrected_text": "in our fancy whatever",
+      "line_number": 10,
+      "notes": "X mark indicates deletion of comma after 'fancy'",
+      "original_text": "in our fancy, whatever",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": 0.9,
+      "corrected_text": "is now.\" \"Thank you,\"",
+      "line_number": 16,
+      "notes": "Handwritten insertion of new dialogue \"Thank you,\" at end of line",
+      "original_text": "is now.\"",
+      "page": "003.png",
+      "type": "insertion"
+    },
+    {
+      "confidence": 0.9,
+      "corrected_text": "on the shore, and",
+      "line_number": 25,
+      "notes": "Comma mark after 'shore'",
+      "original_text": "on the shore and",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": 0.9,
+      "corrected_text": "bright within-doors",
+      "line_number": 28,
+      "notes": "Handwritten 'within-doors' above line indicates hyphenation",
+      "original_text": "bright within doors",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": 0.95,
+      "corrected_text": "greater things than",
+      "line_number": 33,
+      "notes": "'that' struck through and replaced with handwritten 'than'",
+      "original_text": "greater things that",
+      "page": "003.png",
+      "type": "replacement"
+    }
+  ],
+  "annotator": "GLM 5.4",
+  "annotation_date": "2026-12-07T16:04:19.049868",
+  "verified": false,
+  "inference": {
+    "model_id": "or_glm_5_4",
+    "model": "z-ai/glm-5.4",
+    "response_id": "gen-1796681034-hGUVNHIeOr4cpVfqfMOu",
+    "provider": "Z.AI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 26.845,
+    "usage": {
+      "input_tokens": 24136,
+      "output_tokens": 1871,
+      "total_tokens": 26007,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 24128,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 1467,
+      "answer_tokens": 404,
+      "provider_cost_usd": 0.01451688,
+      "raw": {
+        "completion_tokens": 1871,
+        "prompt_tokens": 24136,
+        "total_tokens": 26007,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1467,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 24128,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.01451688,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.01451688,
+          "upstream_inference_prompt_cost": 0.00628448,
+          "upstream_inference_completions_cost": 0.0082324
+        }
+      }
+    }
+  }
+}

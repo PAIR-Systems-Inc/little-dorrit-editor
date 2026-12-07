@@ -1,0 +1,92 @@
+{
+  "image": "011.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "insertion",
+      "original_text": "",
+      "corrected_text": "in our fancy",
+      "line_number": 9,
+      "page": "372"
+    },
+    {
+      "type": "deletion",
+      "original_text": "whatever Pet was",
+      "corrected_text": "",
+      "line_number": 9,
+      "page": "372"
+    },
+    {
+      "type": "insertion",
+      "original_text": "",
+      "corrected_text": "\"Thank you\"",
+      "line_number": 15,
+      "page": "372"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "within doors",
+      "corrected_text": "within-doors",
+      "line_number": 25,
+      "page": "372"
+    },
+    {
+      "type": "replacement",
+      "original_text": "that",
+      "corrected_text": "than",
+      "line_number": 29,
+      "page": "372"
+    }
+  ],
+  "annotator": "Step 5",
+  "annotation_date": "2026-12-07T16:14:05.009128",
+  "verified": false,
+  "inference": {
+    "model_id": "or_step_5",
+    "model": "stepfun/step-5",
+    "response_id": "gen-1796681636-F3gOh2a3WSf1a2CcQKUz",
+    "provider": "Together",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 11.138,
+    "usage": {
+      "input_tokens": 8077,
+      "output_tokens": 2059,
+      "total_tokens": 10136,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 6144,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 1821,
+      "answer_tokens": 238,
+      "provider_cost_usd": 0.0081067,
+      "raw": {
+        "completion_tokens": 2059,
+        "prompt_tokens": 8077,
+        "total_tokens": 10136,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1821,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 6144,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.0081067,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0081067,
+          "upstream_inference_prompt_cost": 0.0025474,
+          "upstream_inference_completions_cost": 0.0055593
+        }
+      }
+    }
+  }
+}

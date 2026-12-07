@@ -1,0 +1,78 @@
+{
+  "model_name": "or_glm_5_4",
+  "date": "2026-12-07T16:07:01.266046",
+  "annotator": "GLM 5.4",
+  "annotation_date": "2026-12-07T16:06:25.171866",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "hers and",
+      "corrected_text": "hers, and",
+      "observed_line_number": 13,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth changes \"hers and\" to \"hers, and\" by inserting a comma after \"hers\". The predicted edit makes the exact same change (\"hers and\" \u2192 \"hers, and\") and its note correctly describes the comma insertion. Therefore, the core intended correction is captured accurately."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "on hers matters",
+      "corrected_text": "on hers, matters",
+      "observed_line_number": 15,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: The ground truth edit type is \"punctuation\" and the predicted edit type is also \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth indicates inserting a comma after \"hers\" (\"hers matters\" \u2192 \"hers, matters\"). The prediction likewise inserts a comma after \"hers\" within a larger phrase (\"on hers matters\" \u2192 \"on hers, matters\"). Including the extra surrounding word \"on\" does not change the core correction. The essential punctuation change matches the ground truth intention."
+    },
+    {
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "moment with",
+      "corrected_text": "moment, with",
+      "observed_line_number": 23,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as \"punctuation\", so the edit type matches exactly.\n\n2) Text Content Accuracy: Both specify the same core change: inserting a comma after \"moment\" in the phrase \"moment with\", resulting in \"moment, with\". The prediction\u2019s note (\"comma inserted after 'moment'\") is consistent with the ground truth and does not alter the edit itself.\n\nTherefore, the predicted edit correctly captures the intention of the ground truth edit."
+    },
+    {
+      "observed_edit_num": 3,
+      "expected_edit_num": 3,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "beautiful that",
+      "corrected_text": "beautiful, that",
+      "observed_line_number": 25,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as \"punctuation,\" so the type matches exactly.\n2) Text Content Accuracy: Both specify the same core change: inserting a comma after \"beautiful\" in the phrase \"beautiful that,\" producing \"beautiful, that.\" The prediction\u2019s note is consistent and does not alter the intended edit."
+    },
+    {
+      "observed_edit_num": 4,
+      "expected_edit_num": 4,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "capitalization",
+      "original_text": "they",
+      "corrected_text": "They",
+      "observed_line_number": 32,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and predicted edit specify the type as \"capitalization\", so the type matches exactly.\n2) Text Content Accuracy: Both edits change the same token from \"they\" to \"They\", capturing the core intended correction. The predicted notes add context but do not alter the essential change. Therefore, the prediction matches the ground truth intention."
+    }
+  ]
+}

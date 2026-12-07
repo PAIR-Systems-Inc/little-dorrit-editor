@@ -1,0 +1,92 @@
+{
+  "model_name": "or_qwen4_35b_a3b",
+  "date": "2026-12-07T16:03:35.804473",
+  "annotator": "Qwen4 35B A3B",
+  "annotation_date": "2026-12-07T16:01:54.125114",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "from hers and",
+      "corrected_text": "from hers, and",
+      "observed_line_number": 13,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1. Edit Type Accuracy: The ground truth edit type is \"punctuation\" and the predicted edit type is also \"punctuation\", so the type matches exactly.\n\n2. Text Content Accuracy: The ground truth inserts a comma after \"hers\" (\"hers and\" \u2192 \"hers, and\"). The prediction likewise inserts a comma after \"hers\", but includes extra surrounding context (\"from hers and\" \u2192 \"from hers, and\"). This additional context does not change the essential edit; the core punctuation correction is the same.\n\nTherefore, the predicted edit correctly captures the intention of the ground truth edit."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "on hers matters",
+      "corrected_text": "on hers, matters",
+      "observed_line_number": 15,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation,\" so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is inserting a comma after \"hers\" (\"hers matters\" \u2192 \"hers, matters\"). The prediction also inserts a comma after \"hers\" (\"on hers matters\" \u2192 \"on hers, matters\"), adding extra preceding context (\"on\") but preserving the same core punctuation change. Therefore, the essential edit intention is correctly captured."
+    },
+    {
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "for a moment with",
+      "corrected_text": "for a moment, with",
+      "observed_line_number": 23,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth inserts a comma after \"moment\" (\"moment with\" \u2192 \"moment, with\"). The prediction makes the same core change, adding a comma after \"moment\" within a slightly larger surrounding phrase (\"for a moment with\" \u2192 \"for a moment, with\"). Including extra context does not alter the essential edit. Therefore, the predicted edit captures the ground truth intention."
+    },
+    {
+      "observed_edit_num": 3,
+      "expected_edit_num": 3,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "so beautiful that",
+      "corrected_text": "so beautiful, that",
+      "observed_line_number": 25,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation,\" so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change inserts a comma after \"beautiful\" in the phrase \"beautiful that\" \u2192 \"beautiful, that.\" The predicted edit inserts a comma after \"beautiful\" as well, using a slightly larger context span (\"so beautiful that\" \u2192 \"so beautiful, that\"). This captures the same core punctuation correction intended by the ground truth.\n\nTherefore, the predicted edit correctly reflects the ground truth\u2019s intention."
+    },
+    {
+      "observed_edit_num": 4,
+      "expected_edit_num": null,
+      "tp": 0.0,
+      "fp": 1.0,
+      "fn": 0.0,
+      "type": "capitalization",
+      "original_text": "that papa had abandoned the idea. At this, he thought directly, \"they are to be married.\"",
+      "corrected_text": "At this, he thought directly, \"They are to be married.\"",
+      "observed_line_number": 32,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False positive: no matching ground truth edit found"
+    },
+    {
+      "observed_edit_num": null,
+      "expected_edit_num": 4,
+      "tp": 0.0,
+      "fp": 0.0,
+      "fn": 1.0,
+      "type": "capitalization",
+      "original_text": "they",
+      "corrected_text": "They",
+      "observed_line_number": null,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False negative: ground truth edit not found in prediction"
+    }
+  ]
+}

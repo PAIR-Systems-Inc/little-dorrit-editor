@@ -1,0 +1,50 @@
+{
+  "model_name": "or_qwen4_35b_a3b",
+  "date": "2026-12-07T16:06:29.710450",
+  "annotator": "Qwen4 35B A3B",
+  "annotation_date": "2026-12-07T16:05:07.826714",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "No sir,",
+      "corrected_text": "No, sir,",
+      "observed_line_number": 10,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth correction is to insert a comma after \"No\" (\"No sir\" \u2192 \"No, sir\"). The predicted edit likewise inserts a comma after \"No\" (\"No sir,\" \u2192 \"No, sir,\"). Although the prediction includes an additional trailing comma as surrounding context (present in both its original and corrected text), the core intended change\u2014adding the comma after \"No\"\u2014is correctly captured."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "capitalization",
+      "original_text": "why did he dine",
+      "corrected_text": "Why did he dine",
+      "observed_line_number": 28,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"capitalization\", so the type matches exactly.\n2) Text Content Accuracy: Both specify the same change: \"why did he dine\" \u2192 \"Why did he dine\", capitalizing the initial 'w' to 'W'. The core intended correction is captured with identical original and corrected text."
+    },
+    {
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "cold stones!\"",
+      "corrected_text": "cold stones?\"",
+      "observed_line_number": 29,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: The predicted type is \"punctuation,\" which matches the ground truth exactly.\n\n2) Text Content Accuracy: The ground truth changes the terminal punctuation in \"cold stones!\" to a question mark: \"cold stones?\". The prediction captures the same core change (\"!\" \u2192 \"?\") and simply includes an additional trailing quotation mark in both the original and corrected strings (\"cold stones!\\\"\" \u2192 \"cold stones?\\\"\"). This added context does not alter the essential edit and still reflects the intended punctuation correction."
+    }
+  ]
+}

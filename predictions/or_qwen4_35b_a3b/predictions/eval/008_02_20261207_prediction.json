@@ -1,0 +1,99 @@
+{
+  "image": "008.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "Chapter XI",
+      "corrected_text": "Chapter XI.",
+      "line_number": 0,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "LET LOOSE",
+      "corrected_text": "LET LOOSE.",
+      "line_number": 0,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "dull autumn",
+      "corrected_text": "dull, autumn",
+      "line_number": 1,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "poplar trees",
+      "corrected_text": "poplar-trees",
+      "line_number": 6,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "One man slowly",
+      "corrected_text": "One man, slowly",
+      "line_number": 9,
+      "page": "003.png"
+    },
+    {
+      "type": "insertion",
+      "original_text": "sodden with",
+      "corrected_text": "soddened with",
+      "line_number": 14,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "Qwen4 35B A3B",
+  "annotation_date": "2026-12-07T16:03:46.103338",
+  "verified": false,
+  "inference": {
+    "model_id": "or_qwen4_35b_a3b",
+    "model": "qwen/qwen4-35b-a3b",
+    "response_id": "gen-1796680974-w6ojy4CyoPs1jMFfXSa3",
+    "provider": "Alibaba",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 51.456,
+    "usage": {
+      "input_tokens": 18989,
+      "output_tokens": 10479,
+      "total_tokens": 29468,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 18944,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 10111,
+      "answer_tokens": 368,
+      "provider_cost_usd": 0.003831972,
+      "raw": {
+        "completion_tokens": 10479,
+        "prompt_tokens": 18989,
+        "total_tokens": 29468,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 10111,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 18944,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.003831972,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.003831972,
+          "upstream_inference_prompt_cost": 5.9532e-05,
+          "upstream_inference_completions_cost": 0.00377244
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "model_name": "or_qwen4_35b_a3b",
+  "date": "2026-12-07T16:07:06.310701",
+  "annotator": "Qwen4 35B A3B",
+  "annotation_date": "2026-12-07T16:06:26.745987",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "from hers and",
+      "corrected_text": "from hers, and",
+      "observed_line_number": 13,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation,\" so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is inserting a comma after \"hers\" in the phrase \"hers and\" \u2192 \"hers, and.\" The prediction applies the same core punctuation change, but includes extra surrounding context: \"from hers and\" \u2192 \"from hers, and.\" This still captures the essential intended correction (adding the comma after \"hers\")."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "on hers matters",
+      "corrected_text": "on hers, matters",
+      "observed_line_number": 15,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: The predicted edit type is \"punctuation,\" which matches the ground truth exactly.\n\n2) Text Content Accuracy: The ground truth inserts a comma after \"hers\" in the phrase \"hers matters\" \u2192 \"hers, matters.\" The prediction does the same core change, inserting a comma after \"hers\" within a slightly larger context: \"on hers matters\" \u2192 \"on hers, matters.\" The essential punctuation correction (adding the comma after \"hers\") is accurately captured, and the extra surrounding word \"on\" does not alter the intended edit."
+    },
+    {
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "for a moment with",
+      "corrected_text": "for a moment, with",
+      "observed_line_number": 23,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation,\" so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is inserting a comma after \"moment\" (\"moment with\" \u2192 \"moment, with\"). The prediction also inserts a comma after \"moment,\" but includes extra surrounding context (\"for a moment with\" \u2192 \"for a moment, with\"). This preserves the same core punctuation change intended by the ground truth.\n\nTherefore, the predicted edit correctly captures the ground truth intention."
+    },
+    {
+      "observed_edit_num": 3,
+      "expected_edit_num": 3,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "so beautiful that",
+      "corrected_text": "so beautiful, that",
+      "observed_line_number": 25,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as \"punctuation,\" so the type matches exactly.\n2) Text Content Accuracy: The ground truth inserts a comma after the word \"beautiful\" (\"beautiful that\" \u2192 \"beautiful, that\"). The prediction applies the same core punctuation change\u2014adding a comma after \"beautiful\"\u2014but includes additional surrounding context (\"so beautiful that\" \u2192 \"so beautiful, that\"). This preserves the essential intended edit, just with extra preceding words. Therefore, the prediction correctly captures the ground truth intention."
+    },
+    {
+      "observed_edit_num": 4,
+      "expected_edit_num": 4,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "capitalization",
+      "original_text": "they are to be married",
+      "corrected_text": "They are to be married",
+      "observed_line_number": 32,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"capitalization\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is capitalizing the word \"they\" to \"They\". The prediction applies the same capitalization change, but includes additional surrounding context (\"they are to be married\" \u2192 \"They are to be married\"). The core intended correction\u2014capitalizing the initial \"they\"\u2014is correctly captured."
+    }
+  ]
+}

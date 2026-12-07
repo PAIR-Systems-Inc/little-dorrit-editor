@@ -1,0 +1,102 @@
+{
+  "image": "002.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "eyes, by",
+      "line_number": 5,
+      "notes": null,
+      "original_text": "eyes by",
+      "page": "002.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "white, but",
+      "line_number": 9,
+      "notes": null,
+      "original_text": "white but",
+      "page": "002.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "Marseilles Harbour",
+      "line_number": 27,
+      "notes": null,
+      "original_text": "marseilles harbour",
+      "page": "002.png",
+      "type": "capitalization"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "terrace-gardens",
+      "line_number": 30,
+      "notes": "Also written in the left margin as a clarification.",
+      "original_text": "terrace gardens",
+      "page": "002.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "Civita Vecchia. So",
+      "line_number": 32,
+      "notes": null,
+      "original_text": "Civita Vecchia so",
+      "page": "002.png",
+      "type": "punctuation"
+    }
+  ],
+  "annotator": "Step 5",
+  "annotation_date": "2026-12-07T16:09:16.525014",
+  "verified": false,
+  "inference": {
+    "model_id": "or_step_5",
+    "model": "stepfun/step-5",
+    "response_id": "gen-1796681347-wTxokftgRhSdiE6uOp0d",
+    "provider": "Together",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 11.028,
+    "usage": {
+      "input_tokens": 8077,
+      "output_tokens": 858,
+      "total_tokens": 8935,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 4096,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 522,
+      "answer_tokens": 336,
+      "provider_cost_usd": 0.0067072,
+      "raw": {
+        "completion_tokens": 858,
+        "prompt_tokens": 8077,
+        "total_tokens": 8935,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 522,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 4096,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.0067072,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0067072,
+          "upstream_inference_prompt_cost": 0.0043906,
+          "upstream_inference_completions_cost": 0.0023166
+        }
+      }
+    }
+  }
+}
