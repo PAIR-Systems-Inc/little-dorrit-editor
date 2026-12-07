@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23",
+  "updated_at": "2026-12-07",
   "next_batch": [
     {
       "model_name": "Muse Wonder Full",
@@ -45,6 +45,17 @@
       "availability_note": "One public two-shot non-streaming check succeeded after retries. Full benchmark requests repeatedly failed with HTTP 429 rpm_limit_exceeded from Ant Digital upstream_provider_shared_pool, including a delayed isolated public recovery after cooldown. No complete evaluation or score was published.",
       "source": "https://openrouter.ai/inclusionai/ling-3.2-flash:free",
       "next_action": "Retry when the upstream shared free pool recovers or a compatible serving route becomes available, retaining the existing benchmark setup."
+    },
+    {
+      "model_name": "Ling 3.2 Air",
+      "vendor": "inclusionAI",
+      "requested_at": "2026-12-07",
+      "status": "provider_output_limit_and_rate_limited",
+      "api_model_id": "inclusionai/ling-3.2-air",
+      "availability_checked_at": "2026-12-07",
+      "availability_note": "Featherless is the only listed OpenRouter provider and caps completion output at 32,768 tokens. Full two-shot, three-repeat run encountered repeated output-length failures and upstream shared-pool HTTP 429 errors. An isolated check without forced JSON mode succeeded, but six-worker recovery again exhausted 32,768 tokens on five pages. Recovery stopped after repeated failures. 24 prediction files and 19 scores retained locally; incomplete model excluded from the leaderboard.",
+      "source": "https://openrouter.ai/inclusionai/ling-3.2-air",
+      "next_action": "Recheck for a serving route with a larger output allowance and stable capacity, then resume or rerun with a documented compatible configuration. Do not publish partial results."
     }
   ]
 }
