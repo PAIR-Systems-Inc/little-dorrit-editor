@@ -1,0 +1,71 @@
+{
+  "image": "007.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "Chapter 1",
+      "corrected_text": "Chapter 1.",
+      "line_number": 0,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "Sun and Shadow",
+      "corrected_text": "Sun and Shadow.",
+      "line_number": 0,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "GPT-6.3 Astra (OR)",
+  "annotation_date": "2026-12-11T14:34:37.902092",
+  "verified": false,
+  "inference": {
+    "model_id": "or_openai_gpt_6_3_astra",
+    "model": "openai/gpt-6.3-astra",
+    "response_id": "gen-1797021270-fK18kuebflbv6s0of20b",
+    "provider": "OpenAI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 9.526,
+    "usage": {
+      "input_tokens": 22410,
+      "output_tokens": 231,
+      "total_tokens": 22641,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 22407,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 112,
+      "answer_tokens": 119,
+      "provider_cost_usd": 0.0182268,
+      "raw": {
+        "completion_tokens": 231,
+        "prompt_tokens": 22410,
+        "total_tokens": 22641,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 112,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 22407,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.0182268,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0182268,
+          "upstream_inference_prompt_cost": 0.0089868,
+          "upstream_inference_completions_cost": 0.00924
+        }
+      }
+    }
+  }
+}

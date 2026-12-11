@@ -1,0 +1,36 @@
+{
+  "model_name": "or_openai_gpt_6_3_astra",
+  "date": "2026-12-11T14:35:45.851490",
+  "annotator": "GPT-6.3 Astra (OR)",
+  "annotation_date": "2026-12-11T14:34:35.005993",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "capitalization",
+      "original_text": "if",
+      "corrected_text": "If",
+      "observed_line_number": 36,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction specify the edit type as \"capitalization\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth changes \"if he\" to \"If he\", meaning the essential correction is capitalizing the word \"if\" to \"If\" at the start of the phrase. The predicted edit changes \"if\" to \"If\", which captures the same core change (capitalizing \"if\"). Although the prediction omits the following word \"he\" as context, it still accurately reflects the intended capitalization correction."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "replacement",
+      "original_text": "said",
+      "corrected_text": "asked",
+      "observed_line_number": 39,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction specify a \"replacement\" edit type, so the type matches.\n\n2) Text Content Accuracy: The ground truth changes the phrase \"said Clennam\" to \"asked Clennam\", whose core substantive change is replacing the word \"said\" with \"asked\" while leaving \"Clennam\" unchanged. The predicted edit replaces \"said\" with \"asked\"; although it omits the surrounding context \"Clennam\" in the original/corrected text fields, it still captures the essential intended correction (said \u2192 asked). Therefore, the prediction matches the ground truth\u2019s intention."
+    }
+  ]
+}

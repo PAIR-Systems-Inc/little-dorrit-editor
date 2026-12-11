@@ -1,0 +1,92 @@
+{
+  "image": "009.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "heart so",
+      "corrected_text": "heart, so",
+      "line_number": 10,
+      "page": "369"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "generous, Mr.",
+      "corrected_text": "generous Mr.",
+      "line_number": 22,
+      "page": "369"
+    },
+    {
+      "type": "insertion",
+      "original_text": "as she did",
+      "corrected_text": "as indeed she did",
+      "line_number": 27,
+      "page": "369"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "length said",
+      "corrected_text": "length, said",
+      "line_number": 31,
+      "page": "369"
+    },
+    {
+      "type": "replacement",
+      "original_text": "I hope so",
+      "corrected_text": "I hoped so",
+      "line_number": 34,
+      "page": "369"
+    }
+  ],
+  "annotator": "GPT-6.3 Astra (OR)",
+  "annotation_date": "2026-12-11T14:34:39.469529",
+  "verified": false,
+  "inference": {
+    "model_id": "or_openai_gpt_6_3_astra",
+    "model": "openai/gpt-6.3-astra",
+    "response_id": "gen-1797021268-292kscMo7aowmv2qGDjO",
+    "provider": "OpenAI",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 12.493,
+    "usage": {
+      "input_tokens": 23550,
+      "output_tokens": 606,
+      "total_tokens": 24156,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 23547,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 345,
+      "answer_tokens": 261,
+      "provider_cost_usd": 0.0336828,
+      "raw": {
+        "completion_tokens": 606,
+        "prompt_tokens": 23550,
+        "total_tokens": 24156,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 345,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 23547,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.0336828,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0336828,
+          "upstream_inference_prompt_cost": 0.0094428,
+          "upstream_inference_completions_cost": 0.02424
+        }
+      }
+    }
+  }
+}

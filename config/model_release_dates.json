@@ -902,5 +902,13 @@
     "release_notes": "Native reasoning enabled; provider does not expose an effort selector. Two-shot benchmark with three repeats and a 32,768-token output cap. Initial valid predictions retained; unresolved pages retried with JSON response mode disabled because Featherless does not advertise that parameter. Benchmark prompt, images, native reasoning and 32,768-token cap unchanged; recovery limited to six workers.",
     "display_suffix": "*",
     "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. Native reasoning enabled; provider does not expose an effort selector."
+  },
+  "or_openai_gpt_6_3_astra": {
+    "vendor": "OpenAI",
+    "release_date": "2026-12-11",
+    "release_source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "release_notes": "High reasoning effort. Two-shot benchmark with three repeats, GPT-5.2 judging, and a 65,536-token output cap; same settings as GPT-6.2 Astra.",
+    "display_suffix": "*",
+    "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. High reasoning effort."
   }
 }
