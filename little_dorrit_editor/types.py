@@ -2,7 +2,7 @@
 
 from enum import Enum
 from typing import Any, List, Literal, Optional
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, model_validator
 
 
 class EditType(str, Enum):
@@ -94,3 +94,22 @@ class EditAnnotation(BaseModel):
     inference: Optional[dict[str, Any]] = Field(
         None, description="Provider-reported token usage, cost, and request metadata"
     )
+
+
+class ReferenceEdit(EditOperation):
+    """Only trusted references can define additional valid categories."""
+
+    acceptable_types: list[EditType] | None = None
+
+    @model_validator(mode="after")
+    def check_categories(self) -> "ReferenceEdit":
+        if self.acceptable_types is not None:
+            if self.type not in self.acceptable_types:
+                raise ValueError("acceptable_types must include the canonical type")
+            if len(set(self.acceptable_types)) != len(self.acceptable_types):
+                raise ValueError("acceptable_types must contain distinct types")
+        return self
+
+
+class ReferenceAnnotation(EditAnnotation):
+    edits: list[ReferenceEdit]

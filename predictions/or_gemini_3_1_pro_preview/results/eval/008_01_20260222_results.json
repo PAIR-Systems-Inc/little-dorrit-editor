@@ -7,6 +7,20 @@
     {
       "observed_edit_num": 0,
       "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "insertion",
+      "original_text": "Saone",
+      "corrected_text": "Sa\u00f4ne",
+      "observed_line_number": 1,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "Exact before and after text"
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
       "tp": 0.9,
       "fp": 0.04999999999999999,
       "fn": 0.04999999999999999,
@@ -19,8 +33,8 @@
       "judgement": "The predicted edit correctly captures the intention of the ground truth edit. Both the edit type and the text content are accurately matched. \n\n1. Edit Type Accuracy: The predicted edit type is 'punctuation,' which matches exactly with the ground truth edit type 'punctuation.' Therefore, the edit type is correct.\n\n2. Text Content Accuracy: The original and corrected text in the prediction ('man slowly' \u2192 'man, slowly') match the ground truth ('man slowly' \u2192 'man, slowly'). The prediction properly identifies the core change, which is the insertion of a comma between 'man' and 'slowly.' The additional context is not present, but this does not affect the accuracy of the essential change being captured.\n\nSince both criteria are met, the predicted edit is correct."
     },
     {
-      "observed_edit_num": 1,
-      "expected_edit_num": 1,
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
       "tp": 0.9,
       "fp": 0.04999999999999999,
       "fn": 0.04999999999999999,
@@ -33,8 +47,8 @@
       "judgement": "The predicted edit correctly captures the intention of the ground truth edit based on the two evaluation criteria. \n\n1. Edit Type Accuracy: \n   - Both the ground truth and the predicted edit have the type 'punctuation', indicating that the purpose of the edit is to modify punctuation. Thus, the edit type matches exactly, satisfying the first criterion.\n\n2. Text Content Accuracy: \n   - The core change identified in both the ground truth and the predicted edit is the insertion of a comma in 'Chalons was' to become 'Chalons, was'. The essential edit of adding a comma after 'Chalons' is correctly captured in the predicted edit. The consideration of line numbers is explicitly to be ignored in this evaluation, and the sentence context beyond 'Chalons' is correctly modified in both edits. \n\nAs both the edit type and the text content match the ground truth, the predicted edit is correct."
     },
     {
-      "observed_edit_num": 2,
-      "expected_edit_num": 2,
+      "observed_edit_num": 3,
+      "expected_edit_num": 3,
       "tp": 0.6,
       "fp": 0.2,
       "fn": 0.2,
@@ -47,7 +61,7 @@
       "judgement": "The predicted edit matches the ground truth edit in terms of both the edit type and text content. The edit type is a 'replacement', which is the same in both the ground truth and the prediction. The text content changes 'sodden' to 'soddened', which also accurately captures the core change that the ground truth identifies. The line numbers are explicitly stated to be ignored for this evaluation, so they do not affect the correctness. Therefore, the prediction is correct as it fulfills the criteria for edit type and text content accuracy."
     },
     {
-      "observed_edit_num": 3,
+      "observed_edit_num": 4,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -61,7 +75,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 4,
+      "observed_edit_num": 5,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -75,7 +89,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 5,
+      "observed_edit_num": 6,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -84,20 +98,6 @@
       "original_text": "stream like",
       "corrected_text": "stream, like",
       "observed_line_number": 2,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False positive: no matching ground truth edit found"
-    },
-    {
-      "observed_edit_num": 6,
-      "expected_edit_num": null,
-      "tp": 0.0,
-      "fp": 1.0,
-      "fn": 0.0,
-      "type": "insertion",
-      "original_text": "Saone",
-      "corrected_text": "Sa\u00f4ne",
-      "observed_line_number": 1,
       "line_diff": null,
       "line_number_penalty": 0.0,
       "judgement": "False positive: no matching ground truth edit found"
@@ -118,7 +118,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 3,
+      "expected_edit_num": 4,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -132,27 +132,13 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 4,
+      "expected_edit_num": 5,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
       "type": "punctuation",
       "original_text": "dull autumn",
       "corrected_text": "dull, autumn",
-      "observed_line_number": null,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False negative: ground truth edit not found in prediction"
-    },
-    {
-      "observed_edit_num": null,
-      "expected_edit_num": 5,
-      "tp": 0.0,
-      "fp": 0.0,
-      "fn": 1.0,
-      "type": "replacement",
-      "original_text": "Saone",
-      "corrected_text": "Sa\u00f4ne",
       "observed_line_number": null,
       "line_diff": null,
       "line_number_penalty": 0.0,

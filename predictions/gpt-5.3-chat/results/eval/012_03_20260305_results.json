@@ -21,6 +21,20 @@
     {
       "observed_edit_num": 1,
       "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "replacement",
+      "original_text": "city",
+      "corrected_text": "City",
+      "observed_line_number": 1,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "Exact before and after text"
+    },
+    {
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
       "tp": 0.6,
       "fp": 0.2,
       "fn": 0.2,
@@ -33,8 +47,8 @@
       "judgement": "Edit Type Accuracy: Both ground truth and prediction label the change as \"punctuation,\" so the type matches exactly.\n\nText Content Accuracy: The ground truth change is adding a comma after the word \"existence\" (\"existence\" \u2192 \"existence,\"). The prediction applies the same core change within a longer span of text (\"existence at the hour\" \u2192 \"existence, at the hour\"), which correctly captures the essential intent: inserting a comma immediately after \"existence.\" Additional surrounding context is acceptable and does not alter the core edit."
     },
     {
-      "observed_edit_num": 2,
-      "expected_edit_num": 2,
+      "observed_edit_num": 3,
+      "expected_edit_num": 3,
       "tp": 0.9,
       "fp": 0.04999999999999999,
       "fn": 0.04999999999999999,
@@ -47,8 +61,8 @@
       "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as \"punctuation,\" so the edit type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is adding a comma after the word \"view\" (\"view\" \u2192 \"view,\"). The predicted edit expands the context to include the following word (\"view by\" \u2192 \"view, by\"), but the core change is the same: inserting a comma immediately after \"view.\" This accurately captures the intended correction."
     },
     {
-      "observed_edit_num": 3,
-      "expected_edit_num": 3,
+      "observed_edit_num": 4,
+      "expected_edit_num": 4,
       "tp": 0.6,
       "fp": 0.2,
       "fn": 0.2,
@@ -61,7 +75,7 @@
       "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is to replace the punctuation immediately following \u201cexistence\u201d from a comma to a semicolon (\u201cexistence,\u201d \u2192 \u201cexistence;\u201d). The predicted edit results in \u201cexistence;\u201d appearing before the following word (\u201cexistence; is\u201d), which captures the core intended punctuation outcome: a semicolon after \u201cexistence\u201d instead of the prior punctuation. Although the predicted original span (\u201cexistence is\u201d) omits the comma shown in the ground truth original (\u201cexistence,\u201d), the essential correction\u2014placing a semicolon after \u201cexistence\u201d\u2014is correctly represented."
     },
     {
-      "observed_edit_num": 4,
+      "observed_edit_num": 5,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -75,7 +89,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 5,
+      "observed_edit_num": 6,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -84,20 +98,6 @@
       "original_text": "her liege lord",
       "corrected_text": "her liege-lord",
       "observed_line_number": 20,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False positive: no matching ground truth edit found"
-    },
-    {
-      "observed_edit_num": 6,
-      "expected_edit_num": null,
-      "tp": 0.0,
-      "fp": 1.0,
-      "fn": 0.0,
-      "type": "replacement",
-      "original_text": "city",
-      "corrected_text": "City",
-      "observed_line_number": 1,
       "line_diff": null,
       "line_number_penalty": 0.0,
       "judgement": "False positive: no matching ground truth edit found"
@@ -160,7 +160,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 4,
+      "expected_edit_num": 5,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -174,7 +174,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 5,
+      "expected_edit_num": 6,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -188,27 +188,13 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 6,
+      "expected_edit_num": 7,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
       "type": "replacement",
       "original_text": "liege-lord",
       "corrected_text": "liege lord",
-      "observed_line_number": null,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False negative: ground truth edit not found in prediction"
-    },
-    {
-      "observed_edit_num": null,
-      "expected_edit_num": 7,
-      "tp": 0.0,
-      "fp": 0.0,
-      "fn": 1.0,
-      "type": "capitalization",
-      "original_text": "city",
-      "corrected_text": "City",
       "observed_line_number": null,
       "line_diff": null,
       "line_number_penalty": 0.0,

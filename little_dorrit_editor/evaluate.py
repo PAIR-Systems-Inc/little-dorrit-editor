@@ -2,6 +2,7 @@
 
 import json
 import time
+from collections.abc import Callable
 from datetime import datetime
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple, Union
@@ -11,7 +12,13 @@ from rich.console import Console
 from rich.table import Table
 
 from little_dorrit_editor.config import get_model, ModelConfig
-from little_dorrit_editor.types import EditAnnotation, EditMatch, EditType, EvaluationResult
+from little_dorrit_editor.types import (
+    EditAnnotation,
+    EditMatch,
+    EditType,
+    EvaluationResult,
+    ReferenceAnnotation,
+)
 from little_dorrit_editor.utils import extract_json_from_llm_response
 
 
@@ -42,6 +49,14 @@ def _should_retry_api_error(exc: Exception) -> bool:
         return exc.status_code in {408, 409, 429} or exc.status_code >= 500
 
     return False
+
+
+def accepts_type(reference: dict[str, Any], predicted_type: str) -> bool:
+    """Unannotated references retain exact type matching."""
+    allowed = reference.get("acceptable_types")
+    if allowed is None:
+        return predicted_type == reference["type"]
+    return predicted_type in allowed
 
 
 class LLMJudge:
@@ -102,6 +117,11 @@ class LLMJudge:
         Returns:
             A formatted prompt string
         """
+        # The category gate has already passed. Give the judge a common label
+        # for context (especially for italicization), preserving the submission.
+        ground_truth_edit = dict(ground_truth_edit)
+        ground_truth_edit.pop("acceptable_types", None)
+        predicted_edit = {**predicted_edit, "type": ground_truth_edit["type"]}
         return f"""You are a judge evaluating the accuracy of a multimodal language model in interpreting handwritten editorial corrections in printed text.
 
 GROUND TRUTH EDIT:
@@ -114,19 +134,11 @@ PREDICTED EDIT:
 {json.dumps(predicted_edit, indent=2)}
 ```
 
-Evaluate if the predicted edit correctly captures the intention of the ground truth edit. IGNORE LINE NUMBERS COMPLETELY for this evaluation. Focus only on:
-
-1. Edit Type Accuracy:
-   - The edit type must match exactly (e.g., "punctuation", "capitalization", "insertion", etc.)
-   - If types differ, the prediction is incorrect
-
-2. Text Content Accuracy:
-   - The prediction should capture the CORE change that the ground truth identifies
-   - The prediction may include additional context (more words before/after the change)
-   - Focus on whether the essential edit (the actual change) is correctly captured
-   - For example, if ground truth shows "text" → "text," and prediction shows "some text" → "some text,", this is correct
-
-An edit is considered correct ONLY if both the edit type and the text content accurately match the ground truth's intention.
+The edit category has been verified separately. Ignore line numbers and judge only whether the prediction captures the complete intended correction.
+   - Compare the actual change from original to corrected text.
+   - Allow shorter or longer unchanged context around the same change.
+   - For example, if ground truth shows "text" → "text," and prediction shows "some text" → "some text,", this is correct.
+   - A valid category alone cannot compensate for an incorrect or incomplete correction.
 
 Respond with a JSON object containing:
 {{
@@ -146,6 +158,9 @@ Respond with a JSON object containing:
         Returns:
             A dict with evaluation results
         """
+        # Direct callers also get the same category gate as score_matches.
+        if not accepts_type(ground_truth_edit, predicted_edit["type"]):
+            return {"is_correct": False, "reasoning": "Category not accepted for this edit"}
         prompt = self._create_prompt(ground_truth_edit, predicted_edit)
 
         self.console.print("[dim]Evaluating edit...[/dim]", end="")
@@ -370,20 +385,6 @@ def evaluate(
     Returns:
         Evaluation results
     """
-    # Helper function to calculate line number penalty
-    def get_penalty(gt_line, pred_line):
-        """Calculate line number penalty based on distance between lines.
-
-        Args:
-            gt_line: Ground truth line number
-            pred_line: Predicted line number
-
-        Returns:
-            Float penalty value between 0.0 and 1.0
-        """
-        line_diff = abs(gt_line - pred_line)
-        # Penalty formula: 0.1 * distance^2, capped at 1.0
-        return min(1.0, 0.1 * (line_diff ** 2))
     console = Console()
 
     # Load annotations
@@ -396,9 +397,24 @@ def evaluate(
                 if "page" in edit and edit["page"] != ground_truth_data.get("image"):
                     console.print(f"[yellow]Warning: Fixing inconsistent page field in ground truth edit: {edit['page']} -> {ground_truth_data.get('image')}[/yellow]")
                     edit["page"] = ground_truth_data.get("image")
-        ground_truth = EditAnnotation.model_validate(ground_truth_data)
+        ground_truth = ReferenceAnnotation.model_validate(ground_truth_data)
 
     console.print(f"Loading predictions from [bold]{prediction_path}[/bold]")
+    prediction = load_prediction(prediction_path, ground_truth)
+    judge = LLMJudge(model_id=llm_model)
+    details = score_matches(ground_truth, prediction, judge.evaluate_edit)
+    return EvaluationResult(
+        model_name=model_name,
+        date=datetime.now().isoformat(),
+        annotator=prediction.annotator or model_name,
+        annotation_date=prediction.annotation_date,
+        details=details,
+    )
+
+
+def load_prediction(prediction_path: Path, ground_truth: EditAnnotation) -> EditAnnotation:
+    """Read a prediction using the same repairs for live grading and replay."""
+    console = Console()
     with open(prediction_path, "r") as f:
         prediction_data = json.load(f)
         # Ensure consistency between "image" and "page" in edits
@@ -470,127 +486,46 @@ def evaluate(
                 error=f"Validation error: {str(e)}"
             )
 
-    # Match edits
-    console.print("Matching predicted edits to ground truth...")
-    true_positives, false_positives, false_negatives = match_edits(
-        ground_truth, prediction
-    )
+    return prediction
 
-    # Initialize LLM judge
-    judge = LLMJudge(model_id=llm_model)
 
-    # Evaluate matching edits
-    console.print(f"Found {len(true_positives)} potential matches to evaluate")
-
-    # Prepare the list of EditMatch objects for the result
-    edit_matches: List[EditMatch] = []
-
-    # We need to track ground truth edits that have alternate matches
-    gt_edits_in_true_positives = {}
-
-    # Store judgments to avoid duplicate LLM calls
-    judgments = {}
-
-    # First, count how many times each ground truth edit appears in true_positives
-    for gt_edit, _ in true_positives:
-        gt_edit_id = id(gt_edit)
-        gt_edits_in_true_positives[gt_edit_id] = gt_edits_in_true_positives.get(gt_edit_id, 0) + 1
-
-    # Keep a copy of the original true positives list
-    remaining_true_positives = list(true_positives)
-
-    # Keep track of indices for the edit_matches
-    valid_match_index = 0
-
-    # First pass: Process true positives, removing invalid matches
-    i = 0
-    while i < len(remaining_true_positives):
-        gt_edit, pred_edit = remaining_true_positives[i]
-
-        # Get line numbers for penalty calculation
-        gt_line = gt_edit.get("line_number", 0)
-        pred_line = pred_edit.get("line_number", 1000)  # Use a large default to ensure penalty if missing
-
-        # Create a key to uniquely identify this gt_edit/pred_edit pair
-        pair_key = (id(gt_edit), id(pred_edit))
-
-        # Get the basic correctness judgment (ignoring line numbers)
-        # Only make the LLM call once and store the result
-        if pair_key not in judgments:
-            judgments[pair_key] = judge.evaluate_edit(gt_edit, pred_edit)
-
-        judgment = judgments[pair_key]
-
-        # Calculate line number penalty
-        line_penalty = get_penalty(gt_line, pred_line)
-
-        # Store line diff and penalty in the judgment for reuse
-        line_diff = abs(gt_line - pred_line)
-        judgment["line_diff"] = line_diff
-        judgment["line_penalty"] = line_penalty
-
-        # Combined condition: content must match AND line penalty must not be complete (1.0)
-        is_correct = judgment.get("is_correct", False) and not line_penalty >= 1.0
-
-        if not is_correct:
-            # Move pred_edit to false_positives list
+def score_matches(
+    ground_truth: EditAnnotation,
+    prediction: EditAnnotation,
+    judge_content: Callable[[dict[str, Any], dict[str, Any]], dict[str, Any]],
+) -> list[EditMatch]:
+    """Apply the reference category gate, content judgment and line penalty."""
+    pairs, false_positives, false_negatives = match_edits(ground_truth, prediction)
+    edit_matches: list[EditMatch] = []
+    for gt_edit, pred_edit in pairs:
+        line_diff = abs(gt_edit["line_number"] - pred_edit["line_number"])
+        line_penalty = min(1.0, 0.1 * line_diff**2)
+        judgment = {}
+        if accepts_type(gt_edit, pred_edit["type"]):
+            judgment = judge_content(gt_edit, pred_edit)
+        if not judgment.get("is_correct") or line_penalty >= 1.0:
+            # match_edits pairs each reference and prediction at most once.
             false_positives.append(pred_edit)
-
-            # Decrement the count for this ground truth edit
-            gt_edit_id = id(gt_edit)
-            gt_edits_in_true_positives[gt_edit_id] -= 1
-
-            # If this ground truth edit has no other matches, add it to false_negatives
-            if gt_edits_in_true_positives[gt_edit_id] == 0:
-                false_negatives.append(gt_edit)
-
-            # Remove this pair from the remaining_true_positives and continue to next item
-            remaining_true_positives.pop(i)
+            false_negatives.append(gt_edit)
             continue
 
-        # Move to next item
-        i += 1
+        score = 1.0 - line_penalty
+        edit_matches.append(EditMatch(
+            observed_edit_num=len(edit_matches),
+            expected_edit_num=len(edit_matches),
+            tp=score,
+            fp=(1.0 - score) / 2,
+            fn=(1.0 - score) / 2,
+            type=_safe_edit_type(pred_edit["type"]),
+            original_text=pred_edit["original_text"],
+            corrected_text=pred_edit["corrected_text"],
+            observed_line_number=pred_edit["line_number"],
+            line_diff=line_diff,
+            line_number_penalty=line_penalty,
+            judgement=judgment.get("reasoning", ""),
+        ))
 
-    # Second pass: Process the valid matches
-    for i, (gt_edit, pred_edit) in enumerate(remaining_true_positives):
-        # Get line number for display
-        pred_line = pred_edit.get("line_number", 0)
-
-        # Retrieve the judgment and pre-calculated penalty info
-        pair_key = (id(gt_edit), id(pred_edit))
-        judgment = judgments[pair_key]
-        reasoning = judgment.get("reasoning", "")
-
-        # Get the line diff and penalty we stored in the first pass
-        line_diff = judgment.get("line_diff", 0)
-        line_penalty = judgment.get("line_penalty", 0.0)
-
-        # Calculate score after penalty
-        score = max(0.0, 1.0 - line_penalty)
-
-        # Create an EditMatch for this matched pair with appropriate tp/fp/fn values
-        # For matched pairs, tp = score, fp = (1 - score)/2, fn = (1 - score)/2 to maintain tp+fp+fn=1
-        edit_match = EditMatch(
-            observed_edit_num=valid_match_index,                # Index in valid predictions
-            expected_edit_num=valid_match_index,                # Index in matched ground truth
-            tp=score,                                           # True positive score
-            fp=(1.0 - score) / 2,                               # False positive portion
-            fn=(1.0 - score) / 2,                               # False negative portion
-            type=_safe_edit_type(pred_edit.get("type", "unknown")),    # Edit type from prediction
-            original_text=pred_edit.get("original_text", ""),   # Text from prediction
-            corrected_text=pred_edit.get("corrected_text", ""), # Text from prediction
-            observed_line_number=pred_line,                     # Line number from prediction
-            line_diff=line_diff,                                # Difference in line numbers
-            line_number_penalty=line_penalty,                   # Penalty applied
-            judgement=reasoning                                 # Reasoning from judge
-        )
-        edit_matches.append(edit_match)
-        valid_match_index += 1
-
-    # We've now updated true_positives, false_positives, and false_negatives
-    # Replace the original true_positives list
-    true_positives = remaining_true_positives
-
+    valid_match_index = len(edit_matches)
     # Process false positives (predicted edits that don't match any ground truth)
     for i, fp_edit in enumerate(false_positives):
         # These are pure false positives (fp=1, tp=fn=0)
@@ -629,16 +564,7 @@ def evaluate(
         )
         edit_matches.append(edit_match)
 
-    # Create evaluation result in the new format
-    result = EvaluationResult(
-        model_name=model_name,
-        date=datetime.now().isoformat(),
-        annotator=prediction.annotator or model_name,  # Use the annotator from prediction if available
-        annotation_date=prediction.annotation_date,    # Use the annotation date from prediction
-        details=edit_matches
-    )
-
-    return result
+    return edit_matches
 
 
 def display_results(result: EvaluationResult) -> None:

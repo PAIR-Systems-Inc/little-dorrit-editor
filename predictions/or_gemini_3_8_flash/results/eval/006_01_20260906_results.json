@@ -52,6 +52,20 @@
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
+      "type": "deletion",
+      "original_text": "tion,",
+      "corrected_text": "tion",
+      "observed_line_number": 15,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "Same complete correction with shorter or longer context"
+    },
+    {
+      "observed_edit_num": 4,
+      "expected_edit_num": 4,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
       "type": "punctuation",
       "original_text": "earnestly telling",
       "corrected_text": "earnestly, telling",
@@ -61,8 +75,8 @@
       "judgement": "Edit Type Accuracy: Both ground truth and predicted edits are labeled as \"punctuation\", so the type matches exactly.\n\nText Content Accuracy: Both specify the same original phrase \"earnestly telling\" and the same correction \"earnestly, telling\", inserting a comma after \"earnestly\". The core punctuation change is captured exactly.\n\nTherefore, the predicted edit matches the ground truth in both type and content."
     },
     {
-      "observed_edit_num": 4,
-      "expected_edit_num": 4,
+      "observed_edit_num": 5,
+      "expected_edit_num": 5,
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
@@ -75,8 +89,8 @@
       "judgement": "Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation,\" so the type matches exactly. Text Content Accuracy: Both specify the same core change, inserting a comma after \"said\" (\"said when\" \u2192 \"said, when\"). There is no discrepancy in the original or corrected text. Therefore, the predicted edit correctly captures the ground truth intention."
     },
     {
-      "observed_edit_num": 5,
-      "expected_edit_num": 5,
+      "observed_edit_num": 6,
+      "expected_edit_num": 6,
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
@@ -87,20 +101,6 @@
       "line_diff": 0,
       "line_number_penalty": 0.0,
       "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as \"punctuation\", so the type matches exactly.\n2) Text Content Accuracy: Both specify the same original text (\"Clennam in\") and the same corrected text (\"Clennam, in\"), capturing the identical core change\u2014adding a comma after \"Clennam\". Therefore, the predicted edit matches the ground truth intention."
-    },
-    {
-      "observed_edit_num": 6,
-      "expected_edit_num": null,
-      "tp": 0.0,
-      "fp": 1.0,
-      "fn": 0.0,
-      "type": "deletion",
-      "original_text": "tion,",
-      "corrected_text": "tion",
-      "observed_line_number": 15,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False positive: no matching ground truth edit found"
     },
     {
       "observed_edit_num": 7,
@@ -115,20 +115,6 @@
       "line_diff": null,
       "line_number_penalty": 0.0,
       "judgement": "False positive: no matching ground truth edit found"
-    },
-    {
-      "observed_edit_num": null,
-      "expected_edit_num": 6,
-      "tp": 0.0,
-      "fp": 0.0,
-      "fn": 1.0,
-      "type": "punctuation",
-      "original_text": "association, did",
-      "corrected_text": "association did",
-      "observed_line_number": null,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False negative: ground truth edit not found in prediction"
     },
     {
       "observed_edit_num": null,

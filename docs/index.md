@@ -8,6 +8,8 @@ Given a scanned page, each model identifies the edits and returns the original t
 
 Each correction includes an edit type (insertion, deletion, replacement, punctuation, capitalization, or italicize), original text, corrected text, line number, and the supplied page identifier. Line 0 is for titles or headings; body text begins at line 1. Predicted edits are compared with ground truth using an LLM judge. Scores aggregate TP, FP, and FN across pages and runs.
 
+Some corrections accept more than one edit category. We rescored saved predictions using the same accepted categories for every model. The original evaluation dates and line penalties are unchanged.
+
 The interactive site offers Performance, Token price, Value & frontier, Rankings, and Detailed results. Performance defaults to all models. The value view compares F1 with an illustrative token workload, using logarithmic cost spacing and linear F1. It is not a measured cost-per-page chart. Confidence intervals help interpret close F1 scores; a point-estimate Pareto frontier does not incorporate that uncertainty.
 
 ## Data and documentation

@@ -120,6 +120,13 @@ def markdown_cell(value):
     return str(value).replace("\\", "\\\\").replace("|", "\\|").replace("\n", " ").replace("<", "&lt;").replace(">", "&gt;")
 
 
+CATEGORY_NOTE = (
+    "Some corrections accept more than one edit category. We rescored saved "
+    "predictions using the same accepted categories for every model. The original "
+    "evaluation dates and line penalties are unchanged."
+)
+
+
 def build(site):
     rows = scores(json.loads((site / "results.json").read_text()))
     if not rows:
@@ -136,6 +143,7 @@ def build(site):
     <h2 id="static-results-title">Benchmark rankings</h2>
     <p>{len(rows)} models. Latest benchmark run: <time datetime="{latest}">{latest}</time>. This snapshot is available without JavaScript.</p>
     {table}
+    <p>{CATEGORY_NOTE}</p>
     {notes}
     {downloads}
     </section>'''
@@ -146,6 +154,7 @@ def build(site):
 
     ranking_md = f"# Little Dorrit benchmark rankings\n\n{len(rows)} models. Latest benchmark run: {latest}.\n\n"
     ranking_md += "Scores pool edit-level TP, FP, and FN across evaluated pages and runs. Precision = TP / (TP + FP); recall = TP / (TP + FN); F1 is their harmonic mean. Higher is better. Zero-denominator scores are zero. F1 confidence intervals are calculated in the interactive site; small differences may not be meaningful.\n\n"
+    ranking_md += CATEGORY_NOTE + "\n\n"
     ranking_md += f"Pricing snapshot: {pricing['fetched_at'][:10]} (UTC). Prices are USD per million tokens for the exact benchmark route. Standard uncached text rates; OpenRouter starting rates may vary by provider. Unknown means unverified, not free. These are not measured costs per page. Images, caching, context tiers, reasoning, and fees can change actual bills. Historical usage is unknown when not recorded.\n\n"
     ranking_md += "| Rank | Model / route / shots | F1 | Precision | Recall | Input / 1M | Output / 1M | Evaluated | Released |\n|---:|:---|---:|---:|---:|---:|---:|:---|:---|\n"
     for rank, row in enumerate(rows, 1):
@@ -164,6 +173,8 @@ Given a scanned page, each model identifies the edits and returns the original t
 ## Task and evaluation
 
 Each correction includes an edit type (insertion, deletion, replacement, punctuation, capitalization, or italicize), original text, corrected text, line number, and the supplied page identifier. Line 0 is for titles or headings; body text begins at line 1. Predicted edits are compared with ground truth using an LLM judge. Scores aggregate TP, FP, and FN across pages and runs.
+
+{CATEGORY_NOTE}
 
 The interactive site offers Performance, Token price, Value & frontier, Rankings, and Detailed results. Performance defaults to all models. The value view compares F1 with an illustrative token workload, using logarithmic cost spacing and linear F1. It is not a measured cost-per-page chart. Confidence intervals help interpret close F1 scores; a point-estimate Pareto frontier does not incorporate that uncertainty.
 

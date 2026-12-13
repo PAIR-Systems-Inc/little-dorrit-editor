@@ -38,6 +38,20 @@
       "tp": 0.9,
       "fp": 0.04999999999999999,
       "fn": 0.04999999999999999,
+      "type": "punctuation",
+      "original_text": "within doors",
+      "corrected_text": "within-doors",
+      "observed_line_number": 29,
+      "line_diff": 1,
+      "line_number_penalty": 0.1,
+      "judgement": "Exact before and after text"
+    },
+    {
+      "observed_edit_num": 3,
+      "expected_edit_num": 3,
+      "tp": 0.9,
+      "fp": 0.04999999999999999,
+      "fn": 0.04999999999999999,
       "type": "replacement",
       "original_text": "that",
       "corrected_text": "than",
@@ -47,7 +61,7 @@
       "judgement": "The predicted edit matches the ground truth edit in both key areas of evaluation. \n\n1. Edit Type Accuracy: The type of edit is 'replacement' for both the ground truth and the prediction. This indicates that the prediction correctly identifies that a replacement needs to occur, thus meeting this criterion. \n\n2. Text Content Accuracy: The core change identified by the ground truth is a replacement of 'that' with 'than'. The predicted edit accurately captures this same essential change, replacing 'that' with 'than' as well. Despite any additional context, such as line numbers or additional text which are to be ignored in this evaluation, the exact replacement matches the ground truth's intention. \n\nTherefore, based on the above analysis, both criteria for a correct prediction are satisfied, and the predicted edit correctly captures the intention of the ground truth edit."
     },
     {
-      "observed_edit_num": 3,
+      "observed_edit_num": 4,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -61,7 +75,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 4,
+      "observed_edit_num": 5,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -75,22 +89,8 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 5,
-      "expected_edit_num": null,
-      "tp": 0.0,
-      "fp": 1.0,
-      "fn": 0.0,
-      "type": "punctuation",
-      "original_text": "within doors",
-      "corrected_text": "within-doors",
-      "observed_line_number": 29,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False positive: no matching ground truth edit found"
-    },
-    {
       "observed_edit_num": null,
-      "expected_edit_num": 3,
+      "expected_edit_num": 4,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -104,27 +104,13 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 4,
+      "expected_edit_num": 5,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
       "type": "punctuation",
       "original_text": "fancy, whatever",
       "corrected_text": "fancy whatever",
-      "observed_line_number": null,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False negative: ground truth edit not found in prediction"
-    },
-    {
-      "observed_edit_num": null,
-      "expected_edit_num": 5,
-      "tp": 0.0,
-      "fp": 0.0,
-      "fn": 1.0,
-      "type": "replacement",
-      "original_text": "within doors",
-      "corrected_text": "within-doors",
       "observed_line_number": null,
       "line_diff": null,
       "line_number_penalty": 0.0,

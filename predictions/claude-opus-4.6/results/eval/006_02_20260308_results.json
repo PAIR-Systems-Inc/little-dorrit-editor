@@ -10,6 +10,20 @@
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
+      "type": "replacement",
+      "original_text": "high road",
+      "corrected_text": "high-road",
+      "observed_line_number": 1,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "Exact before and after text"
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
       "type": "punctuation",
       "original_text": "materials costing",
       "corrected_text": "materials, costing",
@@ -19,8 +33,8 @@
       "judgement": "1. Edit Type Accuracy: Both ground truth and predicted edit have the type set to \"punctuation\", so the edit type matches exactly.\n\n2. Text Content Accuracy: Both specify the same change from \"materials costing\" to \"materials, costing\", inserting a comma after \"materials\". The core punctuation correction is identical in original and corrected text.\n\nTherefore, the predicted edit correctly captures the ground truth intention."
     },
     {
-      "observed_edit_num": 1,
-      "expected_edit_num": 1,
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
       "tp": 0.9,
       "fp": 0.04999999999999999,
       "fn": 0.04999999999999999,
@@ -33,8 +47,8 @@
       "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation\", so the type matches exactly.\n2) Text Content Accuracy: Both specify the same core change: inserting a comma to change \"about and\" to \"about, and\". The original and corrected text strings align with the ground truth\u2019s intended punctuation correction.\nTherefore, the predicted edit correctly captures the ground truth intention (ignoring line numbers as instructed)."
     },
     {
-      "observed_edit_num": 2,
-      "expected_edit_num": 2,
+      "observed_edit_num": 3,
+      "expected_edit_num": 3,
       "tp": 0.9,
       "fp": 0.04999999999999999,
       "fn": 0.04999999999999999,
@@ -47,8 +61,8 @@
       "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as a \"punctuation\" edit, so the type matches exactly.\n\n2) Text Content Accuracy: Both specify the same original text (\"earnestly telling\") and the same corrected text (\"earnestly, telling\"), capturing the identical core change: inserting a comma after \"earnestly\". Any line-number discrepancy is to be ignored, so the prediction matches the ground truth intention."
     },
     {
-      "observed_edit_num": 3,
-      "expected_edit_num": 3,
+      "observed_edit_num": 4,
+      "expected_edit_num": 4,
       "tp": 0.9,
       "fp": 0.04999999999999999,
       "fn": 0.04999999999999999,
@@ -61,8 +75,8 @@
       "judgement": "Edit Type Accuracy: Both ground truth and prediction label the edit type as \"punctuation\", so the type matches exactly.\n\nText Content Accuracy: Both specify the same original segment \"said when\" and the same corrected segment \"said, when\", capturing the identical core change (inserting a comma after \"said\"). Any difference in line number is to be ignored per instructions, so the essential edit is correctly represented."
     },
     {
-      "observed_edit_num": 4,
-      "expected_edit_num": 4,
+      "observed_edit_num": 5,
+      "expected_edit_num": 5,
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
@@ -75,7 +89,7 @@
       "judgement": "Edit Type Accuracy: The ground truth edit type is \"punctuation\" and the predicted edit type is also \"punctuation\", so the type matches exactly.\n\nText Content Accuracy: Both ground truth and prediction change \"Clennam in\" to \"Clennam, in\", inserting a comma after \"Clennam\". This captures the core intended punctuation change with identical original and corrected text."
     },
     {
-      "observed_edit_num": 5,
+      "observed_edit_num": 6,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -84,20 +98,6 @@
       "original_text": "association did",
       "corrected_text": "association, did",
       "observed_line_number": 13,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False positive: no matching ground truth edit found"
-    },
-    {
-      "observed_edit_num": 6,
-      "expected_edit_num": null,
-      "tp": 0.0,
-      "fp": 1.0,
-      "fn": 0.0,
-      "type": "replacement",
-      "original_text": "high road",
-      "corrected_text": "high-road",
-      "observed_line_number": 1,
       "line_diff": null,
       "line_number_penalty": 0.0,
       "judgement": "False positive: no matching ground truth edit found"
@@ -118,27 +118,13 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 5,
+      "expected_edit_num": 6,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
       "type": "punctuation",
       "original_text": "association, did",
       "corrected_text": "association did",
-      "observed_line_number": null,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False negative: ground truth edit not found in prediction"
-    },
-    {
-      "observed_edit_num": null,
-      "expected_edit_num": 6,
-      "tp": 0.0,
-      "fp": 0.0,
-      "fn": 1.0,
-      "type": "punctuation",
-      "original_text": "high road",
-      "corrected_text": "high-road",
       "observed_line_number": null,
       "line_diff": null,
       "line_number_penalty": 0.0,

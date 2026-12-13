@@ -66,6 +66,20 @@
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "within doors",
+      "corrected_text": "within-doors",
+      "observed_line_number": 28,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "Exact before and after text"
+    },
+    {
+      "observed_edit_num": 5,
+      "expected_edit_num": 5,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
       "type": "replacement",
       "original_text": "that",
       "corrected_text": "than",
@@ -73,34 +87,6 @@
       "line_diff": 0,
       "line_number_penalty": 0.0,
       "judgement": "Edit type matches exactly: both are a \"replacement\". Text content also matches the core change: replacing \"that\" with \"than\". Since both the type and the essential corrected text align with the ground truth, the predicted edit correctly captures the intended correction."
-    },
-    {
-      "observed_edit_num": 5,
-      "expected_edit_num": null,
-      "tp": 0.0,
-      "fp": 1.0,
-      "fn": 0.0,
-      "type": "punctuation",
-      "original_text": "within doors",
-      "corrected_text": "within-doors",
-      "observed_line_number": 28,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False positive: no matching ground truth edit found"
-    },
-    {
-      "observed_edit_num": null,
-      "expected_edit_num": 5,
-      "tp": 0.0,
-      "fp": 0.0,
-      "fn": 1.0,
-      "type": "replacement",
-      "original_text": "within doors",
-      "corrected_text": "within-doors",
-      "observed_line_number": null,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False negative: ground truth edit not found in prediction"
     }
   ]
 }

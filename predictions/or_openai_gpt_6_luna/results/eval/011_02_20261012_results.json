@@ -38,6 +38,20 @@
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
+      "type": "replacement",
+      "original_text": "Thank you!",
+      "corrected_text": "Thank you,",
+      "observed_line_number": 17,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "Exact before and after text"
+    },
+    {
+      "observed_edit_num": 3,
+      "expected_edit_num": 3,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
       "type": "punctuation",
       "original_text": "shore",
       "corrected_text": "shore,",
@@ -47,8 +61,22 @@
       "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is inserting a comma after the word \"shore\" in the phrase \"shore and\" \u2192 \"shore, and\". The prediction also inserts a comma after \"shore\" (\"shore\" \u2192 \"shore,\"). Although the prediction omits the following word \"and\" from the context, it captures the same essential punctuation change (adding the comma after \"shore\"). Therefore, it matches the ground truth\u2019s intended correction."
     },
     {
-      "observed_edit_num": 3,
-      "expected_edit_num": 3,
+      "observed_edit_num": 4,
+      "expected_edit_num": 4,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "within doors",
+      "corrected_text": "within-doors",
+      "observed_line_number": 28,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "Exact before and after text"
+    },
+    {
+      "observed_edit_num": 5,
+      "expected_edit_num": 5,
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
@@ -59,62 +87,6 @@
       "line_diff": 0,
       "line_number_penalty": 0.0,
       "judgement": "1) Edit Type Accuracy: Both ground truth and prediction specify a \"replacement\" edit type, so the type matches exactly. 2) Text Content Accuracy: Both edits replace the original text \"that\" with the corrected text \"than\". The core change is identical with no discrepancy in original or corrected content. Therefore, the predicted edit correctly captures the ground truth intention."
-    },
-    {
-      "observed_edit_num": 4,
-      "expected_edit_num": null,
-      "tp": 0.0,
-      "fp": 1.0,
-      "fn": 0.0,
-      "type": "replacement",
-      "original_text": "Thank you!",
-      "corrected_text": "Thank you,",
-      "observed_line_number": 17,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False positive: no matching ground truth edit found"
-    },
-    {
-      "observed_edit_num": 5,
-      "expected_edit_num": null,
-      "tp": 0.0,
-      "fp": 1.0,
-      "fn": 0.0,
-      "type": "punctuation",
-      "original_text": "within doors",
-      "corrected_text": "within-doors",
-      "observed_line_number": 28,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False positive: no matching ground truth edit found"
-    },
-    {
-      "observed_edit_num": null,
-      "expected_edit_num": 4,
-      "tp": 0.0,
-      "fp": 0.0,
-      "fn": 1.0,
-      "type": "punctuation",
-      "original_text": "Thank you!",
-      "corrected_text": "Thank you,",
-      "observed_line_number": null,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False negative: ground truth edit not found in prediction"
-    },
-    {
-      "observed_edit_num": null,
-      "expected_edit_num": 5,
-      "tp": 0.0,
-      "fp": 0.0,
-      "fn": 1.0,
-      "type": "replacement",
-      "original_text": "within doors",
-      "corrected_text": "within-doors",
-      "observed_line_number": null,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False negative: ground truth edit not found in prediction"
     }
   ]
 }
