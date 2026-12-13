@@ -95,7 +95,7 @@ def main():
             return decision
 
         return [
-            d.model_dump(mode="json") for d in score_matches(ref, prediction, resolve)
+            d.model_dump(mode="json") for d in score_matches(ref, prediction, resolve, allow_groups=False)
         ]
 
     for model in models:

@@ -186,7 +186,7 @@
         let summary = `${rows.length} of ${total} matching models`;
         if (isPerformance && top) {
             const leaders = rows.filter(row => row.chartRank === 1);
-            const names = leaders.length > 3 ? `${leaders.length} models` : leaders.map(row => esc(name(row))).join(" &amp; ");
+            const names = leaders.length > 3 ? `${leaders.length} models` : esc(formatLeaderNames(leaders));
             const verb = leaders.length > 1 ? "tie for first" : "leads";
             summary += ` · <strong>${names}</strong> ${verb} on ${metric() === "f1Score" ? "F1" : metric()} with <strong>${top[metric()].toFixed(4)}</strong>`;
         }

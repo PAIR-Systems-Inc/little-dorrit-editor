@@ -130,7 +130,9 @@ def markdown_cell(value):
 SCORING_NOTE = (
     "Some corrections accept more than one edit category. We reviewed conflicting "
     "judgments and applied the same verdict to identical text changes for each "
-    "reference edit across all models. The original evaluation dates and line "
+    "reference edit across all models. Split or combined edits receive the same "
+    "credit when they produce the exact same correction. Each reference edit "
+    "keeps its original weight. The original evaluation dates and line "
     "penalties are unchanged. Exact ties share a rank."
 )
 

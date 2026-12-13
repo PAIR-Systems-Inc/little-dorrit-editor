@@ -10,6 +10,20 @@
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
+      "type": "replacement",
+      "original_text": "of the dryest snorts.",
+      "corrected_text": "of the driest of snorts.",
+      "observed_line_number": 6,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "Exact group of 2 prediction(s) and 1 reference(s). Reference 2. Submitted edits: 'dryest snorts' \u2192 'dryest of snorts' (line 6, insertion) + 'dryest' \u2192 'driest' (line 6, replacement)"
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
       "type": "punctuation",
       "original_text": "now I",
       "corrected_text": "now, I",
@@ -19,8 +33,8 @@
       "judgement": "Edit Type Accuracy: The predicted edit type is \"punctuation,\" which exactly matches the ground truth.\n\nText Content Accuracy: The predicted change is identical to the ground truth: inserting a comma to change \"now I\" to \"now, I.\" This captures the core intended punctuation correction with no discrepancy.\n\nTherefore, both criteria are satisfied."
     },
     {
-      "observed_edit_num": 1,
-      "expected_edit_num": 1,
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
@@ -33,7 +47,7 @@
       "judgement": "1) Edit Type Accuracy: Both ground truth and prediction specify a \"replacement\" edit type, so the type matches exactly.\n2) Text Content Accuracy: Both specify the same original_text (\"authorize\") and the same corrected_text (\"authorise\"), capturing the identical core change (American to British spelling). No discrepancy in the essential edit."
     },
     {
-      "observed_edit_num": 2,
+      "observed_edit_num": 3,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -42,20 +56,6 @@
       "original_text": "though.",
       "corrected_text": "though.\u201d",
       "observed_line_number": 1,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False positive: no matching ground truth edit found"
-    },
-    {
-      "observed_edit_num": 3,
-      "expected_edit_num": null,
-      "tp": 0.0,
-      "fp": 1.0,
-      "fn": 0.0,
-      "type": "replacement",
-      "original_text": "dryest",
-      "corrected_text": "driest",
-      "observed_line_number": 6,
       "line_diff": null,
       "line_number_penalty": 0.0,
       "judgement": "False positive: no matching ground truth edit found"
@@ -122,20 +122,6 @@
       "tp": 0.0,
       "fp": 1.0,
       "fn": 0.0,
-      "type": "insertion",
-      "original_text": "dryest snorts",
-      "corrected_text": "dryest of snorts",
-      "observed_line_number": 6,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False positive: no matching ground truth edit found"
-    },
-    {
-      "observed_edit_num": 9,
-      "expected_edit_num": null,
-      "tp": 0.0,
-      "fp": 1.0,
-      "fn": 0.0,
       "type": "italicize",
       "original_text": "benevolence bubbling out of him",
       "corrected_text": "benevolence bubbling out of him",
@@ -145,7 +131,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 10,
+      "observed_edit_num": 9,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -160,7 +146,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 2,
+      "expected_edit_num": 3,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -174,7 +160,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 3,
+      "expected_edit_num": 4,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -188,27 +174,13 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 4,
+      "expected_edit_num": 5,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
       "type": "punctuation",
       "original_text": "twenty;",
       "corrected_text": "twenty:",
-      "observed_line_number": null,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False negative: ground truth edit not found in prediction"
-    },
-    {
-      "observed_edit_num": null,
-      "expected_edit_num": 5,
-      "tp": 0.0,
-      "fp": 0.0,
-      "fn": 1.0,
-      "type": "replacement",
-      "original_text": "of the dryest snorts.",
-      "corrected_text": "of the driest of snorts.",
       "observed_line_number": null,
       "line_diff": null,
       "line_number_penalty": 0.0,

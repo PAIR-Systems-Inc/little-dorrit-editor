@@ -7,6 +7,20 @@
     {
       "observed_edit_num": 0,
       "expected_edit_num": 0,
+      "tp": 0.9,
+      "fp": 0.04999999999999999,
+      "fn": 0.04999999999999999,
+      "type": "punctuation",
+      "original_text": "poplar trees",
+      "corrected_text": "poplar-trees,",
+      "observed_line_number": 5,
+      "line_diff": 1,
+      "line_number_penalty": 0.1,
+      "judgement": "Exact group of 2 prediction(s) and 1 reference(s). Reference 4. Submitted edits: 'poplar trees' \u2192 'poplar-trees' (line 5, punctuation) + 'poplar-trees' \u2192 'poplar-trees,' (line 5, punctuation)"
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
@@ -19,8 +33,8 @@
       "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation\", so the type matches exactly. 2) Text Content Accuracy: Both edits change \"Let Loose\" to \"Let Loose.\" by adding a period at the end. The core intended punctuation change is captured identically."
     },
     {
-      "observed_edit_num": 1,
-      "expected_edit_num": 1,
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
@@ -33,8 +47,8 @@
       "judgement": "Exact before and after text"
     },
     {
-      "observed_edit_num": 2,
-      "expected_edit_num": 2,
+      "observed_edit_num": 3,
+      "expected_edit_num": 3,
       "tp": 0.9,
       "fp": 0.04999999999999999,
       "fn": 0.04999999999999999,
@@ -47,8 +61,8 @@
       "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is inserting a comma after \"man\" (\"man slowly\" \u2192 \"man, slowly\"). The predicted edit performs the same core change, adding a comma after \"man\" within a slightly larger context (\"One man slowly\" \u2192 \"One man, slowly\"). Including the extra word \"One\" does not alter the essential punctuation correction. \u0628\u0646\u0627\u0628\u0631\u0627\u06cc\u0646 the prediction captures the ground truth intention."
     },
     {
-      "observed_edit_num": 3,
-      "expected_edit_num": 3,
+      "observed_edit_num": 4,
+      "expected_edit_num": 4,
       "tp": 0.9,
       "fp": 0.04999999999999999,
       "fn": 0.04999999999999999,
@@ -61,7 +75,7 @@
       "judgement": "Edit Type Accuracy: The predicted type is \"punctuation,\" which exactly matches the ground truth type.\n\nText Content Accuracy: Both ground truth and prediction apply the same core change: inserting a comma after \"Chalons\" in the phrase \"Chalons was,\" yielding \"Chalons, was.\" The original and corrected text strings match the ground truth\u2019s intended punctuation change. Line numbers are ignored as instructed."
     },
     {
-      "observed_edit_num": 4,
+      "observed_edit_num": 5,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -70,20 +84,6 @@
       "original_text": "Chapter XI",
       "corrected_text": "Chapter XI.",
       "observed_line_number": 0,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False positive: no matching ground truth edit found"
-    },
-    {
-      "observed_edit_num": 5,
-      "expected_edit_num": null,
-      "tp": 0.0,
-      "fp": 1.0,
-      "fn": 0.0,
-      "type": "punctuation",
-      "original_text": "poplar-trees",
-      "corrected_text": "poplar-trees,",
-      "observed_line_number": 5,
       "line_diff": null,
       "line_number_penalty": 0.0,
       "judgement": "False positive: no matching ground truth edit found"
@@ -103,22 +103,8 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 7,
-      "expected_edit_num": null,
-      "tp": 0.0,
-      "fp": 1.0,
-      "fn": 0.0,
-      "type": "punctuation",
-      "original_text": "poplar trees",
-      "corrected_text": "poplar-trees",
-      "observed_line_number": 5,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False positive: no matching ground truth edit found"
-    },
-    {
       "observed_edit_num": null,
-      "expected_edit_num": 4,
+      "expected_edit_num": 5,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -132,7 +118,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 5,
+      "expected_edit_num": 6,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -146,27 +132,13 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 6,
+      "expected_edit_num": 7,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
       "type": "replacement",
       "original_text": "sodden",
       "corrected_text": "soddened",
-      "observed_line_number": null,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False negative: ground truth edit not found in prediction"
-    },
-    {
-      "observed_edit_num": null,
-      "expected_edit_num": 7,
-      "tp": 0.0,
-      "fp": 0.0,
-      "fn": 1.0,
-      "type": "punctuation",
-      "original_text": "poplar trees",
-      "corrected_text": "poplar-trees,",
       "observed_line_number": null,
       "line_diff": null,
       "line_number_penalty": 0.0,

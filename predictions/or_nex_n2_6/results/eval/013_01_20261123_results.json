@@ -10,6 +10,34 @@
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
+      "type": "replacement",
+      "original_text": "I authorize you now to break",
+      "corrected_text": "I authorise you, now, to break",
+      "observed_line_number": 37,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "Exact group of 1 prediction(s) and 2 reference(s). Reference 7. Submitted edits: 'I authorize you now to break' \u2192 'I authorise you, now, to break' (line 37, replacement)"
+    },
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "replacement",
+      "original_text": "I authorize you now to break",
+      "corrected_text": "I authorise you, now, to break",
+      "observed_line_number": 37,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "Exact group of 1 prediction(s) and 2 reference(s). Reference 8. Submitted edits: 'I authorize you now to break' \u2192 'I authorise you, now, to break' (line 37, replacement)"
+    },
+    {
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
       "type": "punctuation",
       "original_text": "on that score; now I have paid it",
       "corrected_text": "on that score; now, I have paid it",
@@ -19,7 +47,7 @@
       "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation,\" so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is inserting a comma after \"now\" in the phrase \"now I\" \u2192 \"now, I\". The predicted edit applies the same core punctuation change within a longer excerpt: \"... now I have ...\" \u2192 \"... now, I have ...\". Including additional surrounding context is acceptable, and the essential modification (adding the comma after \"now\") is correctly captured."
     },
     {
-      "observed_edit_num": 1,
+      "observed_edit_num": 3,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -33,7 +61,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 2,
+      "observed_edit_num": 4,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -47,7 +75,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 3,
+      "observed_edit_num": 5,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -61,7 +89,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 4,
+      "observed_edit_num": 6,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -75,7 +103,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 5,
+      "observed_edit_num": 7,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -89,22 +117,8 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 6,
-      "expected_edit_num": null,
-      "tp": 0.0,
-      "fp": 1.0,
-      "fn": 0.0,
-      "type": "replacement",
-      "original_text": "I authorize you now to break",
-      "corrected_text": "I authorise you, now, to break",
-      "observed_line_number": 37,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False positive: no matching ground truth edit found"
-    },
-    {
       "observed_edit_num": null,
-      "expected_edit_num": 1,
+      "expected_edit_num": 3,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -118,7 +132,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 2,
+      "expected_edit_num": 4,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -132,21 +146,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 3,
-      "tp": 0.0,
-      "fp": 0.0,
-      "fn": 1.0,
-      "type": "replacement",
-      "original_text": "you now to",
-      "corrected_text": "you, now, to",
-      "observed_line_number": null,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False negative: ground truth edit not found in prediction"
-    },
-    {
-      "observed_edit_num": null,
-      "expected_edit_num": 4,
+      "expected_edit_num": 5,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -160,7 +160,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 5,
+      "expected_edit_num": 6,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -174,27 +174,13 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 6,
+      "expected_edit_num": 7,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
       "type": "italicize",
       "original_text": "him",
       "corrected_text": "him",
-      "observed_line_number": null,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False negative: ground truth edit not found in prediction"
-    },
-    {
-      "observed_edit_num": null,
-      "expected_edit_num": 7,
-      "tp": 0.0,
-      "fp": 0.0,
-      "fn": 1.0,
-      "type": "replacement",
-      "original_text": "authorize",
-      "corrected_text": "authorise",
       "observed_line_number": null,
       "line_diff": null,
       "line_number_penalty": 0.0,

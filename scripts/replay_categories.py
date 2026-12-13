@@ -62,7 +62,7 @@ def recover_judgments(page, reference, prediction, archived):
             saved[key] = {"is_correct": False}
         return saved[key]
 
-    baseline = score_matches(reference, prediction, historical)
+    baseline = score_matches(reference, prediction, historical, allow_groups=False)
     if hits or [d.model_dump(mode="json") for d in baseline] != archived:
         raise ValueError(f"Cannot reproduce archived matches on {page}")
 
@@ -91,7 +91,7 @@ def replay_page(page, reference, prediction, archived, reviews, log):
 
     return [
         d.model_dump(mode="json")
-        for d in score_matches(reference, prediction, reviewed)
+        for d in score_matches(reference, prediction, reviewed, allow_groups=False)
     ]
 
 

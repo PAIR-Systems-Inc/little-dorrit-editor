@@ -10,6 +10,34 @@
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
+      "type": "replacement",
+      "original_text": "of the dryest snorts.",
+      "corrected_text": "of the driest of snorts.",
+      "observed_line_number": 6,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "Exact group of 2 prediction(s) and 1 reference(s). Reference 2. Submitted edits: 'dryest' \u2192 'driest' (line 6, replacement) + 'driest snorts' \u2192 'driest of snorts' (line 6, insertion)"
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "replacement",
+      "original_text": "you now to",
+      "corrected_text": "you, now, to",
+      "observed_line_number": 37,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "Exact group of 2 prediction(s) and 1 reference(s). Reference 8. Submitted edits: 'you now' \u2192 'you, now' (line 37, punctuation) + 'now to break' \u2192 'now, to break' (line 37, punctuation)"
+    },
+    {
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
       "type": "punctuation",
       "original_text": "Clennam:",
       "corrected_text": "Clennam;",
@@ -19,8 +47,8 @@
       "judgement": "Edit Type Accuracy: The ground truth type is \"punctuation\" and the predicted type is also \"punctuation\", so the type matches exactly. Text Content Accuracy: Both edits change \"Clennam:\" to \"Clennam;\", replacing a colon with a semicolon. The core intended punctuation change is captured identically. Therefore, the predicted edit matches the ground truth intention."
     },
     {
-      "observed_edit_num": 1,
-      "expected_edit_num": 1,
+      "observed_edit_num": 3,
+      "expected_edit_num": 3,
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
@@ -33,8 +61,8 @@
       "judgement": "Edit Type Accuracy: The ground truth edit type is \"italicize\" and the predicted edit type is also \"italicize\", so the type matches exactly. Text Content Accuracy: Both ground truth and prediction apply the italicization to the same word, \"him\" (original_text and corrected_text are identical aside from styling intent). The core change\u2014italicizing \"him\"\u2014is fully captured. Therefore, the predicted edit matches the ground truth intention."
     },
     {
-      "observed_edit_num": 2,
-      "expected_edit_num": 2,
+      "observed_edit_num": 4,
+      "expected_edit_num": 4,
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
@@ -47,8 +75,8 @@
       "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is inserting a comma after \"now\" (\"now I\" \u2192 \"now, I\"). The predicted edit also inserts a comma after \"now\" (\"now I have paid it\" \u2192 \"now, I have paid it\"), merely including additional surrounding context. The core punctuation change is the same and correctly captured."
     },
     {
-      "observed_edit_num": 3,
-      "expected_edit_num": 3,
+      "observed_edit_num": 5,
+      "expected_edit_num": 5,
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
@@ -61,21 +89,7 @@
       "judgement": "Edit Type Accuracy: Both ground truth and prediction specify a \"replacement\" edit, so the edit type matches exactly.\nText Content Accuracy: Both replace the same original text \"authorize\" with the same corrected text \"authorise\". The core intended change is captured with no discrepancy.\nTherefore, the predicted edit correctly matches the ground truth intention."
     },
     {
-      "observed_edit_num": 4,
-      "expected_edit_num": null,
-      "tp": 0.0,
-      "fp": 1.0,
-      "fn": 0.0,
-      "type": "insertion",
-      "original_text": "driest snorts",
-      "corrected_text": "driest of snorts",
-      "observed_line_number": 6,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False positive: no matching ground truth edit found"
-    },
-    {
-      "observed_edit_num": 5,
+      "observed_edit_num": 6,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -89,7 +103,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 6,
+      "observed_edit_num": 7,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -103,7 +117,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 7,
+      "observed_edit_num": 8,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -117,50 +131,8 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 8,
-      "expected_edit_num": null,
-      "tp": 0.0,
-      "fp": 1.0,
-      "fn": 0.0,
-      "type": "punctuation",
-      "original_text": "now to break",
-      "corrected_text": "now, to break",
-      "observed_line_number": 37,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False positive: no matching ground truth edit found"
-    },
-    {
-      "observed_edit_num": 9,
-      "expected_edit_num": null,
-      "tp": 0.0,
-      "fp": 1.0,
-      "fn": 0.0,
-      "type": "replacement",
-      "original_text": "dryest",
-      "corrected_text": "driest",
-      "observed_line_number": 6,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False positive: no matching ground truth edit found"
-    },
-    {
-      "observed_edit_num": 10,
-      "expected_edit_num": null,
-      "tp": 0.0,
-      "fp": 1.0,
-      "fn": 0.0,
-      "type": "punctuation",
-      "original_text": "you now",
-      "corrected_text": "you, now",
-      "observed_line_number": 37,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False positive: no matching ground truth edit found"
-    },
-    {
       "observed_edit_num": null,
-      "expected_edit_num": 4,
+      "expected_edit_num": 6,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -174,41 +146,13 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 5,
+      "expected_edit_num": 7,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
       "type": "punctuation",
       "original_text": "twenty;",
       "corrected_text": "twenty:",
-      "observed_line_number": null,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False negative: ground truth edit not found in prediction"
-    },
-    {
-      "observed_edit_num": null,
-      "expected_edit_num": 6,
-      "tp": 0.0,
-      "fp": 0.0,
-      "fn": 1.0,
-      "type": "replacement",
-      "original_text": "of the dryest snorts.",
-      "corrected_text": "of the driest of snorts.",
-      "observed_line_number": null,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False negative: ground truth edit not found in prediction"
-    },
-    {
-      "observed_edit_num": null,
-      "expected_edit_num": 7,
-      "tp": 0.0,
-      "fp": 0.0,
-      "fn": 1.0,
-      "type": "replacement",
-      "original_text": "you now to",
-      "corrected_text": "you, now, to",
       "observed_line_number": null,
       "line_diff": null,
       "line_number_penalty": 0.0,

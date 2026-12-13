@@ -26,6 +26,20 @@ function getModelDisplayName(model) {
     return `${baseName}${suffix}`;
 }
 
+// Callers select leaders using the unrounded metric. Keep distinct names
+// in the ranked rows and compact only a shared versioned label.
+function formatLeaderNames(leaders) {
+    const names = leaders.map(row => getModelDisplayName(row).replace(/\s*\(OR\)/g, ""));
+    if (names.length === 2) {
+        const [a, b] = names.map(name => /^GPT-(\d+(?:\.\d+)*)( .+)$/.exec(name));
+        if (a && b && a[2] === b[2] && a[1] !== b[1]) {
+            const versions = [a[1], b[1]].sort((x, y) => x.localeCompare(y, "en", { numeric: true }));
+            return `GPT-${versions.join(" and ")}${a[2]}`;
+        }
+    }
+    return names.join(" & ");
+}
+
 function setMetricModel(elementId, model, description) {
     const mark = window.dorritCharts?.modelMark(model) || "";
     const route = (model.model_id || "").startsWith("or_")
@@ -732,9 +746,8 @@ document.addEventListener("DOMContentLoaded", async function() {
         ]) {
             const best = Math.max(...results.map(row => row[field]));
             const leaders = results.filter(row => row[field] === best);
-            const names = leaders.map(row => getModelDisplayName(row).replace(/\s*\(OR\)/g, ""));
             const tied = leaders.length > 1;
-            const label = names.length > 3 ? `${names.length} models tied` : names.join(" & ");
+            const label = leaders.length > 3 ? `${leaders.length} models tied` : formatLeaderNames(leaders);
             document.getElementById(valueId).textContent = best.toFixed(4);
             if (tied) document.getElementById(modelId).textContent = label;
             else setMetricModel(modelId, leaders[0]);

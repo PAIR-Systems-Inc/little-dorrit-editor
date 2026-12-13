@@ -13,6 +13,7 @@ from rich.table import Table
 
 from little_dorrit_editor.config import get_model, ModelConfig
 from little_dorrit_editor.content_cache import cached_judge, open_cache
+from little_dorrit_editor.grouping import find_groups
 from little_dorrit_editor.types import (
     EditAnnotation,
     EditMatch,
@@ -505,40 +506,85 @@ def load_prediction(prediction_path: Path, ground_truth: EditAnnotation) -> Edit
     return prediction
 
 
+def _credited_match(gt_edit, pred_edit, reasoning, index, observed_index):
+    line_diff = abs(gt_edit["line_number"] - pred_edit["line_number"])
+    penalty = min(1.0, 0.1 * line_diff**2)
+    score = 1.0 - penalty
+    return EditMatch(
+        observed_edit_num=observed_index,
+        expected_edit_num=index,
+        tp=score,
+        fp=(1.0 - score) / 2,
+        fn=(1.0 - score) / 2,
+        type=_safe_edit_type(pred_edit["type"]),
+        original_text=pred_edit["original_text"],
+        corrected_text=pred_edit["corrected_text"],
+        observed_line_number=pred_edit["line_number"],
+        line_diff=line_diff,
+        line_number_penalty=penalty,
+        judgement=reasoning,
+    )
+
+
 def score_matches(
     ground_truth: EditAnnotation,
     prediction: EditAnnotation,
     judge_content: Callable[[dict[str, Any], dict[str, Any]], dict[str, Any]],
+    *,
+    allow_groups: bool = True,
 ) -> list[EditMatch]:
-    """Apply the reference category gate, content judgment and line penalty."""
-    pairs, false_positives, false_negatives = match_edits(ground_truth, prediction)
+    """Score each reference once. Historical replays can disable grouping."""
     edit_matches: list[EditMatch] = []
+    groups = find_groups(ground_truth.edits, prediction.edits) if allow_groups else []
+    if groups:
+        used_refs, used_preds = set(), set()
+        for group in groups:
+            used_refs.update(group.references)
+            used_preds.update(group.predictions)
+            members = [prediction.edits[i] for i in group.predictions]
+            summary = " + ".join(
+                f"{p.original_text!r} → {p.corrected_text!r} (line {p.line_number}, {p.type})"
+                for p in members
+            )
+            observed_index = len(edit_matches)
+            for i in group.references:
+                ref = ground_truth.edits[i]
+                # A split correction is one scored observation. Use its largest
+                # line error so a well-located part cannot hide a bad location.
+                observed = max(members, key=lambda p: abs(p.line_number - ref.line_number))
+                edit = observed.model_dump()
+                if len(members) > 1:
+                    edit.update(type=ref.type, original_text=ref.original_text,
+                                corrected_text=ref.corrected_text)
+                reason = (
+                    f"Exact group of {len(members)} prediction(s) and "
+                    f"{len(group.references)} reference(s). "
+                    f"Reference {i + 1}. Submitted edits: {summary}"
+                )
+                edit_matches.append(_credited_match(
+                    ref.model_dump(), edit, reason, len(edit_matches), observed_index
+                ))
+
+        ground_truth = ground_truth.model_copy(update={
+            "edits": [e for i, e in enumerate(ground_truth.edits) if i not in used_refs]
+        })
+        prediction = prediction.model_copy(update={
+            "edits": [e for i, e in enumerate(prediction.edits) if i not in used_preds]
+        })
+
+    pairs, false_positives, false_negatives = match_edits(ground_truth, prediction)
     for gt_edit, pred_edit in pairs:
-        line_diff = abs(gt_edit["line_number"] - pred_edit["line_number"])
-        line_penalty = min(1.0, 0.1 * line_diff**2)
         judgment = {}
         if accepts_type(gt_edit, pred_edit["type"]):
             judgment = judge_content(gt_edit, pred_edit)
-        if not judgment.get("is_correct") or line_penalty >= 1.0:
+        if not judgment.get("is_correct") or abs(gt_edit["line_number"] - pred_edit["line_number"]) > 3:
             # match_edits pairs each reference and prediction at most once.
             false_positives.append(pred_edit)
             false_negatives.append(gt_edit)
             continue
 
-        score = 1.0 - line_penalty
-        edit_matches.append(EditMatch(
-            observed_edit_num=len(edit_matches),
-            expected_edit_num=len(edit_matches),
-            tp=score,
-            fp=(1.0 - score) / 2,
-            fn=(1.0 - score) / 2,
-            type=_safe_edit_type(pred_edit["type"]),
-            original_text=pred_edit["original_text"],
-            corrected_text=pred_edit["corrected_text"],
-            observed_line_number=pred_edit["line_number"],
-            line_diff=line_diff,
-            line_number_penalty=line_penalty,
-            judgement=judgment.get("reasoning", ""),
+        edit_matches.append(_credited_match(
+            gt_edit, pred_edit, judgment.get("reasoning", ""), len(edit_matches), len(edit_matches)
         ))
 
     valid_match_index = len(edit_matches)
