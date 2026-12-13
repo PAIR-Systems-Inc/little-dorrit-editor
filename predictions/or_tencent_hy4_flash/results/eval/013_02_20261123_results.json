@@ -11,20 +11,6 @@
       "fp": 0.0,
       "fn": 0.0,
       "type": "punctuation",
-      "original_text": "that boiling-over",
-      "corrected_text": "that\u2014boiling-over",
-      "observed_line_number": 11,
-      "line_diff": 0,
-      "line_number_penalty": 0.0,
-      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation,\" so the type matches.\n\n2) Text Content Accuracy: The ground truth correction changes the punctuation between \u201cthat\u201d and \u201cboiling\u201d from a hyphen to an em dash (\u201cthat-boiling\u201d \u2192 \u201cthat\u2014boiling\u201d). The predicted edit likewise makes the core change of inserting an em dash between \u201cthat\u201d and \u201cboiling\u201d (\u201cthat \u2026 boiling-over\u201d \u2192 \u201cthat\u2014boiling-over\u201d). Although the predicted original_text shows a space (\"that boiling-over\") rather than the hyphen shown in the ground truth (\"that-boiling\"), the essential intended correction\u2014using an em dash after \u201cthat\u201d before \u201cboiling\u201d\u2014is correctly captured, and the extra context (\"-over\") does not alter the core edit."
-    },
-    {
-      "observed_edit_num": 1,
-      "expected_edit_num": 1,
-      "tp": 1.0,
-      "fp": 0.0,
-      "fn": 0.0,
-      "type": "punctuation",
       "original_text": "now I",
       "corrected_text": "now, I",
       "observed_line_number": 34,
@@ -33,8 +19,8 @@
       "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit type as \"punctuation\", so the type matches exactly.\n2) Text Content Accuracy: Both specify the same change from \"now I\" to \"now, I\", inserting a comma after \"now\". The core intended punctuation correction is captured identically.\nTherefore, the predicted edit correctly matches the ground truth."
     },
     {
-      "observed_edit_num": 2,
-      "expected_edit_num": 2,
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
@@ -47,7 +33,7 @@
       "judgement": "1) Edit Type Accuracy: Both ground truth and prediction specify a \"replacement\" edit type, so the type matches exactly.\n2) Text Content Accuracy: Both edits replace \"authorize\" with \"authorise\". The core intended change (American to British spelling) is captured identically with no discrepancies. Therefore, the predicted edit matches the ground truth intention."
     },
     {
-      "observed_edit_num": 3,
+      "observed_edit_num": 2,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -61,7 +47,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 4,
+      "observed_edit_num": 3,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -70,6 +56,20 @@
       "original_text": "driest snorts",
       "corrected_text": "driest of snorts",
       "observed_line_number": 6,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False positive: no matching ground truth edit found"
+    },
+    {
+      "observed_edit_num": 4,
+      "expected_edit_num": null,
+      "tp": 0.0,
+      "fp": 1.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "that boiling-over",
+      "corrected_text": "that\u2014boiling-over",
+      "observed_line_number": 11,
       "line_diff": null,
       "line_number_penalty": 0.0,
       "judgement": "False positive: no matching ground truth edit found"
@@ -104,7 +104,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 3,
+      "expected_edit_num": 2,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -118,7 +118,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 4,
+      "expected_edit_num": 3,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -132,13 +132,27 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 5,
+      "expected_edit_num": 4,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
       "type": "replacement",
       "original_text": "of the dryest snorts.",
       "corrected_text": "of the driest of snorts.",
+      "observed_line_number": null,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False negative: ground truth edit not found in prediction"
+    },
+    {
+      "observed_edit_num": null,
+      "expected_edit_num": 5,
+      "tp": 0.0,
+      "fp": 0.0,
+      "fn": 1.0,
+      "type": "punctuation",
+      "original_text": "that-boiling",
+      "corrected_text": "that\u2014boiling",
       "observed_line_number": null,
       "line_diff": null,
       "line_number_penalty": 0.0,

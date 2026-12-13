@@ -12,6 +12,7 @@ from rich.console import Console
 from rich.table import Table
 
 from little_dorrit_editor.config import get_model, ModelConfig
+from little_dorrit_editor.content_cache import cached_judge, open_cache
 from little_dorrit_editor.types import (
     EditAnnotation,
     EditMatch,
@@ -119,9 +120,10 @@ class LLMJudge:
         """
         # The category gate has already passed. Give the judge a common label
         # for context (especially for italicization), preserving the submission.
-        ground_truth_edit = dict(ground_truth_edit)
-        ground_truth_edit.pop("acceptable_types", None)
-        predicted_edit = {**predicted_edit, "type": ground_truth_edit["type"]}
+        fields = ("type", "original_text", "corrected_text")
+        ground_truth_edit = {field: ground_truth_edit[field] for field in fields}
+        predicted_edit = {field: predicted_edit[field] for field in fields}
+        predicted_edit["type"] = ground_truth_edit["type"]
         return f"""You are a judge evaluating the accuracy of a multimodal language model in interpreting handwritten editorial corrections in printed text.
 
 GROUND TRUTH EDIT:
@@ -401,8 +403,22 @@ def evaluate(
 
     console.print(f"Loading predictions from [bold]{prediction_path}[/bold]")
     prediction = load_prediction(prediction_path, ground_truth)
-    judge = LLMJudge(model_id=llm_model)
-    details = score_matches(ground_truth, prediction, judge.evaluate_edit)
+    judge = None
+
+    def judge_content(gt, pred):
+        nonlocal judge
+        if judge is None:
+            judge = LLMJudge(model_id=llm_model)
+        return judge.evaluate_edit(gt, pred)
+
+    # Cache only the private benchmark. Sample and standalone files stay isolated.
+    directory = Path(ground_truth_path).resolve().parent
+    if directory == Path("data/eval").resolve():
+        with open_cache(directory / "content.sqlite3") as db:
+            content = cached_judge(db, ground_truth.image, judge_content)
+            details = score_matches(ground_truth, prediction, content)
+    else:
+        details = score_matches(ground_truth, prediction, judge_content)
     return EvaluationResult(
         model_name=model_name,
         date=datetime.now().isoformat(),

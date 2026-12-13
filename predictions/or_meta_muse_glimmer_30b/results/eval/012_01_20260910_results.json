@@ -25,20 +25,6 @@
       "fp": 0.2,
       "fn": 0.2,
       "type": "punctuation",
-      "original_text": "it to",
-      "corrected_text": "it; to",
-      "observed_line_number": 17,
-      "line_diff": 2,
-      "line_number_penalty": 0.4,
-      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth\u2019s core change is altering the punctuation immediately after \"it\" from a comma to a semicolon (\"it,\" \u2192 \"it;\"). The prediction expands the span to include the following word (\"it to\" \u2192 \"it; to\"), but it still captures the essential intended change: placing a semicolon after \"it\" at that position. Although the predicted original_text omits the comma explicitly, the corrected_text shows the semicolon insertion/replacement at the same spot, matching the ground truth\u2019s intention."
-    },
-    {
-      "observed_edit_num": 2,
-      "expected_edit_num": 2,
-      "tp": 0.6,
-      "fp": 0.2,
-      "fn": 0.2,
-      "type": "punctuation",
       "original_text": "motionless when",
       "corrected_text": "motionless, when",
       "observed_line_number": 17,
@@ -47,8 +33,8 @@
       "judgement": "1) Edit Type Accuracy: Both the ground truth and the prediction label the change as a \"punctuation\" edit, so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth inserts a comma immediately after the word \"motionless\" (\"motionless\" \u2192 \"motionless,\"). The predicted edit also inserts a comma immediately after \"motionless\" (\"motionless when\" \u2192 \"motionless, when\"). Although the prediction includes additional surrounding context (the following word \"when\"), it captures the same core change: adding a comma after \"motionless.\" Therefore, the predicted edit matches the ground truth\u2019s intention."
     },
     {
-      "observed_edit_num": 3,
-      "expected_edit_num": 3,
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
       "tp": 0.6,
       "fp": 0.2,
       "fn": 0.2,
@@ -61,7 +47,7 @@
       "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is adding a comma after the word \"view\" (\"view\" \u2192 \"view,\"). The predicted edit (\"view by\" \u2192 \"view, by\") also inserts a comma immediately after \"view\" and simply includes the following word \"by\" as additional context. The core punctuation change is the same.\n\nTherefore, the predicted edit correctly captures the ground truth intention."
     },
     {
-      "observed_edit_num": 4,
+      "observed_edit_num": 3,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -75,7 +61,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 5,
+      "observed_edit_num": 4,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -89,7 +75,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 6,
+      "observed_edit_num": 5,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -103,7 +89,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 7,
+      "observed_edit_num": 6,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -112,6 +98,20 @@
       "original_text": "them",
       "corrected_text": "them;",
       "observed_line_number": 13,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False positive: no matching ground truth edit found"
+    },
+    {
+      "observed_edit_num": 7,
+      "expected_edit_num": null,
+      "tp": 0.0,
+      "fp": 1.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "it to",
+      "corrected_text": "it; to",
+      "observed_line_number": 17,
       "line_diff": null,
       "line_number_penalty": 0.0,
       "judgement": "False positive: no matching ground truth edit found"
@@ -146,7 +146,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 4,
+      "expected_edit_num": 3,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -160,7 +160,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 5,
+      "expected_edit_num": 4,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -174,7 +174,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 6,
+      "expected_edit_num": 5,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -188,7 +188,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 7,
+      "expected_edit_num": 6,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -202,7 +202,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 8,
+      "expected_edit_num": 7,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -216,13 +216,27 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 9,
+      "expected_edit_num": 8,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
       "type": "punctuation",
       "original_text": "them,",
       "corrected_text": "them;",
+      "observed_line_number": null,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False negative: ground truth edit not found in prediction"
+    },
+    {
+      "observed_edit_num": null,
+      "expected_edit_num": 9,
+      "tp": 0.0,
+      "fp": 0.0,
+      "fn": 1.0,
+      "type": "punctuation",
+      "original_text": "it,",
+      "corrected_text": "it;",
       "observed_line_number": null,
       "line_diff": null,
       "line_number_penalty": 0.0,

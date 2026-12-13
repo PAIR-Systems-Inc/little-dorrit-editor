@@ -64,3 +64,8 @@ def test_build_is_deterministic_and_valid(tmp_path):
 def test_marker_errors_fail_closed():
     with pytest.raises(ValueError):
         seo.replace_block("missing", "SEO", "content")
+
+
+def test_exact_ties_share_rank_before_rounding():
+    rows = [{"f1_score": score} for score in (0.91, 0.91, 0.909999, 0.8)]
+    assert [rank for rank, _ in seo.ranked(rows)] == [1, 1, 3, 4]

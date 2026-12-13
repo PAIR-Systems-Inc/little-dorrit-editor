@@ -7,20 +7,6 @@
     {
       "observed_edit_num": 0,
       "expected_edit_num": 0,
-      "tp": 1.0,
-      "fp": 0.0,
-      "fn": 0.0,
-      "type": "punctuation",
-      "original_text": "Clennam \"not",
-      "corrected_text": "Clennam; \"not",
-      "observed_line_number": 1,
-      "line_diff": 0,
-      "line_number_penalty": 0.0,
-      "judgement": "The predicted edit correctly identifies the change in punctuation from colon ':' to semicolon ';', which matches the edit type 'punctuation' as specified in the ground truth. While the 'original_text' and 'corrected_text' fields in the predicted edit include additional context ('not' following 'Clennam'), the core change of replacing ':' with ';' is accurately captured. Since the edit type is the same and the essential punctuation change is correctly identified, the predicted edit aligns with the intention of the ground truth edit."
-    },
-    {
-      "observed_edit_num": 1,
-      "expected_edit_num": 1,
       "tp": 0.9,
       "fp": 0.04999999999999999,
       "fn": 0.04999999999999999,
@@ -33,8 +19,8 @@
       "judgement": "The predicted edit is correct because it matches the ground truth on both specified criteria. First, the edit type in both the ground truth and the prediction is 'replacement', so they match exactly in edit type. Second, considering text content accuracy, both the ground truth and the prediction capture the same essential change: replacing 'dryest' with 'driest of'. While the original text in the ground truth includes 'of the' before 'dryest snorts' and the predicted original text does not, this does not affect the core change, which is correctly captured. The additional context ('of the') included in the ground truth but not in the prediction does not alter the substance of the replacement. Therefore, the prediction is consistent with the intention of the ground truth edit."
     },
     {
-      "observed_edit_num": 2,
-      "expected_edit_num": 2,
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
       "tp": 0.09999999999999998,
       "fp": 0.45,
       "fn": 0.45,
@@ -47,7 +33,7 @@
       "judgement": "The predicted edit successfully matches the ground truth in terms of edit type and text content accuracy. Both the ground truth and the predicted edit specify an 'italicize' action, indicating a match in edit type. Additionally, the core text affected, 'him,' is the same in both the original and corrected text fields for both the ground truth and the prediction. Given that the essential change is maintaining the word while denoting it should be italicized, and the prediction correctly captures this intent, the edit is deemed correct despite differing line numbers, which are explicitly ignored in this evaluation."
     },
     {
-      "observed_edit_num": 3,
+      "observed_edit_num": 2,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -61,7 +47,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 4,
+      "observed_edit_num": 3,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -75,7 +61,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 5,
+      "observed_edit_num": 4,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -89,7 +75,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 6,
+      "observed_edit_num": 5,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -103,8 +89,22 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
+      "observed_edit_num": 6,
+      "expected_edit_num": null,
+      "tp": 0.0,
+      "fp": 1.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "Clennam \"not",
+      "corrected_text": "Clennam; \"not",
+      "observed_line_number": 1,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False positive: no matching ground truth edit found"
+    },
+    {
       "observed_edit_num": null,
-      "expected_edit_num": 3,
+      "expected_edit_num": 2,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -118,7 +118,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 4,
+      "expected_edit_num": 3,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -132,7 +132,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 5,
+      "expected_edit_num": 4,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -146,7 +146,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 6,
+      "expected_edit_num": 5,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -160,13 +160,27 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 7,
+      "expected_edit_num": 6,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
       "type": "replacement",
       "original_text": "you now to",
       "corrected_text": "you, now, to",
+      "observed_line_number": null,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False negative: ground truth edit not found in prediction"
+    },
+    {
+      "observed_edit_num": null,
+      "expected_edit_num": 7,
+      "tp": 0.0,
+      "fp": 0.0,
+      "fn": 1.0,
+      "type": "punctuation",
+      "original_text": "Clennam:",
+      "corrected_text": "Clennam;",
       "observed_line_number": null,
       "line_diff": null,
       "line_number_penalty": 0.0,

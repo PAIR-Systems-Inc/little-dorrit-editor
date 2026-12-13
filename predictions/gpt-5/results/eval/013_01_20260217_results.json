@@ -10,20 +10,6 @@
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
-      "type": "italicize",
-      "original_text": "benevolence bubbling out of him",
-      "corrected_text": "benevolence bubbling out of him",
-      "observed_line_number": 30,
-      "line_diff": 0,
-      "line_number_penalty": 0.0,
-      "judgement": "The predicted edit correctly identifies the edit type as 'italicize,' which matches the ground truth edit type. Regarding text content accuracy, the core change in the ground truth is italicizing 'him.' The predicted edit captures this by including the same word 'him' for italicization, even though it includes additional context with the surrounding words 'benevolence bubbling out of.' Since it successfully identifies the essential text to be italicized ('him'), while containing additional non-essential text, the prediction matches the ground truth intentions. Therefore, both the edit type and core change are accurately captured in the prediction."
-    },
-    {
-      "observed_edit_num": 1,
-      "expected_edit_num": 1,
-      "tp": 1.0,
-      "fp": 0.0,
-      "fn": 0.0,
       "type": "replacement",
       "original_text": "authorize",
       "corrected_text": "authorise",
@@ -33,7 +19,7 @@
       "judgement": "The predicted edit is correct based on the criteria provided. \n\n1. Edit Type Accuracy: The edit type in both the ground truth and the predicted edit is 'replacement'. This matches exactly, fulfilling the requirement for this criterion. \n\n2. Text Content Accuracy: The predicted edit shows the replacement of 'authorize' with 'authorise', which perfectly captures the core change identified in the ground truth. Both the original and corrected texts match exactly between the ground truth and predicted edit. Since both criteria are met, the prediction is considered correct."
     },
     {
-      "observed_edit_num": 2,
+      "observed_edit_num": 1,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -47,7 +33,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 3,
+      "observed_edit_num": 2,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -61,7 +47,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 4,
+      "observed_edit_num": 3,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -75,8 +61,22 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
+      "observed_edit_num": 4,
+      "expected_edit_num": null,
+      "tp": 0.0,
+      "fp": 1.0,
+      "fn": 0.0,
+      "type": "italicize",
+      "original_text": "benevolence bubbling out of him",
+      "corrected_text": "benevolence bubbling out of him",
+      "observed_line_number": 30,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False positive: no matching ground truth edit found"
+    },
+    {
       "observed_edit_num": null,
-      "expected_edit_num": 2,
+      "expected_edit_num": 1,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -90,7 +90,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 3,
+      "expected_edit_num": 2,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -104,7 +104,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 4,
+      "expected_edit_num": 3,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -118,7 +118,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 5,
+      "expected_edit_num": 4,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -132,7 +132,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 6,
+      "expected_edit_num": 5,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -146,13 +146,27 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 7,
+      "expected_edit_num": 6,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
       "type": "punctuation",
       "original_text": "that-boiling",
       "corrected_text": "that\u2014boiling",
+      "observed_line_number": null,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False negative: ground truth edit not found in prediction"
+    },
+    {
+      "observed_edit_num": null,
+      "expected_edit_num": 7,
+      "tp": 0.0,
+      "fp": 0.0,
+      "fn": 1.0,
+      "type": "italicize",
+      "original_text": "him",
+      "corrected_text": "him",
       "observed_line_number": null,
       "line_diff": null,
       "line_number_penalty": 0.0,

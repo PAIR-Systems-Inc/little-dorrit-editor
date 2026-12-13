@@ -11,6 +11,20 @@
       "fp": 0.0,
       "fn": 0.0,
       "type": "punctuation",
+      "original_text": "For Mr.",
+      "corrected_text": "For, Mr.",
+      "observed_line_number": 2,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "The complete change is present. Only unchanged context differs."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
       "original_text": "quickly that",
       "corrected_text": "quickly, that",
       "observed_line_number": 11,
@@ -19,7 +33,7 @@
       "judgement": "Both the edit type and text content of the predicted edit match the ground truth exactly. The edit type is 'punctuation' in both the predicted and ground truth edits, fulfilling the criterion for edit type accuracy. For text content accuracy, the essential change in both cases is the addition of a comma between 'quickly' and 'that', transforming 'quickly that' into 'quickly, that'. The core change is captured correctly, and since the context beyond the actual change can include additional words, this is considered correct. Therefore, the predicted edit correctly captures the intention of the ground truth edit."
     },
     {
-      "observed_edit_num": 1,
+      "observed_edit_num": 2,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -33,7 +47,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 2,
+      "observed_edit_num": 3,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -47,22 +61,8 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 3,
-      "expected_edit_num": null,
-      "tp": 0.0,
-      "fp": 1.0,
-      "fn": 0.0,
-      "type": "punctuation",
-      "original_text": "For Mr.",
-      "corrected_text": "For, Mr.",
-      "observed_line_number": 2,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False positive: no matching ground truth edit found"
-    },
-    {
       "observed_edit_num": null,
-      "expected_edit_num": 1,
+      "expected_edit_num": 2,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -76,27 +76,13 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 2,
+      "expected_edit_num": 3,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
       "type": "insertion",
       "original_text": "me,",
       "corrected_text": "me a,",
-      "observed_line_number": null,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False negative: ground truth edit not found in prediction"
-    },
-    {
-      "observed_edit_num": null,
-      "expected_edit_num": 3,
-      "tp": 0.0,
-      "fp": 0.0,
-      "fn": 1.0,
-      "type": "punctuation",
-      "original_text": "For Mr. Pancks",
-      "corrected_text": "For, Mr. Pancks",
       "observed_line_number": null,
       "line_diff": null,
       "line_number_penalty": 0.0,

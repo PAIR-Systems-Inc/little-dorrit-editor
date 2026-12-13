@@ -67,20 +67,6 @@
       "fp": 0.0,
       "fn": 0.0,
       "type": "punctuation",
-      "original_text": "stand-still to",
-      "corrected_text": "stand-still; to",
-      "observed_line_number": 16,
-      "line_diff": 0,
-      "line_number_penalty": 0.0,
-      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation,\" so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth intends to change the punctuation immediately following \u201cstand-still\u201d from a comma to a semicolon (i.e., the correct output should have \u201cstand-still;\u201d). The predicted edit applies the same core change by producing \u201cstand-still;\u201d (with additional surrounding context \u201cto\u201d). Although the predicted original_text omits the comma shown in the ground truth original_text, the essential intended correction\u2014having a semicolon after \u201cstand-still\u201d\u2014is correctly captured."
-    },
-    {
-      "observed_edit_num": 5,
-      "expected_edit_num": 5,
-      "tp": 1.0,
-      "fp": 0.0,
-      "fn": 0.0,
-      "type": "punctuation",
       "original_text": "view by",
       "corrected_text": "view, by",
       "observed_line_number": 16,
@@ -89,7 +75,7 @@
       "judgement": "1) Edit Type Accuracy: The predicted edit type is \"punctuation,\" which matches the ground truth exactly.\n\n2) Text Content Accuracy: The ground truth change is adding a comma after the word \"view\" (\"view\" \u2192 \"view,\"). The prediction expands the span to include the following word (\"view by\" \u2192 \"view, by\"), but it still performs the same core punctuation change: inserting a comma immediately after \"view.\" This preserves the essential intended correction.\n\nTherefore, both the edit type and the core textual change match the ground truth intention."
     },
     {
-      "observed_edit_num": 6,
+      "observed_edit_num": 5,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -103,7 +89,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 7,
+      "observed_edit_num": 6,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -117,7 +103,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 8,
+      "observed_edit_num": 7,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -131,7 +117,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 9,
+      "observed_edit_num": 8,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -145,7 +131,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 10,
+      "observed_edit_num": 9,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -154,6 +140,20 @@
       "original_text": "it to",
       "corrected_text": "it; to",
       "observed_line_number": 15,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False positive: no matching ground truth edit found"
+    },
+    {
+      "observed_edit_num": 10,
+      "expected_edit_num": null,
+      "tp": 0.0,
+      "fp": 1.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "stand-still to",
+      "corrected_text": "stand-still; to",
+      "observed_line_number": 16,
       "line_diff": null,
       "line_number_penalty": 0.0,
       "judgement": "False positive: no matching ground truth edit found"
@@ -174,7 +174,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 6,
+      "expected_edit_num": 5,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -188,7 +188,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 7,
+      "expected_edit_num": 6,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -202,7 +202,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 8,
+      "expected_edit_num": 7,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -216,7 +216,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 9,
+      "expected_edit_num": 8,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -230,13 +230,27 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 10,
+      "expected_edit_num": 9,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
       "type": "punctuation",
       "original_text": "it,",
       "corrected_text": "it;",
+      "observed_line_number": null,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False negative: ground truth edit not found in prediction"
+    },
+    {
+      "observed_edit_num": null,
+      "expected_edit_num": 10,
+      "tp": 0.0,
+      "fp": 0.0,
+      "fn": 1.0,
+      "type": "punctuation",
+      "original_text": "stand-still,",
+      "corrected_text": "stand-still;",
       "observed_line_number": null,
       "line_diff": null,
       "line_number_penalty": 0.0,

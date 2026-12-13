@@ -6,17 +6,31 @@
   "details": [
     {
       "observed_edit_num": 0,
-      "expected_edit_num": 0,
-      "tp": 1.0,
-      "fp": 0.0,
+      "expected_edit_num": null,
+      "tp": 0.0,
+      "fp": 1.0,
       "fn": 0.0,
       "type": "punctuation",
       "original_text": "Sun and Shadow,",
       "corrected_text": "Sun and Shadow.",
       "observed_line_number": 0,
-      "line_diff": 0,
+      "line_diff": null,
       "line_number_penalty": 0.0,
-      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth intends to make the title end with a period (\"Sun and Shadow\" \u2192 \"Sun and Shadow.\"). The prediction also results in the same corrected text ending with a period (\"Sun and Shadow,\" \u2192 \"Sun and Shadow.\"). Although the predicted original text includes a comma that is not present in the ground truth original, the core intended correction\u2014ensuring the phrase ends with a period\u2014is correctly captured."
+      "judgement": "False positive: no matching ground truth edit found"
+    },
+    {
+      "observed_edit_num": null,
+      "expected_edit_num": 0,
+      "tp": 0.0,
+      "fp": 0.0,
+      "fn": 1.0,
+      "type": "punctuation",
+      "original_text": "Sun and Shadow",
+      "corrected_text": "Sun and Shadow.",
+      "observed_line_number": null,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False negative: ground truth edit not found in prediction"
     }
   ]
 }

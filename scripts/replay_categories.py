@@ -39,20 +39,16 @@ def metrics(details):
     }
 
 
-def replay_page(page, reference, prediction, archived, reviews, log):
+def recover_judgments(page, reference, prediction, archived):
     # Historical matching was greedy. Reconstruct its decisions in order.
     # The archived edit indices are positions after grouping, not input indices.
-    ids = {
-        reference_key(edit.model_dump()): f"{page}-{i:02}"
-        for i, edit in enumerate(reference.edits, 1)
-    }
-    if len(ids) != len(reference.edits):
-        raise ValueError(f"Ambiguous reference on {page}")
     hits = deque(d for d in archived if d["tp"])
     saved = {}
 
     def historical(gt, pred):
         key = reference_key(gt)
+        if key in saved:
+            raise ValueError(f"Ambiguous reference on {page}")
         hit = hits[0] if hits else None
         if (
             hit
@@ -66,10 +62,22 @@ def replay_page(page, reference, prediction, archived, reviews, log):
             saved[key] = {"is_correct": False}
         return saved[key]
 
-    strict = EditAnnotation.model_validate(reference.model_dump())
-    baseline = score_matches(strict, prediction, historical)
+    baseline = score_matches(reference, prediction, historical)
     if hits or [d.model_dump(mode="json") for d in baseline] != archived:
         raise ValueError(f"Cannot reproduce archived matches on {page}")
+
+    return saved
+
+
+def replay_page(page, reference, prediction, archived, reviews, log):
+    ids = {
+        reference_key(edit.model_dump()): f"{page}-{i:02}"
+        for i, edit in enumerate(reference.edits, 1)
+    }
+    if len(ids) != len(reference.edits):
+        raise ValueError(f"Ambiguous reference on {page}")
+    strict = EditAnnotation.model_validate(reference.model_dump())
+    saved = recover_judgments(page, strict, prediction, archived)
 
     def reviewed(gt, pred):
         key = reference_key(gt)
@@ -87,15 +95,8 @@ def replay_page(page, reference, prediction, archived, reviews, log):
     ]
 
 
-def main():
-    models = read_json(REVIEW / "baseline_results.json")
+def load_snapshot(models):
     rubric = read_json(REVIEW / "rubric.json")
-    decisions = read_json(REVIEW / "content.json")
-    reviews = {(d["reference"], *text_pair(d)): d for d in decisions}
-    if len(reviews) != len(decisions) or any(
-        type(d["is_correct"]) is not bool for d in decisions
-    ):
-        raise ValueError("Duplicate or invalid content review")
     paths = read_json(REVIEW / "runs.json")
     runs = {(model, page, date): Path(path) for model, page, date, path in paths}
     published = [
@@ -128,6 +129,18 @@ def main():
             zip(published, executor.map(load_run, published), strict=True)
         )
 
+    return references, predictions
+
+
+def main():
+    models = read_json(REVIEW / "baseline_results.json")
+    decisions = read_json(REVIEW / "content.json")
+    reviews = {(d["reference"], *text_pair(d)): d for d in decisions}
+    if len(reviews) != len(decisions) or any(
+        type(d["is_correct"]) is not bool for d in decisions
+    ):
+        raise ValueError("Duplicate or invalid content review")
+    references, predictions = load_snapshot(models)
     rows, ledger = [], []
     for model in models:
         mid = model["model_id"]

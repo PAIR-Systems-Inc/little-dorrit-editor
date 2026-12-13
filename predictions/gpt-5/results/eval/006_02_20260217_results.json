@@ -25,20 +25,6 @@
       "fp": 0.0,
       "fn": 0.0,
       "type": "punctuation",
-      "original_text": "said,when",
-      "corrected_text": "said, when",
-      "observed_line_number": 23,
-      "line_diff": 0,
-      "line_number_penalty": 0.0,
-      "judgement": "The predicted edit correctly identifies the type as 'punctuation', which matches the ground truth edit type. For text content accuracy, the ground truth changes 'said when' to 'said, when', indicating the insertion of a comma between 'said' and 'when'. The predicted edit starts with 'said,when' and changes it to 'said, when'. Despite the initial lack of a space after the comma in the original text of the predicted edit, the core change\u2014introducing a space after the comma\u2014is correctly captured, aligning the original and corrected texts with the ground truth intention. Therefore, both criteria for edit type and text content are met, resulting in a correct evaluation."
-    },
-    {
-      "observed_edit_num": 2,
-      "expected_edit_num": 2,
-      "tp": 1.0,
-      "fp": 0.0,
-      "fn": 0.0,
-      "type": "punctuation",
       "original_text": "said",
       "corrected_text": "said,",
       "observed_line_number": 25,
@@ -47,8 +33,8 @@
       "judgement": "The predicted edit matches the ground truth edit on both key criteria. Firstly, the edit type is 'punctuation' for both the ground truth and the prediction, which means the intended change involves adjusting punctuation and they match on this aspect. Secondly, the text content accuracy is maintained as the core change identified in both the ground truth and the prediction is the addition of a comma after the word 'said', changing it from 'said' to 'said,'. Both the ground truth and predicted text indicate the same transformation, and thus the essential edit is correctly captured. Since both criteria are satisfied, the prediction is accurate."
     },
     {
-      "observed_edit_num": 3,
-      "expected_edit_num": 3,
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
@@ -61,7 +47,7 @@
       "judgement": "The predicted edit correctly matches the ground truth edit in both criteria. \n\n1. **Edit Type Accuracy**: The edit type in the predicted edit is 'punctuation', which aligns perfectly with the ground truth edit type of 'punctuation'. Thus, the edit type requirement is satisfied.\n\n2. **Text Content Accuracy**: The essential change in the ground truth is the insertion of a comma after 'Clennam', changing 'Clennam in' to 'Clennam, in'. The predicted edit captures this core change by altering 'Clennam' to 'Clennam,'. While the predicted edit does not mention 'in', it correctly identifies the essential punctuation change. Therefore, the text content change is accurately captured.\n\nIn conclusion, as both the edit type and the core textual change are correctly addressed by the prediction, the edit is considered accurate."
     },
     {
-      "observed_edit_num": 4,
+      "observed_edit_num": 3,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -75,7 +61,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 5,
+      "observed_edit_num": 4,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -89,8 +75,22 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
+      "observed_edit_num": 5,
+      "expected_edit_num": null,
+      "tp": 0.0,
+      "fp": 1.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "said,when",
+      "corrected_text": "said, when",
+      "observed_line_number": 23,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False positive: no matching ground truth edit found"
+    },
+    {
       "observed_edit_num": null,
-      "expected_edit_num": 4,
+      "expected_edit_num": 3,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -104,7 +104,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 5,
+      "expected_edit_num": 4,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -118,7 +118,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 6,
+      "expected_edit_num": 5,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -132,13 +132,27 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 7,
+      "expected_edit_num": 6,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
       "type": "punctuation",
       "original_text": "about and",
       "corrected_text": "about, and",
+      "observed_line_number": null,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False negative: ground truth edit not found in prediction"
+    },
+    {
+      "observed_edit_num": null,
+      "expected_edit_num": 7,
+      "tp": 0.0,
+      "fp": 0.0,
+      "fn": 1.0,
+      "type": "punctuation",
+      "original_text": "said when",
+      "corrected_text": "said, when",
       "observed_line_number": null,
       "line_diff": null,
       "line_number_penalty": 0.0,

@@ -24,20 +24,6 @@
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
-      "type": "punctuation",
-      "original_text": "that boiling-over",
-      "corrected_text": "that\u2014boiling-over",
-      "observed_line_number": 11,
-      "line_diff": 0,
-      "line_number_penalty": 0.0,
-      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation,\" so the type matches.\n\n2) Text Content Accuracy: The ground truth correction changes the punctuation between \"that\" and \"boiling\" from a hyphen to an em dash (\"that-boiling\" \u2192 \"that\u2014boiling\"). The predicted edit likewise introduces an em dash after \"that\" (\"that boiling-over\" \u2192 \"that\u2014boiling-over\"). Although the prediction includes extra surrounding text (\"-over\") and represents the original as having a space rather than a hyphen, it still captures the core intended change: an em dash is inserted between \"that\" and \"boiling\" (i.e., \"that\u2014boiling...\"). Therefore, the essential correction aligns with the ground truth\u2019s intention."
-    },
-    {
-      "observed_edit_num": 2,
-      "expected_edit_num": 2,
-      "tp": 1.0,
-      "fp": 0.0,
-      "fn": 0.0,
       "type": "italicize",
       "original_text": "him",
       "corrected_text": "*him*",
@@ -47,8 +33,8 @@
       "judgement": "1) Edit Type Accuracy: The predicted edit type is \"italicize,\" which matches the ground truth exactly.\n\n2) Text Content Accuracy: The ground truth indicates that the word \"him\" should be italicized (same textual content, formatting change only). The prediction represents this by changing the corrected_text to \"*him*\", which is a common markup for italics while keeping the core word unchanged. This captures the essential intended change (apply italics to \"him\")."
     },
     {
-      "observed_edit_num": 3,
-      "expected_edit_num": 3,
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
@@ -61,8 +47,8 @@
       "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as \"punctuation,\" so the type matches exactly. 2) Text Content Accuracy: Both specify the same original segment \"now I\" and the same correction \"now, I,\" inserting a comma after \"now.\" The core intended change is identical."
     },
     {
-      "observed_edit_num": 4,
-      "expected_edit_num": 4,
+      "observed_edit_num": 3,
+      "expected_edit_num": 3,
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
@@ -75,7 +61,7 @@
       "judgement": "1) Edit Type Accuracy: Both ground truth and prediction specify a \"replacement\" edit type, so the type matches exactly.\n2) Text Content Accuracy: Both replace the same original text \"authorize\" with the same corrected text \"authorise\". The core change (American to British spelling) is captured identically. Therefore, the predicted edit matches the ground truth intention."
     },
     {
-      "observed_edit_num": 5,
+      "observed_edit_num": 4,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -89,7 +75,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 6,
+      "observed_edit_num": 5,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -103,7 +89,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 7,
+      "observed_edit_num": 6,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -112,6 +98,20 @@
       "original_text": "dryest",
       "corrected_text": "driest",
       "observed_line_number": 6,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False positive: no matching ground truth edit found"
+    },
+    {
+      "observed_edit_num": 7,
+      "expected_edit_num": null,
+      "tp": 0.0,
+      "fp": 1.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "that boiling-over",
+      "corrected_text": "that\u2014boiling-over",
+      "observed_line_number": 11,
       "line_diff": null,
       "line_number_penalty": 0.0,
       "judgement": "False positive: no matching ground truth edit found"
@@ -132,7 +132,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 5,
+      "expected_edit_num": 4,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -146,13 +146,27 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 6,
+      "expected_edit_num": 5,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
       "type": "replacement",
       "original_text": "of the dryest snorts.",
       "corrected_text": "of the driest of snorts.",
+      "observed_line_number": null,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False negative: ground truth edit not found in prediction"
+    },
+    {
+      "observed_edit_num": null,
+      "expected_edit_num": 6,
+      "tp": 0.0,
+      "fp": 0.0,
+      "fn": 1.0,
+      "type": "punctuation",
+      "original_text": "that-boiling",
+      "corrected_text": "that\u2014boiling",
       "observed_line_number": null,
       "line_diff": null,
       "line_number_penalty": 0.0,

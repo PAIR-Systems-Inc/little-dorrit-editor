@@ -6,17 +6,17 @@
   "details": [
     {
       "observed_edit_num": 0,
-      "expected_edit_num": 0,
-      "tp": 1.0,
-      "fp": 0.0,
+      "expected_edit_num": null,
+      "tp": 0.0,
+      "fp": 1.0,
       "fn": 0.0,
       "type": "punctuation",
       "original_text": "highroad",
       "corrected_text": "high-road",
       "observed_line_number": 1,
-      "line_diff": 0,
+      "line_diff": null,
       "line_number_penalty": 0.0,
-      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation,\" so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth intends to hyphenate the phrase, changing \"high road\" to \"high-road.\" The prediction also results in \"high-road\" and captures the same core intention: introducing a hyphen to form the compound. Although the predicted original_text is \"highroad\" (no space) rather than \"high road\" (with a space), the essential correction\u2014producing the hyphenated form \"high-road\"\u2014is correctly captured."
+      "judgement": "False positive: no matching ground truth edit found"
     },
     {
       "observed_edit_num": 1,
@@ -48,7 +48,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 1,
+      "expected_edit_num": 0,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -62,7 +62,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 2,
+      "expected_edit_num": 1,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -76,7 +76,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 3,
+      "expected_edit_num": 2,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -90,7 +90,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 4,
+      "expected_edit_num": 3,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -104,13 +104,27 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 5,
+      "expected_edit_num": 4,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
       "type": "punctuation",
       "original_text": "Clennam in",
       "corrected_text": "Clennam, in",
+      "observed_line_number": null,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False negative: ground truth edit not found in prediction"
+    },
+    {
+      "observed_edit_num": null,
+      "expected_edit_num": 5,
+      "tp": 0.0,
+      "fp": 0.0,
+      "fn": 1.0,
+      "type": "punctuation",
+      "original_text": "high road",
+      "corrected_text": "high-road",
       "observed_line_number": null,
       "line_diff": null,
       "line_number_penalty": 0.0,

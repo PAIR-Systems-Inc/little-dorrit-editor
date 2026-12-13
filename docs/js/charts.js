@@ -92,7 +92,8 @@
         const limit = $("chart-count").value;
         const contenders = limit === "all" ? filtered : filtered.slice(0, Number(limit));
         const missing = contenders.filter(r => !priced(state.prices[r.modelId])).length;
-        let rows = contenders.map((r, index) => ({ ...r, chartRank: index + 1, price: state.prices[r.modelId] }));
+        const ranks = scoreRanks(contenders.map(row => row[selectedMetric]));
+        let rows = contenders.map(r => ({ ...r, chartRank: ranks.get(r[selectedMetric]), price: state.prices[r.modelId] }));
         if (state.view !== "performance") rows = rows.filter(r => priced(r.price));
         let overBudget = 0;
         const budget = $("chart-budget");
@@ -162,7 +163,7 @@
         }).join("");
         svg += "</svg>";
         const sidebar = `<aside class="frontier-sidebar"><h3>On the frontier</h3><p>No displayed model is both cheaper and at least as accurate, or more accurate at the same price.</p>${efficient.map(row => `<button type="button" class="frontier-item" data-model="${esc(row.modelId)}"><strong>${esc(name(row))}${row.modelId.startsWith("or_") ? ' <span class="route-badge">OR</span>' : ''}</strong><span>${money(cost(row))} · F1 ${row.f1Score.toFixed(4)}</span></button>`).join("")}</aside>`;
-        return `<div class="value-layout">${svg}${sidebar}</div><details class="chart-method"><summary>Inspect all ${rows.length} plotted models</summary>${rows.map((row, i) => `<div class="chart-row">${label(row, i + 1)}<span>F1 ${row.f1Score.toFixed(4)}</span><span class="chart-number">${money(cost(row))}</span></div>`).join("")}</details>`;
+        return `<div class="value-layout">${svg}${sidebar}</div><details class="chart-method"><summary>Inspect all ${rows.length} plotted models</summary>${rows.map(row => `<div class="chart-row">${label(row, row.chartRank)}<span>F1 ${row.f1Score.toFixed(4)}</span><span class="chart-number">${money(cost(row))}</span></div>`).join("")}</details>`;
     }
     function render() {
         const view = state.view;
@@ -183,7 +184,12 @@
         const { rows, missing, total, overBudget } = pickRows();
         const top = rows[0];
         let summary = `${rows.length} of ${total} matching models`;
-        if (isPerformance && top) summary += ` · <strong>${esc(name(top))}</strong> leads on ${metric() === "f1Score" ? "F1" : metric()} with <strong>${top[metric()].toFixed(4)}</strong>`;
+        if (isPerformance && top) {
+            const leaders = rows.filter(row => row.chartRank === 1);
+            const names = leaders.length > 3 ? `${leaders.length} models` : leaders.map(row => esc(name(row))).join(" &amp; ");
+            const verb = leaders.length > 1 ? "tie for first" : "leads";
+            summary += ` · <strong>${names}</strong> ${verb} on ${metric() === "f1Score" ? "F1" : metric()} with <strong>${top[metric()].toFixed(4)}</strong>`;
+        }
         if (!isPerformance) summary += `${missing ? ` · ${missing} without verified pricing omitted` : ""}${overBudget ? ` · ${overBudget} above price ceiling` : ""}`;
         if (isValue && rows.length) summary += ` · <strong>${pareto(rows, cost).length} on the frontier</strong>`;
         $("chart-summary").innerHTML = summary;

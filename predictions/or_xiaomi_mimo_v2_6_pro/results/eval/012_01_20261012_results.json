@@ -53,20 +53,6 @@
       "fp": 0.0,
       "fn": 0.0,
       "type": "punctuation",
-      "original_text": "it to",
-      "corrected_text": "it; to",
-      "observed_line_number": 15,
-      "line_diff": 0,
-      "line_number_penalty": 0.0,
-      "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation,\" so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth changes the punctuation immediately after \"it\" from a comma to a semicolon (\"it,\" \u2192 \"it;\"). The prediction expresses the same core change but includes extra following context (\"to\"): \"it to\" \u2192 \"it; to\". Even though the predicted original_text omits the comma shown in the ground truth, the essential intended correction\u2014placing a semicolon after \"it\"\u2014is captured. Therefore the prediction matches the ground truth\u2019s core punctuation change."
-    },
-    {
-      "observed_edit_num": 4,
-      "expected_edit_num": 4,
-      "tp": 1.0,
-      "fp": 0.0,
-      "fn": 0.0,
-      "type": "punctuation",
       "original_text": "motionless when",
       "corrected_text": "motionless, when",
       "observed_line_number": 15,
@@ -75,8 +61,8 @@
       "judgement": "1) Edit Type Accuracy: The ground truth edit type is \"punctuation\" and the predicted edit type is also \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change inserts a comma after the word \"motionless\" (\"motionless\" \u2192 \"motionless,\"). The prediction applies the same core change, inserting a comma after \"motionless\" within a larger context (\"motionless when\" \u2192 \"motionless, when\"). This captures the essential punctuation correction intended by the ground truth."
     },
     {
-      "observed_edit_num": 5,
-      "expected_edit_num": 5,
+      "observed_edit_num": 4,
+      "expected_edit_num": 4,
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
@@ -89,7 +75,7 @@
       "judgement": "1) Edit Type Accuracy: Both ground truth and predicted edit are labeled as \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is adding a comma after the word \"view\" (\"view\" \u2192 \"view,\"). The prediction applies the same core punctuation change in a slightly larger context (\"view by\" \u2192 \"view, by\"), which still places the comma immediately after \"view\". This captures the essential intended edit."
     },
     {
-      "observed_edit_num": 6,
+      "observed_edit_num": 5,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -103,7 +89,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 7,
+      "observed_edit_num": 6,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -117,7 +103,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 8,
+      "observed_edit_num": 7,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -126,6 +112,20 @@
       "original_text": "liege lord",
       "corrected_text": "liege-lord",
       "observed_line_number": 25,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False positive: no matching ground truth edit found"
+    },
+    {
+      "observed_edit_num": 8,
+      "expected_edit_num": null,
+      "tp": 0.0,
+      "fp": 1.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "it to",
+      "corrected_text": "it; to",
+      "observed_line_number": 15,
       "line_diff": null,
       "line_number_penalty": 0.0,
       "judgement": "False positive: no matching ground truth edit found"
@@ -160,7 +160,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 6,
+      "expected_edit_num": 5,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -174,7 +174,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 7,
+      "expected_edit_num": 6,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -188,7 +188,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 8,
+      "expected_edit_num": 7,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -202,13 +202,27 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 9,
+      "expected_edit_num": 8,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
       "type": "replacement",
       "original_text": "liege-lord",
       "corrected_text": "liege lord",
+      "observed_line_number": null,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False negative: ground truth edit not found in prediction"
+    },
+    {
+      "observed_edit_num": null,
+      "expected_edit_num": 9,
+      "tp": 0.0,
+      "fp": 0.0,
+      "fn": 1.0,
+      "type": "punctuation",
+      "original_text": "it,",
+      "corrected_text": "it;",
       "observed_line_number": null,
       "line_diff": null,
       "line_number_penalty": 0.0,

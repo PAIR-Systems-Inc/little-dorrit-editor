@@ -38,20 +38,6 @@
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
-      "type": "insertion",
-      "original_text": "",
-      "corrected_text": "indeed",
-      "observed_line_number": 27,
-      "line_diff": 0,
-      "line_number_penalty": 0.0,
-      "judgement": "1. Edit Type Accuracy: The ground truth edit is an \"insertion,\" and the predicted edit is also an \"insertion,\" so the type matches exactly.\n\n2. Text Content Accuracy: The ground truth change is inserting the word \"indeed\" into the phrase \"as she did\" to make it \"as indeed she did.\" The prediction identifies \"indeed\" as the inserted text. Although it does not include the surrounding context (i.e., it leaves \"original_text\" empty rather than specifying \"as she did\" \u2192 \"as indeed she did\"), it still captures the core intended change: adding \"indeed.\" Therefore, the text content matches the essential correction."
-    },
-    {
-      "observed_edit_num": 3,
-      "expected_edit_num": 3,
-      "tp": 1.0,
-      "fp": 0.0,
-      "fn": 0.0,
       "type": "punctuation",
       "original_text": "length",
       "corrected_text": "length,",
@@ -61,8 +47,8 @@
       "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation,\" so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is inserting a comma after the word \"length\" in the phrase \"length said\" \u2192 \"length, said.\" The predicted edit \"length\" \u2192 \"length,\" captures the same essential punctuation insertion (a comma immediately after \"length\"). Although it omits the following word \"said\" as context, it still reflects the core intended correction."
     },
     {
-      "observed_edit_num": 4,
-      "expected_edit_num": 4,
+      "observed_edit_num": 3,
+      "expected_edit_num": 3,
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
@@ -73,6 +59,34 @@
       "line_diff": 0,
       "line_number_penalty": 0.0,
       "judgement": "1) Edit Type Accuracy: Both the ground truth and the prediction label the change as a \"replacement,\" so the edit type matches.\n\n2) Text Content Accuracy: The ground truth replaces \"I hope so\" with \"I hoped so,\" which is specifically changing the verb form \"hope\" \u2192 \"hoped\" within that phrase. The predicted edit captures exactly this core change (\"hope\" \u2192 \"hoped\"). Although it provides less surrounding context (only the single word rather than the full phrase), it still reflects the essential intended correction."
+    },
+    {
+      "observed_edit_num": 4,
+      "expected_edit_num": null,
+      "tp": 0.0,
+      "fp": 1.0,
+      "fn": 0.0,
+      "type": "insertion",
+      "original_text": "",
+      "corrected_text": "indeed",
+      "observed_line_number": 27,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False positive: no matching ground truth edit found"
+    },
+    {
+      "observed_edit_num": null,
+      "expected_edit_num": 4,
+      "tp": 0.0,
+      "fp": 0.0,
+      "fn": 1.0,
+      "type": "insertion",
+      "original_text": "as she did",
+      "corrected_text": "as indeed she did",
+      "observed_line_number": null,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False negative: ground truth edit not found in prediction"
     }
   ]
 }

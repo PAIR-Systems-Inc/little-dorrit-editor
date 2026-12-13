@@ -50,6 +50,27 @@ original result against that snapshot, reuses
 existing judgments for canonical matches and uses the frozen content reviews
 for newly eligible ones. Outputs stay in the private review directory.
 
+## Consistent content judgments
+
+Run the benchmark from the repository root. After checking the submitted
+category, the grader looks up the reference image, line, canonical type,
+reference texts and submitted before/after texts in `data/eval/content.sqlite3`.
+The same verdict applies across models and accepted labels. Each submission
+keeps its own line penalty. For previously unseen text, the first valid verdict
+saved by a worker wins. Concurrent requests may reach the judge before that
+first write. Sample pages and standalone evaluations bypass this cache.
+
+To reproduce the consistency review, keep the category-adjusted snapshot as
+`data/eval/content_review/baseline_results.json` with the corresponding
+category review manifest and rubric. Run `python -m scripts.replay_content`.
+It verifies the original results and writes `cases.json` with no model names or
+counts. Review each case against its reference and save the same records with
+boolean `is_correct` and a short `reasoning` string in `decisions.json`.
+Rerunning applies the decisions to all occurrences and writes a private
+comparison, change log, review table and revised results. It also seeds the
+cache with those decisions and preserves each undisputed historical verdict.
+These outputs contain private benchmark data and remain outside Git.
+
 ## Accessing Evaluation Data
 
 For legitimate evaluation purposes, please contact the project maintainers to

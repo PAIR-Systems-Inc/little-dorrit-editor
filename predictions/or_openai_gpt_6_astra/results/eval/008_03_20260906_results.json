@@ -11,6 +11,20 @@
       "fp": 0.0,
       "fn": 0.0,
       "type": "punctuation",
+      "original_text": "Loose",
+      "corrected_text": "Loose.",
+      "observed_line_number": 0,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "The complete change is present. Only unchanged context differs."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "punctuation",
       "original_text": "dull",
       "corrected_text": "dull,",
       "observed_line_number": 1,
@@ -19,8 +33,8 @@
       "judgement": "1. Edit Type Accuracy: Both ground truth and prediction label the edit as \"punctuation,\" so the type matches exactly.\n\n2. Text Content Accuracy: The ground truth intends to insert a comma after the word \"dull\" (changing \"dull autumn\" to \"dull, autumn\"). The prediction captures the same core change by changing \"dull\" to \"dull,\". Although it omits the following word \"autumn\" from the span, it still represents the essential punctuation insertion at the correct location (after \"dull\"). Therefore, the predicted edit matches the ground truth\u2019s intention."
     },
     {
-      "observed_edit_num": 1,
-      "expected_edit_num": 1,
+      "observed_edit_num": 2,
+      "expected_edit_num": 2,
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
@@ -33,8 +47,8 @@
       "judgement": "Edit Type Accuracy: The ground truth and prediction both specify a \"replacement\" edit type, so the type matches exactly. Text Content Accuracy: Both edits replace the original text \"Saone\" with the corrected text \"Sa\u00f4ne\" (adding the circumflex over the 'o'), matching the core intended change precisely. Therefore, the predicted edit correctly captures the ground truth intention."
     },
     {
-      "observed_edit_num": 2,
-      "expected_edit_num": 2,
+      "observed_edit_num": 3,
+      "expected_edit_num": 3,
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
@@ -47,8 +61,8 @@
       "judgement": "Edit Type Accuracy: The ground truth edit type is \"replacement\" and the predicted edit type is also \"replacement\", so the types match exactly.\n\nText Content Accuracy: Both edits replace \"Saone\" with \"Sa\u00f4ne\" (adding the circumflex over the o). The original_text and corrected_text match the ground truth\u2019s intended core change exactly. Therefore, the prediction captures the essential correction."
     },
     {
-      "observed_edit_num": 3,
-      "expected_edit_num": 3,
+      "observed_edit_num": 4,
+      "expected_edit_num": 4,
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
@@ -61,8 +75,8 @@
       "judgement": "1) Edit Type Accuracy: Both ground truth and prediction are labeled as \"punctuation\", so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is inserting a comma after \"man\" in the phrase \"man slowly\" \u2192 \"man, slowly\". The prediction captures the same core change by editing \"man\" \u2192 \"man,\". Although it omits the following word \"slowly\" from the edit span, it still correctly represents the essential punctuation insertion at the correct location."
     },
     {
-      "observed_edit_num": 4,
-      "expected_edit_num": 4,
+      "observed_edit_num": 5,
+      "expected_edit_num": 5,
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
@@ -75,8 +89,8 @@
       "judgement": "1) Edit Type Accuracy: Both ground truth and prediction label the change as \"punctuation,\" so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change inserts a comma after the word \"Chalons\" in the phrase \"Chalons was\" \u2192 \"Chalons, was.\" The predicted edit \"Chalons\" \u2192 \"Chalons,\" captures the same core punctuation change (adding a comma immediately after \"Chalons\"). Although it omits the following word \"was\" as context, it still reflects the essential intended correction."
     },
     {
-      "observed_edit_num": 5,
-      "expected_edit_num": 5,
+      "observed_edit_num": 6,
+      "expected_edit_num": 6,
       "tp": 1.0,
       "fp": 0.0,
       "fn": 0.0,
@@ -89,7 +103,7 @@
       "judgement": "Exact before and after text"
     },
     {
-      "observed_edit_num": 6,
+      "observed_edit_num": 7,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -103,7 +117,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 7,
+      "observed_edit_num": 8,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -112,20 +126,6 @@
       "original_text": "trees",
       "corrected_text": "trees,",
       "observed_line_number": 6,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False positive: no matching ground truth edit found"
-    },
-    {
-      "observed_edit_num": 8,
-      "expected_edit_num": null,
-      "tp": 0.0,
-      "fp": 1.0,
-      "fn": 0.0,
-      "type": "punctuation",
-      "original_text": "Loose",
-      "corrected_text": "Loose.",
-      "observed_line_number": 0,
       "line_diff": null,
       "line_number_penalty": 0.0,
       "judgement": "False positive: no matching ground truth edit found"
@@ -143,20 +143,6 @@
       "line_diff": null,
       "line_number_penalty": 0.0,
       "judgement": "False positive: no matching ground truth edit found"
-    },
-    {
-      "observed_edit_num": null,
-      "expected_edit_num": 6,
-      "tp": 0.0,
-      "fp": 0.0,
-      "fn": 1.0,
-      "type": "punctuation",
-      "original_text": "Let Loose",
-      "corrected_text": "Let Loose.",
-      "observed_line_number": null,
-      "line_diff": null,
-      "line_number_penalty": 0.0,
-      "judgement": "False negative: ground truth edit not found in prediction"
     },
     {
       "observed_edit_num": null,

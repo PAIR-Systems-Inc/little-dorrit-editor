@@ -2,6 +2,15 @@
 let leaderboardData = [];
 let performanceTable = null;
 
+// Rank by the unrounded score, independent of the table's current column sort.
+function scoreRanks(scores) {
+    const ranks = new Map();
+    scores.slice().sort((a, b) => b - a).forEach((score, index) => {
+        if (!ranks.has(score)) ranks.set(score, index + 1);
+    });
+    return ranks;
+}
+
 function escapeHtml(value) {
     return String(value)
         .replaceAll("&", "&amp;")
@@ -681,8 +690,9 @@ document.addEventListener("DOMContentLoaded", async function() {
 
     // Format the data for the leaderboard table
     if (results && results.length > 0) {
-        leaderboardData = results.map((model, index) => ({
-            rank: index + 1, // Assign rank based on sorted order
+        const ranks = scoreRanks(results.map(model => model.f1_score));
+        leaderboardData = results.map(model => ({
+            rank: ranks.get(model.f1_score),
             modelId: model.model_id || model.model_name, // Use model_id as primary key
             model: model.model_name,
             modelDisplaySuffix: model.display_suffix || "",
@@ -714,34 +724,26 @@ document.addEventListener("DOMContentLoaded", async function() {
             });
         }, 1000); // Slight delay to let the table render first
 
-        // Update metrics dynamically
-        if (results.length > 0) {
-            document.getElementById("metrics").hidden = false;
-            // Find top model (first in sorted results by F1 score)
-            const topModel = results[0];
-            document.getElementById("top-model").textContent = getModelDisplayName(topModel).replace(/\s*\(OR\)/g, "");
-            setMetricModel("top-model-name", topModel, `${topModel.vendor || "Overall"} · F1 leader`);
-
-            // Find model with best F1 score
-            const bestF1Index = results.reduce((maxIndex, model, currentIndex, arr) =>
-                model.f1_score > arr[maxIndex].f1_score ? currentIndex : maxIndex, 0);
-            const bestF1Model = results[bestF1Index];
-            document.getElementById("best-f1-score").textContent = bestF1Model.f1_score.toFixed(4);
-            setMetricModel("best-f1-model", bestF1Model);
-
-            // Find model with best precision
-            const bestPrecisionIndex = results.reduce((maxIndex, model, currentIndex, arr) =>
-                model.precision > arr[maxIndex].precision ? currentIndex : maxIndex, 0);
-            const bestPrecisionModel = results[bestPrecisionIndex];
-            document.getElementById("best-precision").textContent = bestPrecisionModel.precision.toFixed(4);
-            setMetricModel("best-precision-model", bestPrecisionModel);
-
-            // Find model with best recall
-            const bestRecallIndex = results.reduce((maxIndex, model, currentIndex, arr) =>
-                model.recall > arr[maxIndex].recall ? currentIndex : maxIndex, 0);
-            const bestRecallModel = results[bestRecallIndex];
-            document.getElementById("best-recall").textContent = bestRecallModel.recall.toFixed(4);
-            setMetricModel("best-recall-model", bestRecallModel);
+        document.getElementById("metrics").hidden = false;
+        for (const [field, valueId, modelId] of [
+            ["f1_score", "best-f1-score", "best-f1-model"],
+            ["precision", "best-precision", "best-precision-model"],
+            ["recall", "best-recall", "best-recall-model"],
+        ]) {
+            const best = Math.max(...results.map(row => row[field]));
+            const leaders = results.filter(row => row[field] === best);
+            const names = leaders.map(row => getModelDisplayName(row).replace(/\s*\(OR\)/g, ""));
+            const tied = leaders.length > 1;
+            const label = names.length > 3 ? `${names.length} models tied` : names.join(" & ");
+            document.getElementById(valueId).textContent = best.toFixed(4);
+            if (tied) document.getElementById(modelId).textContent = label;
+            else setMetricModel(modelId, leaders[0]);
+            if (field === "f1_score") {
+                document.getElementById("top-model-title").textContent = tied ? "Top Models" : "Top Model";
+                document.getElementById("top-model").textContent = label;
+                if (tied) document.getElementById("top-model-name").textContent = "Tied for first on F1";
+                else setMetricModel("top-model-name", leaders[0], `${leaders[0].vendor || "Overall"} · F1 leader`);
+            }
         }
     }
 
@@ -832,7 +834,6 @@ function applyFilters() {
 
 function recalcRanks() {
     const rows = leaderboardTable.getRows("active");
-    rows.forEach((row, i) => {
-        row.update({ rank: i + 1 });
-    });
+    const ranks = scoreRanks(rows.map(row => row.getData().f1Score));
+    rows.forEach(row => row.update({ rank: ranks.get(row.getData().f1Score) }));
 }

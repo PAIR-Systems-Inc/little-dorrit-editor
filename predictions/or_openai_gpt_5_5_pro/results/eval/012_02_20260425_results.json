@@ -104,20 +104,6 @@
     },
     {
       "observed_edit_num": 7,
-      "expected_edit_num": 7,
-      "tp": 1.0,
-      "fp": 0.0,
-      "fn": 0.0,
-      "type": "punctuation",
-      "original_text": "existence is",
-      "corrected_text": "existence; is",
-      "observed_line_number": 18,
-      "line_diff": 0,
-      "line_number_penalty": 0.0,
-      "judgement": "1) Edit Type Accuracy: Both the ground truth and the prediction label the edit as \"punctuation,\" so the type matches exactly.\n\n2) Text Content Accuracy: The ground truth change is specifically to replace the comma after \"existence\" with a semicolon (\"existence,\" \u2192 \"existence;\"). The predicted edit applies a semicolon immediately after \"existence\" (\"existence is\" \u2192 \"existence; is\"), which captures the same core intention: the punctuation following \"existence\" should be a semicolon rather than the original comma. The additional surrounding word (\"is\") is extra context and does not change the essential correction being made."
-    },
-    {
-      "observed_edit_num": 8,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -131,7 +117,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 9,
+      "observed_edit_num": 8,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -145,7 +131,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 10,
+      "observed_edit_num": 9,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -159,7 +145,7 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
-      "observed_edit_num": 11,
+      "observed_edit_num": 10,
       "expected_edit_num": null,
       "tp": 0.0,
       "fp": 1.0,
@@ -173,8 +159,22 @@
       "judgement": "False positive: no matching ground truth edit found"
     },
     {
+      "observed_edit_num": 11,
+      "expected_edit_num": null,
+      "tp": 0.0,
+      "fp": 1.0,
+      "fn": 0.0,
+      "type": "punctuation",
+      "original_text": "existence is",
+      "corrected_text": "existence; is",
+      "observed_line_number": 18,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False positive: no matching ground truth edit found"
+    },
+    {
       "observed_edit_num": null,
-      "expected_edit_num": 8,
+      "expected_edit_num": 7,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -188,7 +188,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 9,
+      "expected_edit_num": 8,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -202,7 +202,7 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 10,
+      "expected_edit_num": 9,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
@@ -216,13 +216,27 @@
     },
     {
       "observed_edit_num": null,
-      "expected_edit_num": 11,
+      "expected_edit_num": 10,
       "tp": 0.0,
       "fp": 0.0,
       "fn": 1.0,
       "type": "punctuation",
       "original_text": "stand-still,",
       "corrected_text": "stand-still;",
+      "observed_line_number": null,
+      "line_diff": null,
+      "line_number_penalty": 0.0,
+      "judgement": "False negative: ground truth edit not found in prediction"
+    },
+    {
+      "observed_edit_num": null,
+      "expected_edit_num": 11,
+      "tp": 0.0,
+      "fp": 0.0,
+      "fn": 1.0,
+      "type": "punctuation",
+      "original_text": "existence,",
+      "corrected_text": "existence;",
       "observed_line_number": null,
       "line_diff": null,
       "line_number_penalty": 0.0,
