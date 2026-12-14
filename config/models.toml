@@ -1172,6 +1172,21 @@ supports_temperature = false
 openrouter_reasoning = { enabled = true, exclude = false }
 openrouter_provider = { only = ["Tencent"], allow_fallbacks = false }
 
+["or_inkling_small"]
+endpoint = "https://openrouter.ai/api/v1"
+model_name = "thinkingmachines/inkling-small"
+api_key = "${OPEN_ROUTER_API_KEY}"
+logical_name = "Inkling Small"
+request_timeout_seconds = 900
+max_tokens = 65536
+image_max_bytes = 3930112
+stream_response = true
+supports_temperature = false
+supports_json_object_response = false
+reasoning_effort = "high"
+openrouter_reasoning = { exclude = false }
+openrouter_provider = { only = ["DeepInfra"], allow_fallbacks = false }
+
 ["or_inkling_2_small"]
 endpoint = "https://openrouter.ai/api/v1"
 model_name = "thinkingmachines/inkling-2-small"

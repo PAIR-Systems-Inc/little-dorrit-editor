@@ -799,6 +799,14 @@
     "display_suffix": "*",
     "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. Native reasoning enabled; provider does not expose an effort selector."
   },
+  "or_inkling_small": {
+    "vendor": "Thinking Machines Lab",
+    "release_date": "2026-07-30",
+    "release_source": "https://thinkingmachines.ai/news/inkling-small/",
+    "release_notes": "High reasoning effort via DeepInfra. Two-shot benchmark with three repeats and a 65,536-token output cap.",
+    "display_suffix": "*",
+    "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. High reasoning effort."
+  },
   "or_inkling_2_small": {
     "vendor": "Thinking Machines Lab",
     "release_date": "2026-11-05",

@@ -1,0 +1,64 @@
+{
+  "image": "004.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "replacement",
+      "original_text": "dine",
+      "corrected_text": "die",
+      "line_number": 28,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "Inkling Small",
+  "annotation_date": "2026-12-13T18:28:14.942208",
+  "verified": false,
+  "inference": {
+    "model_id": "or_inkling_small",
+    "model": "thinkingmachines/inkling-small",
+    "response_id": "gen-1797208053-napehICYHVEyVi1LaRA5",
+    "provider": "DeepInfra",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 42.688,
+    "usage": {
+      "input_tokens": 12762,
+      "output_tokens": 3971,
+      "total_tokens": 16733,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 12736,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 3910,
+      "answer_tokens": 61,
+      "provider_cost_usd": 0.0060505,
+      "raw": {
+        "completion_tokens": 3971,
+        "prompt_tokens": 12762,
+        "total_tokens": 16733,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 3910,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 12736,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.0060505,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0060505,
+          "upstream_inference_prompt_cost": 0.0012853,
+          "upstream_inference_completions_cost": 0.0047652
+        }
+      }
+    }
+  }
+}

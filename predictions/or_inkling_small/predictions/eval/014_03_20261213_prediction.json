@@ -1,0 +1,92 @@
+{
+  "image": "014.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "bed.",
+      "corrected_text": "bed,",
+      "line_number": 2,
+      "page": "003.png"
+    },
+    {
+      "type": "capitalization",
+      "original_text": "For",
+      "corrected_text": "for",
+      "line_number": 2,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "details",
+      "corrected_text": "details,",
+      "line_number": 4,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "too",
+      "corrected_text": "too,",
+      "line_number": 20,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "me,",
+      "corrected_text": "me;",
+      "line_number": 21,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "Inkling Small",
+  "annotation_date": "2026-12-13T18:28:21.929707",
+  "verified": false,
+  "inference": {
+    "model_id": "or_inkling_small",
+    "model": "thinkingmachines/inkling-small",
+    "response_id": "gen-1797208062-1gERNdzJdqJ8ie3Pc8ig",
+    "provider": "DeepInfra",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 40.476,
+    "usage": {
+      "input_tokens": 12914,
+      "output_tokens": 4349,
+      "total_tokens": 17263,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 12864,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 4100,
+      "answer_tokens": 249,
+      "provider_cost_usd": 0.0065277,
+      "raw": {
+        "completion_tokens": 4349,
+        "prompt_tokens": 12914,
+        "total_tokens": 17263,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 4100,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 12864,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.0065277,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0065277,
+          "upstream_inference_prompt_cost": 0.0013089,
+          "upstream_inference_completions_cost": 0.0052188
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "image": "010.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "capitalization",
+      "original_text": "they are to be married",
+      "corrected_text": "They are to be married",
+      "line_number": 9,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "Inkling Small",
+  "annotation_date": "2026-12-13T18:28:07.673879",
+  "verified": false,
+  "inference": {
+    "model_id": "or_inkling_small",
+    "model": "thinkingmachines/inkling-small",
+    "response_id": "gen-1797208047-mfupnhwl2bURueNG23nZ",
+    "provider": "DeepInfra",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 39.655,
+    "usage": {
+      "input_tokens": 12382,
+      "output_tokens": 3719,
+      "total_tokens": 16101,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 8896,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 3650,
+      "answer_tokens": 69,
+      "provider_cost_usd": 0.0069211,
+      "raw": {
+        "completion_tokens": 3719,
+        "prompt_tokens": 12382,
+        "total_tokens": 16101,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 3650,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 8896,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0.0069211,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0069211,
+          "upstream_inference_prompt_cost": 0.0024583,
+          "upstream_inference_completions_cost": 0.0044628
+        }
+      }
+    }
+  }
+}
