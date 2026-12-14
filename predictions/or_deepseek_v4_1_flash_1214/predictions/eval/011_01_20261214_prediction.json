@@ -1,0 +1,114 @@
+{
+  "image": "011.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "that in",
+      "line_number": 10,
+      "notes": null,
+      "original_text": "that, in",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "fancy whatever",
+      "line_number": 10,
+      "notes": null,
+      "original_text": "fancy, whatever",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "is now.\u201d \"Thank you,\"",
+      "line_number": 16,
+      "notes": null,
+      "original_text": "is now.\u201d",
+      "page": "003.png",
+      "type": "insertion"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "shore, and",
+      "line_number": 25,
+      "notes": null,
+      "original_text": "shore and",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "within-doors",
+      "line_number": 28,
+      "notes": null,
+      "original_text": "within doors",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "than",
+      "line_number": 33,
+      "notes": null,
+      "original_text": "that",
+      "page": "003.png",
+      "type": "replacement"
+    }
+  ],
+  "annotator": "DeepSeek V4.1 Flash 1214",
+  "annotation_date": "2026-12-14T08:02:58.232089",
+  "verified": false,
+  "inference": {
+    "model_id": "or_deepseek_v4_1_flash_1214",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "response_id": "gen-1797256946-K4l9ZZo7OH0ajDM6VhGe",
+    "provider": "Cloudflare",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 3,
+    "status": "success",
+    "elapsed_seconds": 35.444,
+    "usage": {
+      "input_tokens": 4580,
+      "output_tokens": 4207,
+      "total_tokens": 8787,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 3520,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 3711,
+      "answer_tokens": 496,
+      "provider_cost_usd": 0.00135216,
+      "raw": {
+        "completion_tokens": 4207,
+        "prompt_tokens": 4580,
+        "total_tokens": 8787,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 3711,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 3520,
+          "image_tokens": null,
+          "text_tokens": null,
+          "video_tokens": 0
+        },
+        "cost": 0.00135216,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.00135216,
+          "upstream_inference_prompt_cost": 9.006e-05,
+          "upstream_inference_completions_cost": 0.0012621
+        }
+      }
+    }
+  }
+}

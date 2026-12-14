@@ -1,0 +1,132 @@
+{
+  "image": "006.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "high-road",
+      "line_number": 1,
+      "notes": null,
+      "original_text": "high road",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "materials, costing",
+      "line_number": 3,
+      "notes": null,
+      "original_text": "materials costing",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "about, and",
+      "line_number": 13,
+      "notes": null,
+      "original_text": "about and",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "tion, did",
+      "line_number": 15,
+      "notes": null,
+      "original_text": "tion did",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "earnestly, telling",
+      "line_number": 18,
+      "notes": null,
+      "original_text": "earnestly telling",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "said, when",
+      "line_number": 23,
+      "notes": null,
+      "original_text": "said when",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "said,",
+      "line_number": 25,
+      "notes": null,
+      "original_text": "said",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "Clennam, in",
+      "line_number": 29,
+      "notes": null,
+      "original_text": "Clennam in",
+      "page": "003.png",
+      "type": "punctuation"
+    }
+  ],
+  "annotator": "DeepSeek V4.1 Flash 1214",
+  "annotation_date": "2026-12-14T08:02:44.296773",
+  "verified": false,
+  "inference": {
+    "model_id": "or_deepseek_v4_1_flash_1214",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "response_id": "gen-1797256934-VIVv0mVuYimRjzoFsOUL",
+    "provider": "Cloudflare",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 2,
+    "status": "success",
+    "elapsed_seconds": 32.831,
+    "usage": {
+      "input_tokens": 4554,
+      "output_tokens": 4046,
+      "total_tokens": 8600,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 3456,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 3266,
+      "answer_tokens": 780,
+      "provider_cost_usd": 0.001306518,
+      "raw": {
+        "completion_tokens": 4046,
+        "prompt_tokens": 4554,
+        "total_tokens": 8600,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 3266,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 3456,
+          "image_tokens": null,
+          "text_tokens": null,
+          "video_tokens": 0
+        },
+        "cost": 0.001306518,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.001306518,
+          "upstream_inference_prompt_cost": 9.2718e-05,
+          "upstream_inference_completions_cost": 0.0012138
+        }
+      }
+    }
+  }
+}

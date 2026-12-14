@@ -1,0 +1,105 @@
+{
+  "image": "009.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "heart, so",
+      "line_number": 10,
+      "notes": null,
+      "original_text": "heart so",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "generous, Mr.",
+      "line_number": 22,
+      "notes": null,
+      "original_text": "generous Mr.",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "indeed thanked him from her heart",
+      "line_number": 27,
+      "notes": null,
+      "original_text": "thanked him from her heart",
+      "page": "003.png",
+      "type": "insertion"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "length, said",
+      "line_number": 31,
+      "notes": null,
+      "original_text": "length said",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "I hoped so",
+      "line_number": 34,
+      "notes": null,
+      "original_text": "I hope so",
+      "page": "003.png",
+      "type": "replacement"
+    }
+  ],
+  "annotator": "DeepSeek V4.1 Flash 1214",
+  "annotation_date": "2026-12-14T08:12:09.900585",
+  "verified": false,
+  "inference": {
+    "model_id": "or_deepseek_v4_1_flash_1214",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "response_id": "gen-1797257446-6Sa90T8JIAEFSjbG6OCs",
+    "provider": "Cloudflare",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 2,
+    "status": "success",
+    "elapsed_seconds": 83.586,
+    "usage": {
+      "input_tokens": 4574,
+      "output_tokens": 9654,
+      "total_tokens": 14228,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 4544,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 8870,
+      "answer_tokens": 784,
+      "provider_cost_usd": 0.005810532,
+      "raw": {
+        "completion_tokens": 9654,
+        "prompt_tokens": 4574,
+        "total_tokens": 14228,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 8870,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 4544,
+          "image_tokens": null,
+          "text_tokens": null,
+          "video_tokens": 0
+        },
+        "cost": 0.005810532,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.005810532,
+          "upstream_inference_prompt_cost": 1.8132e-05,
+          "upstream_inference_completions_cost": 0.0057924
+        }
+      }
+    }
+  }
+}

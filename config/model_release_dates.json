@@ -721,6 +721,14 @@
     "release_source": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
     "release_notes": "OpenRouter availability date. Benchmark uses high reasoning effort."
   },
+  "or_deepseek_v4_1_flash_1214": {
+    "vendor": "DeepSeek",
+    "release_date": "2026-12-14",
+    "release_source": "https://api-docs.deepseek.com/updates/",
+    "release_notes": "Two-shot benchmark via Cloudflare on OpenRouter with high reasoning effort and a 65,536-token output cap.",
+    "display_suffix": "*",
+    "display_note": "Images were recompressed as JPEGs at their original pixel dimensions to meet Cloudflare’s request-size limit. High reasoning effort."
+  },
   "or_moondream_3_1": {
     "vendor": "Moondream",
     "release_date": "2026-10-15",

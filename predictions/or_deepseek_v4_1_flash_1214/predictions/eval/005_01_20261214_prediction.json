@@ -1,0 +1,74 @@
+{
+  "image": "005.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "capitalization",
+      "original_text": "if",
+      "corrected_text": "If",
+      "line_number": 36,
+      "page": "209"
+    },
+    {
+      "type": "replacement",
+      "original_text": "said",
+      "corrected_text": "asked",
+      "line_number": 39,
+      "page": "209"
+    }
+  ],
+  "annotator": "DeepSeek V4.1 Flash 1214",
+  "annotation_date": "2026-12-14T08:07:20.461806",
+  "verified": false,
+  "inference": {
+    "model_id": "or_deepseek_v4_1_flash_1214",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "response_id": "gen-1797257215-crhETTr2w9qrnXzaVj3y",
+    "provider": "Cloudflare",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 3,
+    "status": "success",
+    "elapsed_seconds": 26.266,
+    "usage": {
+      "input_tokens": 4538,
+      "output_tokens": 3251,
+      "total_tokens": 7789,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 4416,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 2931,
+      "answer_tokens": 320,
+      "provider_cost_usd": 0.000997698,
+      "raw": {
+        "completion_tokens": 3251,
+        "prompt_tokens": 4538,
+        "total_tokens": 7789,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 2931,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 4416,
+          "image_tokens": null,
+          "text_tokens": null,
+          "video_tokens": 0
+        },
+        "cost": 0.000997698,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.000997698,
+          "upstream_inference_prompt_cost": 2.2398e-05,
+          "upstream_inference_completions_cost": 0.0009753
+        }
+      }
+    }
+  }
+}

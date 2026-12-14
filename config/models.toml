@@ -1043,6 +1043,18 @@ max_tokens = 65536
 reasoning_effort = "high"
 openrouter_reasoning = { exclude = true }
 
+["or_deepseek_v4_1_flash_1214"]
+endpoint = "https://openrouter.ai/api/v1"
+model_name = "deepseek/deepseek-v4.1-flash-1214"
+api_key = "${OPEN_ROUTER_API_KEY}"
+logical_name = "DeepSeek V4.1 Flash 1214"
+image_max_bytes = 3930112
+request_timeout_seconds = 900
+max_tokens = 65536
+reasoning_effort = "high"
+openrouter_reasoning = { exclude = true }
+openrouter_provider = { only = ["Cloudflare"], allow_fallbacks = false, data_collection = "deny" }
+
 ["or_moondream_3_1"]
 image_max_bytes = 3930112
 endpoint = "https://openrouter.ai/api/v1"

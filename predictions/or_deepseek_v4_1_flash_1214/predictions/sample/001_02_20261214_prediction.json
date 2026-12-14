@@ -1,0 +1,130 @@
+{
+  "image": "001.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "bells",
+      "corrected_text": "bells,",
+      "line_number": 2,
+      "page": "5"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "wine bottles",
+      "corrected_text": "wine-bottles",
+      "line_number": 11,
+      "page": "5"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "got",
+      "corrected_text": "got,",
+      "line_number": 14,
+      "page": "5"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "bars",
+      "corrected_text": "bars,",
+      "line_number": 14,
+      "page": "5"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "grating",
+      "corrected_text": "grating,",
+      "line_number": 17,
+      "page": "5"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "outside",
+      "corrected_text": "outside,",
+      "line_number": 29,
+      "page": "5"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "intact",
+      "corrected_text": "intact,",
+      "line_number": 30,
+      "page": "5"
+    },
+    {
+      "type": "capitalization",
+      "original_text": "ocean",
+      "corrected_text": "Ocean",
+      "line_number": 31,
+      "page": "5"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "fed",
+      "corrected_text": "fed,",
+      "line_number": 36,
+      "page": "5"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "bars",
+      "corrected_text": "bars,",
+      "line_number": 36,
+      "page": "5"
+    }
+  ],
+  "annotator": "DeepSeek V4.1 Flash 1214",
+  "annotation_date": "2026-12-14T08:03:34.294279",
+  "verified": false,
+  "inference": {
+    "model_id": "or_deepseek_v4_1_flash_1214",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "response_id": "gen-1797256951-PnfxjOx0YLoWQgZhjdEI",
+    "provider": "Cloudflare",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 3,
+    "status": "success",
+    "elapsed_seconds": 64.274,
+    "usage": {
+      "input_tokens": 4554,
+      "output_tokens": 7572,
+      "total_tokens": 12126,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 4480,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 7202,
+      "answer_tokens": 370,
+      "provider_cost_usd": 0.00229059,
+      "raw": {
+        "completion_tokens": 7572,
+        "prompt_tokens": 4554,
+        "total_tokens": 12126,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 7202,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 4480,
+          "image_tokens": null,
+          "text_tokens": null,
+          "video_tokens": 0
+        },
+        "cost": 0.00229059,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.00229059,
+          "upstream_inference_prompt_cost": 1.899e-05,
+          "upstream_inference_completions_cost": 0.0022716
+        }
+      }
+    }
+  }
+}

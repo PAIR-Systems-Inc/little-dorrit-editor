@@ -1,0 +1,130 @@
+{
+  "image": "001.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "church bells",
+      "corrected_text": "church bells,",
+      "line_number": 2,
+      "page": "001.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "wine bottles",
+      "corrected_text": "wine-bottles",
+      "line_number": 11,
+      "page": "001.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "got through",
+      "corrected_text": "got, through",
+      "line_number": 14,
+      "page": "001.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "iron bars fashioned",
+      "corrected_text": "iron bars, fashioned",
+      "line_number": 14,
+      "page": "001.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "grating where",
+      "corrected_text": "grating, where",
+      "line_number": 17,
+      "page": "001.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "outside and",
+      "corrected_text": "outside; and",
+      "line_number": 29,
+      "page": "001.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "intact in",
+      "corrected_text": "intact, in",
+      "line_number": 30,
+      "page": "001.png"
+    },
+    {
+      "type": "capitalization",
+      "original_text": "indian ocean",
+      "corrected_text": "Indian Ocean",
+      "line_number": 31,
+      "page": "001.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "was waiting to be fed looking",
+      "corrected_text": "was waiting to be fed; looking",
+      "line_number": 36,
+      "page": "001.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "bars that",
+      "corrected_text": "bars, that",
+      "line_number": 36,
+      "page": "001.png"
+    }
+  ],
+  "annotator": "DeepSeek V4.1 Flash 1214",
+  "annotation_date": "2026-12-14T08:04:52.100127",
+  "verified": false,
+  "inference": {
+    "model_id": "or_deepseek_v4_1_flash_1214",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "response_id": "gen-1797257021-RFmQCHb49085a6JeVYjE",
+    "provider": "Cloudflare",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 71.282,
+    "usage": {
+      "input_tokens": 4554,
+      "output_tokens": 9759,
+      "total_tokens": 14313,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 4480,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 8740,
+      "answer_tokens": 1019,
+      "provider_cost_usd": 0.00294669,
+      "raw": {
+        "completion_tokens": 9759,
+        "prompt_tokens": 4554,
+        "total_tokens": 14313,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 8740,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 4480,
+          "image_tokens": null,
+          "text_tokens": null,
+          "video_tokens": 0
+        },
+        "cost": 0.00294669,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.00294669,
+          "upstream_inference_prompt_cost": 1.899e-05,
+          "upstream_inference_completions_cost": 0.0029277
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "image": "013.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "though.",
+      "line_number": 1,
+      "notes": null,
+      "original_text": "though",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "driest of snorts.",
+      "line_number": 6,
+      "notes": null,
+      "original_text": "dryest snorts.",
+      "page": "003.png",
+      "type": "replacement"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "",
+      "line_number": 11,
+      "notes": null,
+      "original_text": "that boiling-over",
+      "page": "003.png",
+      "type": "deletion"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "twenty;",
+      "line_number": 15,
+      "notes": null,
+      "original_text": "twenty",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "him",
+      "line_number": 30,
+      "notes": null,
+      "original_text": "him",
+      "page": "003.png",
+      "type": "italicize"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "sir,",
+      "line_number": 33,
+      "notes": null,
+      "original_text": "sir",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "now,",
+      "line_number": 34,
+      "notes": null,
+      "original_text": "now",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "authorise",
+      "line_number": 37,
+      "notes": null,
+      "original_text": "authorize",
+      "page": "003.png",
+      "type": "replacement"
+    }
+  ],
+  "annotator": "DeepSeek V4.1 Flash 1214",
+  "annotation_date": "2026-12-14T08:13:24.265937",
+  "verified": false,
+  "inference": {
+    "model_id": "or_deepseek_v4_1_flash_1214",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "response_id": "gen-1797257459-VF5HvWq9fWUoAPtOHUyi",
+    "provider": "Cloudflare",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 3,
+    "status": "success",
+    "elapsed_seconds": 141.496,
+    "usage": {
+      "input_tokens": 4554,
+      "output_tokens": 18445,
+      "total_tokens": 22999,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 4480,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 16234,
+      "answer_tokens": 2211,
+      "provider_cost_usd": 0.01109154,
+      "raw": {
+        "completion_tokens": 18445,
+        "prompt_tokens": 4554,
+        "total_tokens": 22999,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 16234,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 4480,
+          "image_tokens": null,
+          "text_tokens": null,
+          "video_tokens": 0
+        },
+        "cost": 0.01109154,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.01109154,
+          "upstream_inference_prompt_cost": 2.454e-05,
+          "upstream_inference_completions_cost": 0.011067
+        }
+      }
+    }
+  }
+}
