@@ -1,6 +1,6 @@
 # Little Dorrit benchmark rankings
 
-123 models. Latest benchmark run: 2026-12-13.
+124 models. Latest benchmark run: 2026-12-13.
 
 Scores pool edit-level TP, FP, and FN across evaluated pages and runs. Precision = TP / (TP + FP); recall = TP / (TP + FN); F1 is their harmonic mean. Higher is better. Zero-denominator scores are zero. F1 confidence intervals are calculated in the interactive site; small differences may not be meaningful.
 
@@ -31,108 +31,109 @@ Pricing snapshot: 2026-12-14 (UTC). Prices are USD per million tokens for the ex
 | 19 | Claude Sonnet 5.5* · OpenRouter · 2-shot | 0.7081 | 0.7116 | 0.7045 | $2.00 | $10.00 | 2026-10-12 | 2026-09-28 |
 | 20 | Muse Wonder · OpenRouter · 2-shot | 0.7042 | 0.6923 | 0.7164 | $4.00 | $20.00 | 2026-10-12 | 2026-10-12 |
 | 21 | Muse Spark 1.3 · OpenRouter · 2-shot | 0.7030 | 0.6995 | 0.7065 | $1.25 | $4.25 | 2026-09-10 | 2026-09-02 |
-| 22 | GPT-5.5 Pro · OpenRouter · 2-shot | 0.6866 | 0.6866 | 0.6866 | $30.00 | $180.00 | 2026-04-26 | 2026-04-24 |
-| 23 | GPT-5.4 · 2-shot | 0.6736 | 0.7048 | 0.6451 | $2.50 | $15.00 | 2026-03-05 | 2026-03-05 |
-| 24 | Gemini 3.6 Flash · OpenRouter · 2-shot | 0.6693 | 0.6710 | 0.6677 | $0.75 | $3.75 | 2026-07-23 | 2026-07-21 |
-| 25 | Elorian Glimpse · OpenRouter · 2-shot | 0.6640 | 0.6544 | 0.6740 | $0.60 | $3.00 | 2026-11-07 | 2026-10-16 |
-| 26 | Muse Spark Open · OpenRouter · 2-shot | 0.6566 | 0.6851 | 0.6305 | $1.25 | $4.25 | 2026-11-07 | 2026-10-15 |
-| 27 | Inkling 2 Small* · OpenRouter · 2-shot | 0.6549 | 0.6633 | 0.6468 | $0.30 | $1.00 | 2026-11-23 | 2026-11-05 |
-| 27 | Muse Ember · OpenRouter · 2-shot | 0.6549 | 0.6633 | 0.6468 | $0.10 | $0.50 | 2026-11-09 | 2026-11-09 |
-| 29 | GPT-5.5 · 2-shot | 0.6510 | 0.6559 | 0.6461 | Unknown | Unknown | 2026-04-26 | 2026-04-23 |
-| 30 | Gemini 3.8 Flash* · OpenRouter · 2-shot | 0.6496 | 0.6684 | 0.6318 | $0.83 | $4.12 | 2026-09-06 | 2026-09-02 |
-| 31 | GPT-5.6 Sol · 2-shot | 0.6406 | 0.6298 | 0.6517 | Unknown | Unknown | 2026-07-23 | 2026-07-09 |
-| 32 | Qwen4 35B A3B* · OpenRouter · 2-shot | 0.6254 | 0.6543 | 0.5989 | $0.02 | $0.14 | 2026-12-07 | 2026-12-04 |
-| 33 | GPT-5.3 Codex · OpenRouter · 2-shot | 0.6211 | 0.6694 | 0.5793 | $1.75 | $14.00 | 2026-03-05 | 2026-02-05 |
-| 34 | Grok 4.6 · OpenRouter · 2-shot | 0.6192 | 0.6117 | 0.6269 | $2.00 | $6.00 | 2026-09-06 | 2026-08-12 |
-| 35 | Nex-N2.6* · OpenRouter · 2-shot | 0.6188 | 0.6284 | 0.6094 | Unknown | Unknown | 2026-11-23 | 2026-11-10 |
-| 36 | Kimi K2.6 Nitro · OpenRouter · 2-shot | 0.6071 | 0.6756 | 0.5512 | Unknown | Unknown | 2026-04-26 | 2026-04-20 |
-| 37 | MiniMax M4* · OpenRouter · 2-shot | 0.5960 | 0.6068 | 0.5857 | $0.80 | $3.10 | 2026-12-07 | 2026-12-03 |
-| 38 | MiMo V2.6 Pro · OpenRouter · 2-shot | 0.5943 | 0.6183 | 0.5721 | $0.43 | $0.87 | 2026-10-12 | 2026-09-21 |
-| 39 | Grok 4.7 · OpenRouter · 2-shot | 0.5935 | 0.6245 | 0.5654 | $2.00 | $6.00 | 2026-10-12 | 2026-09-21 |
-| 40 | Tencent Hy4 · OpenRouter · 2-shot | 0.5799 | 0.5728 | 0.5871 | $0.42 | $1.25 | 2026-11-07 | 2026-11-04 |
-| 41 | DaisyRose 27B* · OpenRouter · 2-shot | 0.5788 | 0.6853 | 0.5010 | $0.15 | $1.88 | 2026-11-23 | 2026-11-21 |
-| 42 | GPT-6 Luna · OpenRouter · 2-shot | 0.5760 | 0.6207 | 0.5373 | $0.10 | $0.50 | 2026-10-12 | 2026-09-22 |
-| 43 | GPT-5.6 Terra · 2-shot | 0.5718 | 0.5949 | 0.5504 | Unknown | Unknown | 2026-07-23 | 2026-07-09 |
-| 44 | Gemini 3.5 Flash · OpenRouter · 2-shot | 0.5696 | 0.5769 | 0.5625 | $1.50 | $9.00 | 2026-07-23 | 2026-05-19 |
-| 45 | Claude Sonnet 5* · 2-shot | 0.5520 | 0.5668 | 0.5380 | Unknown | Unknown | 2026-07-23 | 2026-06-30 |
-| 46 | GPT-5.6 Luna · 2-shot | 0.5482 | 0.5596 | 0.5373 | Unknown | Unknown | 2026-07-23 | 2026-07-09 |
-| 47 | Muse Spark 1.1 · OpenRouter · 2-shot | 0.5366 | 0.5477 | 0.5259 | $1.25 | $4.25 | 2026-07-23 | 2026-07-16 |
-| 48 | Claude Opus 4.7* · 2-shot | 0.5327 | 0.5413 | 0.5245 | Unknown | Unknown | 2026-04-26 | 2026-04-16 |
-| 49 | GPT-5.2 · OpenRouter · 2-shot | 0.5282 | 0.5839 | 0.4822 | $1.75 | $14.00 | 2026-02-22 | 2025-12-11 |
-| 50 | GLM 5.4* · OpenRouter · 2-shot | 0.5214 | 0.5830 | 0.4716 | $1.40 | $4.40 | 2026-12-07 | 2026-11-23 |
-| 51 | GLM 5.3 FlashX · OpenRouter · 2-shot | 0.5082 | 0.5203 | 0.4966 | $0.37 | $1.25 | 2026-10-12 | 2026-09-18 |
-| 52 | Kimi K2.5 · OpenRouter · 2-shot | 0.5042 | 0.5490 | 0.4662 | $0.50 | $2.50 | 2026-02-22 | 2025-07-11 |
-| 53 | Particle-1* · OpenRouter · 2-shot | 0.5041 | 0.5900 | 0.4401 | $0.07 | $0.50 | 2026-11-23 | 2026-10-28 |
-| 54 | Kimi K2.7 Code · OpenRouter · 2-shot | 0.4863 | 0.5855 | 0.4158 | $0.63 | $3.50 | 2026-07-23 | 2026-06-12 |
-| 55 | Inkling 2 Mini* · OpenRouter · 2-shot | 0.4734 | 0.5520 | 0.4144 | $0.07 | $0.30 | 2026-11-23 | 2026-11-20 |
-| 56 | GLM 5.3 FlashX Legal* · OpenRouter · 2-shot | 0.4659 | 0.4757 | 0.4565 | $0.37 | $1.25 | 2026-11-23 | 2026-11-02 |
-| 57 | Tencent Hy4 Flash* · OpenRouter · 2-shot | 0.4615 | 0.5020 | 0.4271 | $0.07 | $0.28 | 2026-11-23 | 2026-11-16 |
-| 58 | Grok 4.5 · OpenRouter · 2-shot | 0.4588 | 0.4623 | 0.4553 | $2.00 | $6.00 | 2026-07-23 | 2026-07-08 |
-| 59 | GPT-5 · 2-shot | 0.4413 | 0.5294 | 0.3784 | Unknown | Unknown | 2026-02-18 | 2025-08-07 |
-| 60 | Claude Opus 4.5* · 2-shot | 0.4281 | 0.4228 | 0.4336 | Unknown | Unknown | 2026-03-08 | Nov 2025 |
-| 61 | DeepSeek V4.1 Flash 1017 · OpenRouter · 2-shot | 0.4280 | 0.4656 | 0.3960 | $0.15 | $0.60 | 2026-11-07 | 2026-10-17 |
-| 62 | Qwen3.6 Plus Nitro · OpenRouter · 2-shot | 0.4154 | 0.5141 | 0.3484 | Unknown | Unknown | 2026-04-26 | 2026-04-02 |
-| 63 | Nemotron 3.5 Super VL · OpenRouter · 2-shot | 0.4032 | 0.4651 | 0.3558 | $0.15 | $0.47 | 2026-11-07 | 2026-10-15 |
-| 64 | Muse Glimmer 30B · OpenRouter · 2-shot | 0.4016 | 0.4580 | 0.3576 | $0.13 | $0.90 | 2026-09-10 | 2026-08-09 |
-| 65 | Qwen3.8 Max (0902)* · OpenRouter · 2-shot | 0.3965 | 0.3864 | 0.4070 | Unknown | Unknown | 2026-09-06 | 2026-09-03 |
-| 66 | Mistral Large 4 Preview · OpenRouter · 2-shot | 0.3796 | 0.4430 | 0.3321 | $0.70 | $2.10 | 2026-10-12 | 2026-10-06 |
-| 67 | Claude Opus 4.6* · 2-shot | 0.3781 | 0.3752 | 0.3811 | Unknown | Unknown | 2026-03-08 | 2026-02-05 |
-| 68 | Qwen3.7 Plus · OpenRouter · 2-shot | 0.3727 | 0.3809 | 0.3649 | $0.22 | $0.88 | 2026-07-23 | 2026-05-31 |
-| 69 | DeepSeek V4.1 Flash · OpenRouter · 2-shot | 0.3274 | 0.3624 | 0.2985 | $0.05 | $0.20 | 2026-10-12 | 2026-09-10 |
-| 70 | Claude Haiku 5.5* · OpenRouter · 2-shot | 0.3233 | 0.3257 | 0.3208 | $0.10 | $0.50 | 2026-10-12 | 2026-10-07 |
-| 71 | Qwen3.5 397B A17B · OpenRouter · 2-shot | 0.3219 | 0.3394 | 0.3062 | $0.60 | $3.60 | 2026-02-22 | 2026-02-17 |
-| 72 | Claude Sonnet 4.6* · 2-shot | 0.2987 | 0.3244 | 0.2767 | Unknown | Unknown | 2026-03-08 | 2026-02-17 |
-| 73 | Step 5* · OpenRouter · 2-shot | 0.2821 | 0.3083 | 0.2600 | $1.00 | $2.70 | 2026-12-07 | 2026-11-30 |
-| 74 | Claude Opus 4.8* · 2-shot | 0.2697 | 0.2638 | 0.2758 | Unknown | Unknown | 2026-07-23 | 2026-05-28 |
-| 75 | Qwen3.8 Omni Flash · OpenRouter · 2-shot | 0.2672 | 0.2651 | 0.2693 | $0.15 | $0.47 | 2026-10-12 | 2026-09-21 |
-| 76 | Gemini 3.1 Pro Preview · OpenRouter · 2-shot | 0.2504 | 0.2445 | 0.2566 | $2.00 | $12.00 | 2026-02-22 | 2026-02-19 |
-| 77 | Claude Opus 4.1* · 2-shot | 0.2458 | 0.2360 | 0.2564 | Unknown | Unknown | 2026-03-08 | 2025-08-05 |
-| 78 | GPT-4o · 2-shot | 0.2240 | 0.2732 | 0.1898 | Unknown | Unknown | 2026-02-22 | 2024-05-13 |
-| 79 | GPT-4o (2024-11-20 OR) · OpenRouter · 2-shot | 0.2201 | 0.2811 | 0.1809 | $2.50 | $10.00 | 2026-02-22 | 2024-11-20 |
-| 80 | Inkling · OpenRouter · 2-shot | 0.2178 | 0.2504 | 0.1927 | $1.20 | $5.00 | 2026-07-23 | 2026-07-17 |
-| 81 | GPT-4.5 Preview · OpenRouter · 2-shot | 0.2170 | 0.2142 | 0.2200 | Unknown | Unknown | 2026-02-22 | 2025-02-27 |
-| 82 | GPT-o4 Mini · 2-shot | 0.2065 | 0.2609 | 0.1709 | Unknown | Unknown | 2026-02-22 | 2025-04-16 |
-| 83 | GPT-4.1 · 2-shot | 0.1988 | 0.2493 | 0.1653 | Unknown | Unknown | 2026-02-22 | 2025-04-14 |
-| 84 | GPT-4.5 Preview · 2-shot | 0.1986 | 0.1961 | 0.2011 | Unknown | Unknown | 2026-02-22 | 2025-02-27 |
-| 85 | GPT-5.3 Chat · 2-shot | 0.1978 | 0.2142 | 0.1837 | Unknown | Unknown | 2026-03-05 | 2026-03-03 |
-| 86 | ChatGPT-4o · OpenRouter · 2-shot | 0.1714 | 0.2029 | 0.1484 | Unknown | Unknown | 2026-02-22 | 2024-05-13 |
-| 87 | Step 3.7 Flash · OpenRouter · 2-shot | 0.1687 | 0.1624 | 0.1754 | $0.20 | $1.15 | 2026-07-23 | 2026-05-28 |
-| 88 | Gemini 3.1 Flash Lite Preview · OpenRouter · 2-shot | 0.1346 | 0.1507 | 0.1216 | $0.25 | $1.50 | 2026-03-08 | 2026-03-03 |
-| 89 | Claude Sonnet 4.5* · 2-shot | 0.1320 | 0.1166 | 0.1520 | Unknown | Unknown | 2026-03-08 | 2025-09-29 |
-| 90 | Inkling Small* · OpenRouter · 2-shot | 0.1270 | 0.1710 | 0.1009 | $0.45 | $1.20 | 2026-12-13 | 2026-07-30 |
-| 91 | Gemini 3.5 Flash Lite · OpenRouter · 2-shot | 0.1235 | 0.1293 | 0.1182 | $0.30 | $2.50 | 2026-07-23 | 2026-07-21 |
-| 92 | Gemma 4 31B · OpenRouter · 2-shot | 0.1200 | 0.1616 | 0.0955 | $0.20 | $0.40 | 2026-04-04 | 2026-04-02 |
-| 93 | Mistral Medium 3.5 · OpenRouter · 2-shot | 0.1056 | 0.0885 | 0.1307 | $1.50 | $7.50 | 2026-07-23 | 2026-04-30 |
-| 94 | GLM 4.6V · OpenRouter · 2-shot | 0.0973 | 0.1683 | 0.0684 | $0.30 | $0.90 | 2026-02-22 | 2025-12-08 |
-| 95 | Step 5 Preview · OpenRouter · 2-shot | 0.0908 | 0.0915 | 0.0901 | Unknown | Unknown | 2026-10-12 | 2026-09-20 |
-| 96 | MiniMax M3 · OpenRouter · 2-shot | 0.0900 | 0.1154 | 0.0737 | $0.30 | $1.20 | 2026-07-23 | 2026-05-28 |
-| 97 | MiniMax M3.1 Flash · OpenRouter · 2-shot | 0.0737 | 0.0852 | 0.0648 | $0.07 | $0.30 | 2026-11-07 | 2026-10-19 |
-| 98 | DeepSeek V4 Flash Vision Exp* · OpenRouter · 2-shot | 0.0652 | 0.1191 | 0.0449 | $0.22 | $0.65 | 2026-09-06 | 2026-08-21 |
-| 99 | GPT-4.1 Mini · 2-shot | 0.0605 | 0.0649 | 0.0567 | Unknown | Unknown | 2026-02-22 | 2025-04-14 |
-| 100 | Llama 4 Maverick · OpenRouter · 2-shot | 0.0534 | 0.0577 | 0.0496 | $0.35 | $1.00 | 2026-02-22 | 2025-04-05 |
-| 101 | Claude Haiku 4.5* · 2-shot | 0.0459 | 0.0554 | 0.0392 | Unknown | Unknown | 2026-03-08 | 2025-10-15 |
-| 102 | Mistral Small 3.1 24B · OpenRouter · 2-shot | 0.0443 | 0.0511 | 0.0391 | $0.35 | $0.55 | 2026-02-22 | 2025-03-17 |
-| 103 | GPT-4 Turbo · 2-shot | 0.0437 | 0.0561 | 0.0358 | Unknown | Unknown | 2026-02-22 | 2023-11-06 |
-| 104 | GPT-4o · OpenRouter · 2-shot | 0.0397 | 0.0496 | 0.0331 | Unknown | Unknown | 2026-02-22 | 2023-11-06 |
-| 105 | Google: Gemini 2.0 Flash · OpenRouter · 2-shot | 0.0362 | 0.0472 | 0.0294 | Unknown | Unknown | 2026-02-22 | 2025-02-05 |
-| 106 | Gemma 3 27B · OpenRouter · 2-shot | 0.0341 | 0.0355 | 0.0329 | $0.08 | $0.16 | 2026-02-22 | 2025-03-12 |
-| 107 | Qwen VL Max · OpenRouter · 2-shot | 0.0335 | 0.0434 | 0.0273 | Unknown | Unknown | 2026-02-22 | 2024-01-25 |
-| 108 | Gemma 4 26B A4B IT · OpenRouter · 2-shot | 0.0240 | 0.0300 | 0.0200 | $0.07 | $0.20 | 2026-04-04 | 2026-04-02 |
-| 109 | Qwen2.5 VL 72B Instruct · OpenRouter · 2-shot | 0.0170 | 0.0222 | 0.0138 | $0.80 | $1.00 | 2026-02-22 | 2025-01-26 |
-| 110 | GPT-4.1 Nano · 2-shot | 0.0152 | 0.0174 | 0.0134 | Unknown | Unknown | 2026-02-22 | 2025-04-14 |
-| 111 | GPT-4o-mini · OpenRouter · 2-shot | 0.0140 | 0.0155 | 0.0127 | $0.15 | $0.60 | 2026-02-22 | 2024-07-18 |
-| 112 | GPT-4o Mini · 2-shot | 0.0126 | 0.0132 | 0.0120 | Unknown | Unknown | 2026-02-22 | 2024-07-18 |
-| 113 | Llama 4 Scout · OpenRouter · 2-shot | 0.0113 | 0.0151 | 0.0090 | $0.10 | $0.30 | 2026-02-22 | 2025-04-05 |
-| 114 | Mistral Large 3 2512 · OpenRouter · 2-shot | 0.0031 | 0.0029 | 0.0035 | $0.50 | $1.50 | 2026-02-22 | 2025-12-02 |
-| 115 | DeepSeek R1 · OpenRouter · 2-shot | 0.0000 | 0.0000 | 0.0000 | Unknown | Unknown | 2026-02-22 | 2025-01-20 |
-| 115 | DeepSeek V3 0324 · OpenRouter · 2-shot | 0.0000 | 0.0000 | 0.0000 | $0.25 | $1.00 | 2026-02-22 | 2025-03-25 |
-| 115 | Gemini 2.5 Pro Preview 3/25 · OpenRouter · 2-shot | 0.0000 | 0.0000 | 0.0000 | Unknown | Unknown | 2026-02-22 | 2025-03-25 |
-| 115 | Grok 4 · OpenRouter · 2-shot | 0.0000 | 0.0000 | 0.0000 | Unknown | Unknown | 2026-02-22 | 2025-07-09 |
-| 115 | Grok 4 Fast · OpenRouter · 2-shot | 0.0000 | 0.0000 | 0.0000 | Unknown | Unknown | 2026-02-22 | 2025-09-25 |
-| 115 | Grok 4.1 Fast · OpenRouter · 2-shot | 0.0000 | 0.0000 | 0.0000 | Unknown | Unknown | 2026-02-22 | 2026-01-29 |
-| 115 | Llama 3.2 90B Vision Instruct · OpenRouter · 2-shot | 0.0000 | 0.0000 | 0.0000 | Unknown | Unknown | 2026-02-22 | 2024-09-25 |
-| 115 | Phi 4 Multimodal Instruct · OpenRouter · 2-shot | 0.0000 | 0.0000 | 0.0000 | Unknown | Unknown | 2026-02-22 | Feb 2025 |
-| 115 | Qwen VL Plus · OpenRouter · 2-shot | 0.0000 | 0.0000 | 0.0000 | Unknown | Unknown | 2026-02-22 | 2024-01-25 |
+| 22 | Muse Ember 1.1* · OpenRouter · 2-shot | 0.6897 | 0.6829 | 0.6965 | $0.00 | $0.00 | 2026-12-13 | 2026-12-08 |
+| 23 | GPT-5.5 Pro · OpenRouter · 2-shot | 0.6866 | 0.6866 | 0.6866 | $30.00 | $180.00 | 2026-04-26 | 2026-04-24 |
+| 24 | GPT-5.4 · 2-shot | 0.6736 | 0.7048 | 0.6451 | $2.50 | $15.00 | 2026-03-05 | 2026-03-05 |
+| 25 | Gemini 3.6 Flash · OpenRouter · 2-shot | 0.6693 | 0.6710 | 0.6677 | $0.75 | $3.75 | 2026-07-23 | 2026-07-21 |
+| 26 | Elorian Glimpse · OpenRouter · 2-shot | 0.6640 | 0.6544 | 0.6740 | $0.60 | $3.00 | 2026-11-07 | 2026-10-16 |
+| 27 | Muse Spark Open · OpenRouter · 2-shot | 0.6566 | 0.6851 | 0.6305 | $1.25 | $4.25 | 2026-11-07 | 2026-10-15 |
+| 28 | Inkling 2 Small* · OpenRouter · 2-shot | 0.6549 | 0.6633 | 0.6468 | $0.30 | $1.00 | 2026-11-23 | 2026-11-05 |
+| 28 | Muse Ember · OpenRouter · 2-shot | 0.6549 | 0.6633 | 0.6468 | $0.10 | $0.50 | 2026-11-09 | 2026-11-09 |
+| 30 | GPT-5.5 · 2-shot | 0.6510 | 0.6559 | 0.6461 | Unknown | Unknown | 2026-04-26 | 2026-04-23 |
+| 31 | Gemini 3.8 Flash* · OpenRouter · 2-shot | 0.6496 | 0.6684 | 0.6318 | $0.83 | $4.12 | 2026-09-06 | 2026-09-02 |
+| 32 | GPT-5.6 Sol · 2-shot | 0.6406 | 0.6298 | 0.6517 | Unknown | Unknown | 2026-07-23 | 2026-07-09 |
+| 33 | Qwen4 35B A3B* · OpenRouter · 2-shot | 0.6254 | 0.6543 | 0.5989 | $0.02 | $0.14 | 2026-12-07 | 2026-12-04 |
+| 34 | GPT-5.3 Codex · OpenRouter · 2-shot | 0.6211 | 0.6694 | 0.5793 | $1.75 | $14.00 | 2026-03-05 | 2026-02-05 |
+| 35 | Grok 4.6 · OpenRouter · 2-shot | 0.6192 | 0.6117 | 0.6269 | $2.00 | $6.00 | 2026-09-06 | 2026-08-12 |
+| 36 | Nex-N2.6* · OpenRouter · 2-shot | 0.6188 | 0.6284 | 0.6094 | Unknown | Unknown | 2026-11-23 | 2026-11-10 |
+| 37 | Kimi K2.6 Nitro · OpenRouter · 2-shot | 0.6071 | 0.6756 | 0.5512 | Unknown | Unknown | 2026-04-26 | 2026-04-20 |
+| 38 | MiniMax M4* · OpenRouter · 2-shot | 0.5960 | 0.6068 | 0.5857 | $0.80 | $3.10 | 2026-12-07 | 2026-12-03 |
+| 39 | MiMo V2.6 Pro · OpenRouter · 2-shot | 0.5943 | 0.6183 | 0.5721 | $0.43 | $0.87 | 2026-10-12 | 2026-09-21 |
+| 40 | Grok 4.7 · OpenRouter · 2-shot | 0.5935 | 0.6245 | 0.5654 | $2.00 | $6.00 | 2026-10-12 | 2026-09-21 |
+| 41 | Tencent Hy4 · OpenRouter · 2-shot | 0.5799 | 0.5728 | 0.5871 | $0.42 | $1.25 | 2026-11-07 | 2026-11-04 |
+| 42 | DaisyRose 27B* · OpenRouter · 2-shot | 0.5788 | 0.6853 | 0.5010 | $0.15 | $1.88 | 2026-11-23 | 2026-11-21 |
+| 43 | GPT-6 Luna · OpenRouter · 2-shot | 0.5760 | 0.6207 | 0.5373 | $0.10 | $0.50 | 2026-10-12 | 2026-09-22 |
+| 44 | GPT-5.6 Terra · 2-shot | 0.5718 | 0.5949 | 0.5504 | Unknown | Unknown | 2026-07-23 | 2026-07-09 |
+| 45 | Gemini 3.5 Flash · OpenRouter · 2-shot | 0.5696 | 0.5769 | 0.5625 | $1.50 | $9.00 | 2026-07-23 | 2026-05-19 |
+| 46 | Claude Sonnet 5* · 2-shot | 0.5520 | 0.5668 | 0.5380 | Unknown | Unknown | 2026-07-23 | 2026-06-30 |
+| 47 | GPT-5.6 Luna · 2-shot | 0.5482 | 0.5596 | 0.5373 | Unknown | Unknown | 2026-07-23 | 2026-07-09 |
+| 48 | Muse Spark 1.1 · OpenRouter · 2-shot | 0.5366 | 0.5477 | 0.5259 | $1.25 | $4.25 | 2026-07-23 | 2026-07-16 |
+| 49 | Claude Opus 4.7* · 2-shot | 0.5327 | 0.5413 | 0.5245 | Unknown | Unknown | 2026-04-26 | 2026-04-16 |
+| 50 | GPT-5.2 · OpenRouter · 2-shot | 0.5282 | 0.5839 | 0.4822 | $1.75 | $14.00 | 2026-02-22 | 2025-12-11 |
+| 51 | GLM 5.4* · OpenRouter · 2-shot | 0.5214 | 0.5830 | 0.4716 | $1.40 | $4.40 | 2026-12-07 | 2026-11-23 |
+| 52 | GLM 5.3 FlashX · OpenRouter · 2-shot | 0.5082 | 0.5203 | 0.4966 | $0.37 | $1.25 | 2026-10-12 | 2026-09-18 |
+| 53 | Kimi K2.5 · OpenRouter · 2-shot | 0.5042 | 0.5490 | 0.4662 | $0.50 | $2.50 | 2026-02-22 | 2025-07-11 |
+| 54 | Particle-1* · OpenRouter · 2-shot | 0.5041 | 0.5900 | 0.4401 | $0.07 | $0.50 | 2026-11-23 | 2026-10-28 |
+| 55 | Kimi K2.7 Code · OpenRouter · 2-shot | 0.4863 | 0.5855 | 0.4158 | $0.63 | $3.50 | 2026-07-23 | 2026-06-12 |
+| 56 | Inkling 2 Mini* · OpenRouter · 2-shot | 0.4734 | 0.5520 | 0.4144 | $0.07 | $0.30 | 2026-11-23 | 2026-11-20 |
+| 57 | GLM 5.3 FlashX Legal* · OpenRouter · 2-shot | 0.4659 | 0.4757 | 0.4565 | $0.37 | $1.25 | 2026-11-23 | 2026-11-02 |
+| 58 | Tencent Hy4 Flash* · OpenRouter · 2-shot | 0.4615 | 0.5020 | 0.4271 | $0.07 | $0.28 | 2026-11-23 | 2026-11-16 |
+| 59 | Grok 4.5 · OpenRouter · 2-shot | 0.4588 | 0.4623 | 0.4553 | $2.00 | $6.00 | 2026-07-23 | 2026-07-08 |
+| 60 | GPT-5 · 2-shot | 0.4413 | 0.5294 | 0.3784 | Unknown | Unknown | 2026-02-18 | 2025-08-07 |
+| 61 | Claude Opus 4.5* · 2-shot | 0.4281 | 0.4228 | 0.4336 | Unknown | Unknown | 2026-03-08 | Nov 2025 |
+| 62 | DeepSeek V4.1 Flash 1017 · OpenRouter · 2-shot | 0.4280 | 0.4656 | 0.3960 | $0.15 | $0.60 | 2026-11-07 | 2026-10-17 |
+| 63 | Qwen3.6 Plus Nitro · OpenRouter · 2-shot | 0.4154 | 0.5141 | 0.3484 | Unknown | Unknown | 2026-04-26 | 2026-04-02 |
+| 64 | Nemotron 3.5 Super VL · OpenRouter · 2-shot | 0.4032 | 0.4651 | 0.3558 | $0.15 | $0.47 | 2026-11-07 | 2026-10-15 |
+| 65 | Muse Glimmer 30B · OpenRouter · 2-shot | 0.4016 | 0.4580 | 0.3576 | $0.13 | $0.90 | 2026-09-10 | 2026-08-09 |
+| 66 | Qwen3.8 Max (0902)* · OpenRouter · 2-shot | 0.3965 | 0.3864 | 0.4070 | Unknown | Unknown | 2026-09-06 | 2026-09-03 |
+| 67 | Mistral Large 4 Preview · OpenRouter · 2-shot | 0.3796 | 0.4430 | 0.3321 | $0.70 | $2.10 | 2026-10-12 | 2026-10-06 |
+| 68 | Claude Opus 4.6* · 2-shot | 0.3781 | 0.3752 | 0.3811 | Unknown | Unknown | 2026-03-08 | 2026-02-05 |
+| 69 | Qwen3.7 Plus · OpenRouter · 2-shot | 0.3727 | 0.3809 | 0.3649 | $0.22 | $0.88 | 2026-07-23 | 2026-05-31 |
+| 70 | DeepSeek V4.1 Flash · OpenRouter · 2-shot | 0.3274 | 0.3624 | 0.2985 | $0.05 | $0.20 | 2026-10-12 | 2026-09-10 |
+| 71 | Claude Haiku 5.5* · OpenRouter · 2-shot | 0.3233 | 0.3257 | 0.3208 | $0.10 | $0.50 | 2026-10-12 | 2026-10-07 |
+| 72 | Qwen3.5 397B A17B · OpenRouter · 2-shot | 0.3219 | 0.3394 | 0.3062 | $0.60 | $3.60 | 2026-02-22 | 2026-02-17 |
+| 73 | Claude Sonnet 4.6* · 2-shot | 0.2987 | 0.3244 | 0.2767 | Unknown | Unknown | 2026-03-08 | 2026-02-17 |
+| 74 | Step 5* · OpenRouter · 2-shot | 0.2821 | 0.3083 | 0.2600 | $1.00 | $2.70 | 2026-12-07 | 2026-11-30 |
+| 75 | Claude Opus 4.8* · 2-shot | 0.2697 | 0.2638 | 0.2758 | Unknown | Unknown | 2026-07-23 | 2026-05-28 |
+| 76 | Qwen3.8 Omni Flash · OpenRouter · 2-shot | 0.2672 | 0.2651 | 0.2693 | $0.15 | $0.47 | 2026-10-12 | 2026-09-21 |
+| 77 | Gemini 3.1 Pro Preview · OpenRouter · 2-shot | 0.2504 | 0.2445 | 0.2566 | $2.00 | $12.00 | 2026-02-22 | 2026-02-19 |
+| 78 | Claude Opus 4.1* · 2-shot | 0.2458 | 0.2360 | 0.2564 | Unknown | Unknown | 2026-03-08 | 2025-08-05 |
+| 79 | GPT-4o · 2-shot | 0.2240 | 0.2732 | 0.1898 | Unknown | Unknown | 2026-02-22 | 2024-05-13 |
+| 80 | GPT-4o (2024-11-20 OR) · OpenRouter · 2-shot | 0.2201 | 0.2811 | 0.1809 | $2.50 | $10.00 | 2026-02-22 | 2024-11-20 |
+| 81 | Inkling · OpenRouter · 2-shot | 0.2178 | 0.2504 | 0.1927 | $1.20 | $5.00 | 2026-07-23 | 2026-07-17 |
+| 82 | GPT-4.5 Preview · OpenRouter · 2-shot | 0.2170 | 0.2142 | 0.2200 | Unknown | Unknown | 2026-02-22 | 2025-02-27 |
+| 83 | GPT-o4 Mini · 2-shot | 0.2065 | 0.2609 | 0.1709 | Unknown | Unknown | 2026-02-22 | 2025-04-16 |
+| 84 | GPT-4.1 · 2-shot | 0.1988 | 0.2493 | 0.1653 | Unknown | Unknown | 2026-02-22 | 2025-04-14 |
+| 85 | GPT-4.5 Preview · 2-shot | 0.1986 | 0.1961 | 0.2011 | Unknown | Unknown | 2026-02-22 | 2025-02-27 |
+| 86 | GPT-5.3 Chat · 2-shot | 0.1978 | 0.2142 | 0.1837 | Unknown | Unknown | 2026-03-05 | 2026-03-03 |
+| 87 | ChatGPT-4o · OpenRouter · 2-shot | 0.1714 | 0.2029 | 0.1484 | Unknown | Unknown | 2026-02-22 | 2024-05-13 |
+| 88 | Step 3.7 Flash · OpenRouter · 2-shot | 0.1687 | 0.1624 | 0.1754 | $0.20 | $1.15 | 2026-07-23 | 2026-05-28 |
+| 89 | Gemini 3.1 Flash Lite Preview · OpenRouter · 2-shot | 0.1346 | 0.1507 | 0.1216 | $0.25 | $1.50 | 2026-03-08 | 2026-03-03 |
+| 90 | Claude Sonnet 4.5* · 2-shot | 0.1320 | 0.1166 | 0.1520 | Unknown | Unknown | 2026-03-08 | 2025-09-29 |
+| 91 | Inkling Small* · OpenRouter · 2-shot | 0.1270 | 0.1710 | 0.1009 | $0.45 | $1.20 | 2026-12-13 | 2026-07-30 |
+| 92 | Gemini 3.5 Flash Lite · OpenRouter · 2-shot | 0.1235 | 0.1293 | 0.1182 | $0.30 | $2.50 | 2026-07-23 | 2026-07-21 |
+| 93 | Gemma 4 31B · OpenRouter · 2-shot | 0.1200 | 0.1616 | 0.0955 | $0.20 | $0.40 | 2026-04-04 | 2026-04-02 |
+| 94 | Mistral Medium 3.5 · OpenRouter · 2-shot | 0.1056 | 0.0885 | 0.1307 | $1.50 | $7.50 | 2026-07-23 | 2026-04-30 |
+| 95 | GLM 4.6V · OpenRouter · 2-shot | 0.0973 | 0.1683 | 0.0684 | $0.30 | $0.90 | 2026-02-22 | 2025-12-08 |
+| 96 | Step 5 Preview · OpenRouter · 2-shot | 0.0908 | 0.0915 | 0.0901 | Unknown | Unknown | 2026-10-12 | 2026-09-20 |
+| 97 | MiniMax M3 · OpenRouter · 2-shot | 0.0900 | 0.1154 | 0.0737 | $0.30 | $1.20 | 2026-07-23 | 2026-05-28 |
+| 98 | MiniMax M3.1 Flash · OpenRouter · 2-shot | 0.0737 | 0.0852 | 0.0648 | $0.07 | $0.30 | 2026-11-07 | 2026-10-19 |
+| 99 | DeepSeek V4 Flash Vision Exp* · OpenRouter · 2-shot | 0.0652 | 0.1191 | 0.0449 | $0.22 | $0.65 | 2026-09-06 | 2026-08-21 |
+| 100 | GPT-4.1 Mini · 2-shot | 0.0605 | 0.0649 | 0.0567 | Unknown | Unknown | 2026-02-22 | 2025-04-14 |
+| 101 | Llama 4 Maverick · OpenRouter · 2-shot | 0.0534 | 0.0577 | 0.0496 | $0.35 | $1.00 | 2026-02-22 | 2025-04-05 |
+| 102 | Claude Haiku 4.5* · 2-shot | 0.0459 | 0.0554 | 0.0392 | Unknown | Unknown | 2026-03-08 | 2025-10-15 |
+| 103 | Mistral Small 3.1 24B · OpenRouter · 2-shot | 0.0443 | 0.0511 | 0.0391 | $0.35 | $0.55 | 2026-02-22 | 2025-03-17 |
+| 104 | GPT-4 Turbo · 2-shot | 0.0437 | 0.0561 | 0.0358 | Unknown | Unknown | 2026-02-22 | 2023-11-06 |
+| 105 | GPT-4o · OpenRouter · 2-shot | 0.0397 | 0.0496 | 0.0331 | Unknown | Unknown | 2026-02-22 | 2023-11-06 |
+| 106 | Google: Gemini 2.0 Flash · OpenRouter · 2-shot | 0.0362 | 0.0472 | 0.0294 | Unknown | Unknown | 2026-02-22 | 2025-02-05 |
+| 107 | Gemma 3 27B · OpenRouter · 2-shot | 0.0341 | 0.0355 | 0.0329 | $0.08 | $0.16 | 2026-02-22 | 2025-03-12 |
+| 108 | Qwen VL Max · OpenRouter · 2-shot | 0.0335 | 0.0434 | 0.0273 | Unknown | Unknown | 2026-02-22 | 2024-01-25 |
+| 109 | Gemma 4 26B A4B IT · OpenRouter · 2-shot | 0.0240 | 0.0300 | 0.0200 | $0.07 | $0.20 | 2026-04-04 | 2026-04-02 |
+| 110 | Qwen2.5 VL 72B Instruct · OpenRouter · 2-shot | 0.0170 | 0.0222 | 0.0138 | $0.80 | $1.00 | 2026-02-22 | 2025-01-26 |
+| 111 | GPT-4.1 Nano · 2-shot | 0.0152 | 0.0174 | 0.0134 | Unknown | Unknown | 2026-02-22 | 2025-04-14 |
+| 112 | GPT-4o-mini · OpenRouter · 2-shot | 0.0140 | 0.0155 | 0.0127 | $0.15 | $0.60 | 2026-02-22 | 2024-07-18 |
+| 113 | GPT-4o Mini · 2-shot | 0.0126 | 0.0132 | 0.0120 | Unknown | Unknown | 2026-02-22 | 2024-07-18 |
+| 114 | Llama 4 Scout · OpenRouter · 2-shot | 0.0113 | 0.0151 | 0.0090 | $0.10 | $0.30 | 2026-02-22 | 2025-04-05 |
+| 115 | Mistral Large 3 2512 · OpenRouter · 2-shot | 0.0031 | 0.0029 | 0.0035 | $0.50 | $1.50 | 2026-02-22 | 2025-12-02 |
+| 116 | DeepSeek R1 · OpenRouter · 2-shot | 0.0000 | 0.0000 | 0.0000 | Unknown | Unknown | 2026-02-22 | 2025-01-20 |
+| 116 | DeepSeek V3 0324 · OpenRouter · 2-shot | 0.0000 | 0.0000 | 0.0000 | $0.25 | $1.00 | 2026-02-22 | 2025-03-25 |
+| 116 | Gemini 2.5 Pro Preview 3/25 · OpenRouter · 2-shot | 0.0000 | 0.0000 | 0.0000 | Unknown | Unknown | 2026-02-22 | 2025-03-25 |
+| 116 | Grok 4 · OpenRouter · 2-shot | 0.0000 | 0.0000 | 0.0000 | Unknown | Unknown | 2026-02-22 | 2025-07-09 |
+| 116 | Grok 4 Fast · OpenRouter · 2-shot | 0.0000 | 0.0000 | 0.0000 | Unknown | Unknown | 2026-02-22 | 2025-09-25 |
+| 116 | Grok 4.1 Fast · OpenRouter · 2-shot | 0.0000 | 0.0000 | 0.0000 | Unknown | Unknown | 2026-02-22 | 2026-01-29 |
+| 116 | Llama 3.2 90B Vision Instruct · OpenRouter · 2-shot | 0.0000 | 0.0000 | 0.0000 | Unknown | Unknown | 2026-02-22 | 2024-09-25 |
+| 116 | Phi 4 Multimodal Instruct · OpenRouter · 2-shot | 0.0000 | 0.0000 | 0.0000 | Unknown | Unknown | 2026-02-22 | Feb 2025 |
+| 116 | Qwen VL Plus · OpenRouter · 2-shot | 0.0000 | 0.0000 | 0.0000 | Unknown | Unknown | 2026-02-22 | 2024-01-25 |
 
 ## Caveats
 
@@ -152,6 +153,7 @@ Pricing snapshot: 2026-12-14 (UTC). Prices are USD per million tokens for the ex
 - Qwen4 Max* · OpenRouter · 2-shot: Images are resized/recompressed when needed to meet provider request-size limits. high reasoning effort.
 - Claude Fable 5* · 2-shot: Claude results use resized/recompressed images when needed to stay below Anthropic's 5 MiB per-image limit.
 - Claude Sonnet 5.5* · OpenRouter · 2-shot: Claude results use resized/recompressed images when needed to stay below Anthropic's 5 MiB per-image limit.
+- Muse Ember 1.1* · OpenRouter · 2-shot: High reasoning effort via Google Vertex AI on OpenRouter. The free introductory rate runs through December 14, 2026.
 - Elorian Glimpse · OpenRouter · 2-shot: Native reasoning enabled; effort controlled by provider.
 - Inkling 2 Small* · OpenRouter · 2-shot: Images are resized/recompressed when needed to meet provider request-size limits. high reasoning effort.
 - Gemini 3.8 Flash* · OpenRouter · 2-shot: Images are resized/recompressed when needed to stay below the provider's request payload limit.

@@ -743,6 +743,14 @@
     "release_source": "https://dev.meta.ai/docs/muse-ember",
     "release_notes": "OpenRouter availability date. Benchmark uses high reasoning effort, a 65,536-token output cap, and the Meta provider via OpenRouter."
   },
+  "or_meta_muse_ember_1_1": {
+    "vendor": "Meta",
+    "release_date": "2026-12-08",
+    "release_source": "https://research.meta.ai/blog/muse-ember-1-1",
+    "release_notes": "OpenRouter availability date. Two-shot benchmark with high reasoning effort and a 65,536-token output cap via Google Vertex AI.",
+    "display_suffix": "*",
+    "display_note": "High reasoning effort via Google Vertex AI on OpenRouter. The free introductory rate runs through December 14, 2026."
+  },
   "or_gemini_4_carbon": {
     "vendor": "Google",
     "release_date": "2026-11-10",

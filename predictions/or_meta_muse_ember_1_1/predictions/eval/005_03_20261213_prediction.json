@@ -1,0 +1,71 @@
+{
+  "image": "005.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "capitalization",
+      "original_text": "if",
+      "corrected_text": "If",
+      "line_number": 36,
+      "page": "209"
+    },
+    {
+      "type": "replacement",
+      "original_text": "said",
+      "corrected_text": "asked",
+      "line_number": 39,
+      "page": "209"
+    }
+  ],
+  "annotator": "Muse Ember 1.1",
+  "annotation_date": "2026-12-13T19:06:57.695617",
+  "verified": false,
+  "inference": {
+    "model_id": "or_meta_muse_ember_1_1",
+    "model": "meta/muse-ember-1.1:free",
+    "response_id": "gen-1797210409-h6PZvkurk7Eo2Lyxrtb0",
+    "provider": "Google",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 9.882,
+    "usage": {
+      "input_tokens": 13609,
+      "output_tokens": 2540,
+      "total_tokens": 16149,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 13556,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 2435,
+      "answer_tokens": 105,
+      "provider_cost_usd": 0,
+      "raw": {
+        "completion_tokens": 2540,
+        "prompt_tokens": 13609,
+        "total_tokens": 16149,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 2435,
+          "rejected_prediction_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 13556,
+          "cache_write_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost": 0,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        }
+      }
+    }
+  }
+}
