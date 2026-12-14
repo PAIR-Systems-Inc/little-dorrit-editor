@@ -508,7 +508,7 @@
     "release_notes": "Release date taken from the OpenRouter listing."
   },
   "or_inkling": {
-    "vendor": "Thinking Machines",
+    "vendor": "Thinking Machines Lab",
     "release_date": "2026-07-17",
     "release_source": "https://openrouter.ai/thinkingmachines/inkling",
     "release_notes": "Thinking Machines' first production model; release date taken from the OpenRouter listing."
