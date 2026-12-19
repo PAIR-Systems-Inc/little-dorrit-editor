@@ -791,6 +791,14 @@
     "display_suffix": "*",
     "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. high reasoning effort."
   },
+  "or_gemini_helium": {
+    "vendor": "Google",
+    "release_date": "2026-12-18",
+    "release_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "release_notes": "high reasoning effort. Two-shot benchmark with three repeats and a 65,536-token output cap.",
+    "display_suffix": "*",
+    "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. high reasoning effort."
+  },
   "or_gemini_4_hydrogen": {
     "vendor": "Google",
     "release_date": "2026-11-12",

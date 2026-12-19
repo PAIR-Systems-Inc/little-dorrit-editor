@@ -1,0 +1,105 @@
+{
+  "image": "014.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "confidence": null,
+      "corrected_text": "bedroom",
+      "line_number": 1,
+      "notes": null,
+      "original_text": "bed-room",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "For, Mr.",
+      "line_number": 2,
+      "notes": null,
+      "original_text": "For Mr.",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "quickly, that",
+      "line_number": 11,
+      "notes": null,
+      "original_text": "quickly that",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "making me, not",
+      "line_number": 21,
+      "notes": null,
+      "original_text": "making me not",
+      "page": "003.png",
+      "type": "punctuation"
+    },
+    {
+      "confidence": null,
+      "corrected_text": "me a not",
+      "line_number": 21,
+      "notes": "Handwritten mark above comma between 'me' and 'not' appears to be 'a'.",
+      "original_text": "me not",
+      "page": "003.png",
+      "type": "insertion"
+    }
+  ],
+  "annotator": "Gemini Helium",
+  "annotation_date": "2026-12-18T21:31:53.558323",
+  "verified": false,
+  "inference": {
+    "model_id": "or_gemini_helium",
+    "model": "google/gemini-helium",
+    "response_id": "gen-1797651038-Vs95VHq6TFSQMEj95eqp",
+    "provider": "Google AI Studio",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 74.395,
+    "usage": {
+      "input_tokens": 5175,
+      "output_tokens": 17154,
+      "total_tokens": 22329,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 642,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 16753,
+      "answer_tokens": 401,
+      "provider_cost_usd": 0.13550265,
+      "raw": {
+        "completion_tokens": 17154,
+        "prompt_tokens": 5175,
+        "total_tokens": 22329,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 16753,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 642,
+          "image_tokens": null,
+          "text_tokens": null,
+          "video_tokens": 0
+        },
+        "cost": 0.13550265,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.13550265,
+          "upstream_inference_prompt_cost": 0.00684765,
+          "upstream_inference_completions_cost": 0.128655
+        }
+      }
+    }
+  }
+}

@@ -1154,6 +1154,20 @@ reasoning_effort = "high"
 openrouter_reasoning = { exclude = false }
 openrouter_provider = { only = ["Google AI Studio"], allow_fallbacks = false }
 
+["or_gemini_helium"]
+endpoint = "https://openrouter.ai/api/v1"
+model_name = "google/gemini-helium"
+api_key = "${OPEN_ROUTER_API_KEY}"
+logical_name = "Gemini Helium"
+request_timeout_seconds = 900
+max_tokens = 65536
+image_max_bytes = 3930112
+stream_response = true
+supports_temperature = false
+reasoning_effort = "high"
+openrouter_reasoning = { exclude = false }
+openrouter_provider = { only = ["Google AI Studio"], allow_fallbacks = false, data_collection = "deny" }
+
 ["or_gemini_4_hydrogen"]
 endpoint = "https://openrouter.ai/api/v1"
 model_name = "google/gemini-4-hydrogen"

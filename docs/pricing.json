@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T14:14:04.573922+00:00",
+  "fetched_at": "2026-12-19T03:33:13.723991+00:00",
   "currency": "USD",
   "basis": "Standard uncached text token rates. OpenRouter quotes use the listed starting rate. Actual routing, context tiers, images, caching, and reasoning usage can change the bill.",
   "catalog_source": "https://openrouter.ai/api/v1/models",
@@ -870,6 +870,24 @@
         "internal_reasoning": "0.000015",
         "input_cache_read": "0.00000015",
         "input_cache_write": "0.0000000833333333333333"
+      }
+    },
+    "or_gemini_helium": {
+      "api_model": "google/gemini-helium",
+      "route": "OpenRouter",
+      "input_per_million": 1.5,
+      "output_per_million": 7.5,
+      "source": "https://openrouter.ai/google/gemini-helium",
+      "verified_at": "2026-12-19",
+      "provider_pricing": {
+        "prompt": "0.0000015",
+        "completion": "0.0000075",
+        "image": "0.0000015",
+        "audio": "0.0000015",
+        "input_audio_cache": "0.000000075",
+        "web_search": "0.014",
+        "internal_reasoning": "0.0000075",
+        "input_cache_read": "0.000000075"
       }
     },
     "or_gemma_3_27b_it": {
