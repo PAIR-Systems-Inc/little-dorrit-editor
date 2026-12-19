@@ -1,0 +1,102 @@
+{
+  "image": "008.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "late dull",
+      "corrected_text": "late, dull",
+      "line_number": 1,
+      "page": "003.png"
+    },
+    {
+      "type": "insertion",
+      "original_text": "Saone",
+      "corrected_text": "Sa\u00f4ne",
+      "line_number": 1,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "poplar trees",
+      "corrected_text": "poplar-trees",
+      "line_number": 6,
+      "page": "003.png"
+    },
+    {
+      "type": "insertion",
+      "original_text": "Saone",
+      "corrected_text": "Sa\u00f4ne",
+      "line_number": 7,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "Chalons was",
+      "corrected_text": "Chalons, was",
+      "line_number": 9,
+      "page": "003.png"
+    },
+    {
+      "type": "insertion",
+      "original_text": "sod",
+      "corrected_text": "sodden",
+      "line_number": 14,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "Mistral 5 Nano",
+  "annotation_date": "2026-12-18T21:49:52.638724",
+  "verified": false,
+  "inference": {
+    "model_id": "or_mistral_5_nano",
+    "model": "mistralai/mistral-5-nano",
+    "response_id": "gen-1797652048-W62FHzhmhZDarCnCO2Jf",
+    "provider": "Mistral",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 138.067,
+    "usage": {
+      "input_tokens": 8154,
+      "output_tokens": 32160,
+      "total_tokens": 40314,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 7680,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 31855,
+      "answer_tokens": 305,
+      "provider_cost_usd": 0.004896885,
+      "raw": {
+        "completion_tokens": 32160,
+        "prompt_tokens": 8154,
+        "total_tokens": 40314,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 31855,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 7680,
+          "image_tokens": null,
+          "text_tokens": null,
+          "video_tokens": 0
+        },
+        "cost": 0.004896885,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.004896885,
+          "upstream_inference_prompt_cost": 7.2885e-05,
+          "upstream_inference_completions_cost": 0.004824
+        }
+      }
+    }
+  }
+}

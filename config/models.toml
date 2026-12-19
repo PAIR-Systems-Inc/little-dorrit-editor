@@ -864,6 +864,34 @@ reasoning_effort = "high"
 request_timeout_seconds = 180
 openrouter_reasoning = { exclude = true }
 
+["or_mistral_5_nano"]
+endpoint = "https://openrouter.ai/api/v1"
+model_name = "mistralai/mistral-5-nano"
+api_key = "${OPEN_ROUTER_API_KEY}"
+logical_name = "Mistral 5 Nano"
+request_timeout_seconds = 900
+max_tokens = 65536
+image_max_bytes = 3930112
+stream_response = true
+supports_temperature = false
+reasoning_effort = "max"
+openrouter_reasoning = { exclude = false }
+openrouter_provider = { only = ["mistral/zdr"], allow_fallbacks = false, data_collection = "deny", zdr = true }
+
+["or_mistral_5_flash"]
+endpoint = "https://openrouter.ai/api/v1"
+model_name = "mistralai/mistral-5-flash"
+api_key = "${OPEN_ROUTER_API_KEY}"
+logical_name = "Mistral 5 Flash"
+request_timeout_seconds = 900
+max_tokens = 65536
+image_max_bytes = 3930112
+stream_response = true
+supports_temperature = false
+reasoning_effort = "max"
+openrouter_reasoning = { exclude = false }
+openrouter_provider = { only = ["mistral/zdr"], allow_fallbacks = false, data_collection = "deny", zdr = true }
+
 ["or_mistral_large_4"]
 endpoint = "https://openrouter.ai/api/v1"
 model_name = "mistralai/mistral-large-4-0"

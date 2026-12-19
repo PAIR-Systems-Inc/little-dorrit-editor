@@ -1,0 +1,36 @@
+{
+  "model_name": "or_mistral_5_nano",
+  "date": "2026-12-18T21:48:08.368339",
+  "annotator": "Mistral 5 Nano",
+  "annotation_date": "2026-12-18T21:47:51.711053",
+  "details": [
+    {
+      "observed_edit_num": 0,
+      "expected_edit_num": 0,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "capitalization",
+      "original_text": "if",
+      "corrected_text": "If",
+      "observed_line_number": 36,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "The complete change is present. Only unchanged context differs."
+    },
+    {
+      "observed_edit_num": 1,
+      "expected_edit_num": 1,
+      "tp": 1.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "type": "replacement",
+      "original_text": "said",
+      "corrected_text": "asked",
+      "observed_line_number": 39,
+      "line_diff": 0,
+      "line_number_penalty": 0.0,
+      "judgement": "The complete change is present. Only unchanged context differs."
+    }
+  ]
+}

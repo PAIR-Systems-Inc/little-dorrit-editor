@@ -1,0 +1,88 @@
+{
+  "image": "014.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "bed room",
+      "corrected_text": "bed-room",
+      "line_number": 1,
+      "page": "003.png"
+    },
+    {
+      "type": "capitalization",
+      "original_text": "for",
+      "corrected_text": "For",
+      "line_number": 2,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "quickly that",
+      "corrected_text": "quickly, that",
+      "line_number": 11,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "me not",
+      "corrected_text": "me; not",
+      "line_number": 21,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "Mistral 5 Flash",
+  "annotation_date": "2026-12-18T21:51:07.053276",
+  "verified": false,
+  "inference": {
+    "model_id": "or_mistral_5_flash",
+    "model": "mistralai/mistral-5-flash",
+    "response_id": "gen-1797652045-Ljvh7iPgpykMKb8jOTgA",
+    "provider": "Mistral",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 212.451,
+    "usage": {
+      "input_tokens": 8209,
+      "output_tokens": 33666,
+      "total_tokens": 41875,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 4096,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 33460,
+      "answer_tokens": 206,
+      "provider_cost_usd": 0.010582865,
+      "raw": {
+        "completion_tokens": 33666,
+        "prompt_tokens": 8209,
+        "total_tokens": 41875,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 33460,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 4096,
+          "image_tokens": null,
+          "text_tokens": null,
+          "video_tokens": 0
+        },
+        "cost": 0.010582865,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.010582865,
+          "upstream_inference_prompt_cost": 0.000483065,
+          "upstream_inference_completions_cost": 0.0100998
+        }
+      }
+    }
+  }
+}

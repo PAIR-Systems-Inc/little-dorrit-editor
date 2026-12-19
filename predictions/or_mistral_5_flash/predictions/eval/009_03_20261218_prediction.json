@@ -1,0 +1,102 @@
+{
+  "image": "009.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "heart so",
+      "corrected_text": "heart, so",
+      "line_number": 10,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "generous Mr.",
+      "corrected_text": "generous, Mr.",
+      "line_number": 22,
+      "page": "003.png"
+    },
+    {
+      "type": "insertion",
+      "original_text": "heart",
+      "corrected_text": "heart indeed",
+      "line_number": 27,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "length said",
+      "corrected_text": "length, said",
+      "line_number": 31,
+      "page": "003.png"
+    },
+    {
+      "type": "italicize",
+      "original_text": "I have very much",
+      "corrected_text": "I have very much",
+      "line_number": 33,
+      "page": "003.png"
+    },
+    {
+      "type": "replacement",
+      "original_text": "hope",
+      "corrected_text": "hoped",
+      "line_number": 34,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "Mistral 5 Flash",
+  "annotation_date": "2026-12-18T21:51:09.181942",
+  "verified": false,
+  "inference": {
+    "model_id": "or_mistral_5_flash",
+    "model": "mistralai/mistral-5-flash",
+    "response_id": "gen-1797652091-zT6MkXSyjUNXaUKWJa6o",
+    "provider": "Mistral",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 170.129,
+    "usage": {
+      "input_tokens": 8429,
+      "output_tokens": 28107,
+      "total_tokens": 36536,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 8192,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 27803,
+      "answer_tokens": 304,
+      "provider_cost_usd": 0.008559385,
+      "raw": {
+        "completion_tokens": 28107,
+        "prompt_tokens": 8429,
+        "total_tokens": 36536,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 27803,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 8192,
+          "image_tokens": null,
+          "text_tokens": null,
+          "video_tokens": 0
+        },
+        "cost": 0.008559385,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.008559385,
+          "upstream_inference_prompt_cost": 0.000127285,
+          "upstream_inference_completions_cost": 0.0084321
+        }
+      }
+    }
+  }
+}

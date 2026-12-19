@@ -1,0 +1,95 @@
+{
+  "image": "014.png",
+  "page_number": 1,
+  "source": "Little Dorrit",
+  "edits": [
+    {
+      "type": "punctuation",
+      "original_text": "bedroom",
+      "corrected_text": "bed-room",
+      "line_number": 1,
+      "page": "003.png"
+    },
+    {
+      "type": "deletion",
+      "original_text": "bed.",
+      "corrected_text": "bed",
+      "line_number": 2,
+      "page": "003.png"
+    },
+    {
+      "type": "deletion",
+      "original_text": "early,",
+      "corrected_text": "early",
+      "line_number": 3,
+      "page": "003.png"
+    },
+    {
+      "type": "deletion",
+      "original_text": "quickly,",
+      "corrected_text": "quickly",
+      "line_number": 11,
+      "page": "003.png"
+    },
+    {
+      "type": "punctuation",
+      "original_text": "me",
+      "corrected_text": "me,",
+      "line_number": 21,
+      "page": "003.png"
+    }
+  ],
+  "annotator": "Mistral 5 Nano",
+  "annotation_date": "2026-12-18T21:50:35.503000",
+  "verified": false,
+  "inference": {
+    "model_id": "or_mistral_5_nano",
+    "model": "mistralai/mistral-5-nano",
+    "response_id": "gen-1797652035-uWlOnkXS3EGoqwntQxGV",
+    "provider": "Mistral",
+    "endpoint": "https://openrouter.ai/api/v1",
+    "attempt": 1,
+    "status": "success",
+    "elapsed_seconds": 192.108,
+    "usage": {
+      "input_tokens": 8209,
+      "output_tokens": 45858,
+      "total_tokens": 54067,
+      "input_image_tokens": null,
+      "input_audio_tokens": 0,
+      "cached_input_tokens": 5376,
+      "cache_write_input_tokens": 0,
+      "reasoning_tokens": 45611,
+      "answer_tokens": 247,
+      "provider_cost_usd": 0.0070610325,
+      "raw": {
+        "completion_tokens": 45858,
+        "prompt_tokens": 8209,
+        "total_tokens": 54067,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 45611,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 5376,
+          "image_tokens": null,
+          "text_tokens": null,
+          "video_tokens": 0
+        },
+        "cost": 0.0070610325,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.0070610325,
+          "upstream_inference_prompt_cost": 0.0001823325,
+          "upstream_inference_completions_cost": 0.0068787
+        }
+      }
+    }
+  }
+}

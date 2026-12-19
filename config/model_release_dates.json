@@ -605,6 +605,22 @@
     "release_source": "https://x.ai/news/grok-4-7",
     "release_notes": "Benchmark configuration uses high reasoning effort."
   },
+  "or_mistral_5_nano": {
+    "vendor": "Mistral",
+    "release_date": "2026-12-17",
+    "release_source": "https://mistral.ai/news/mistral-5/",
+    "release_notes": "Max reasoning effort. Two-shot benchmark with three repeats and a 65,536-token output cap.",
+    "display_suffix": "*",
+    "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. Max reasoning effort."
+  },
+  "or_mistral_5_flash": {
+    "vendor": "Mistral",
+    "release_date": "2026-12-17",
+    "release_source": "https://mistral.ai/news/mistral-5/",
+    "release_notes": "Max reasoning effort. Two-shot benchmark with three repeats and a 65,536-token output cap.",
+    "display_suffix": "*",
+    "display_note": "Images are resized/recompressed when needed to meet provider request-size limits. Max reasoning effort."
+  },
   "or_mistral_large_4": {
     "vendor": "Mistral",
     "release_date": "2026-10-06",

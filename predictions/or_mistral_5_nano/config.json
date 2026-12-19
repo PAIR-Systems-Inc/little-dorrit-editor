@@ -1,0 +1,27 @@
+{
+  "model_id": "or_mistral_5_nano",
+  "display_name": "Mistral 5 Nano",
+  "shots": 2,
+  "temperature": null,
+  "reasoning_effort": "max",
+  "max_tokens": 65536,
+  "stream_response": true,
+  "image_max_bytes": 3930112,
+  "reasoning_enabled": true,
+  "date": "2026-12-18",
+  "repeats": 3,
+  "judge_model": "or_openai_gpt_5_2",
+  "evaluation_pages": 12,
+  "sample_pages": 2,
+  "benchmark_max_concurrent_requests": 72,
+  "openrouter_provider": {
+    "only": [
+      "mistral/zdr"
+    ],
+    "allow_fallbacks": false,
+    "data_collection": "deny",
+    "zdr": true
+  },
+  "supports_json_object_response": true,
+  "notes": "Two-shot benchmark, three repeats; max reasoning effort."
+}
